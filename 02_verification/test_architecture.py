@@ -1,10 +1,8 @@
 """Regression coverage for the four deepened modules."""
 import json
-import math
 import os
 from pathlib import Path
 import shutil
-import subprocess
 import sys
 import tempfile
 import unittest
@@ -15,11 +13,9 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'01_calculation'))
 sys.path.insert(0,str(ROOT/'_tools'))
 from corpus import Corpus, manifest_object, write_json, source_url, activate
-from divisions import chain
-from engine import chart, calculate_chart
+from engine import calculate_chart
 from ephemeris import judgment_sky, audit_corpus
 from request import PrashnaRequest
-from vimshottari import dasha_balance, vimshottari, STAR_STARTS
 from fetch_ephe import stage_revision
 
 AT=datetime.fromisoformat('2026-12-21T16:24:00+05:30')
@@ -28,123 +24,64 @@ PIN='7311318f62f59e7b91d2021415d80cbcd86579e0'
 PAIR=('sepl_18.se1','semo_18.se1')
 
 class TestRequestAndSky(unittest.TestCase):
+    """The port. Ayanamsa models, overrides and the true node went with K0.4; see test_engine.TestRefusals."""
     def test_invalid_direct_configuration(self):
-        for kw in ({'mode':'typo'},{'node':'typo'},{'ephemeris':'moshier'},
-                   {'override':float('nan')},{'year_days':float('inf')},{'year_days':299}):
+        for kw in ({'ephemeris':'moshier'},{'time_scale_model':'guess'},{'cusp_obliquity_model':'guess'},{'horizon':'years'},
+                   {'topic':'marriage','horizon':'soon'},{'include_auxiliary':1}):
             with self.subTest(kw=kw), self.assertRaises(ValueError):
-                chart(*ARGS,**kw)
+                PrashnaRequest(*ARGS,**kw)
+        with self.assertRaises(ValueError):
+            PrashnaRequest(74,datetime(2026,12,21),18.52,73.86)
 
-    def test_validated_request_and_legacy_entry_agree(self):
-        a=calculate_chart(PrashnaRequest(*ARGS))
-        self.assertEqual(a,chart(*ARGS))
-        self.assertEqual(a['schema_version'],1)
-        self.assertEqual(a['ephemeris_revision'],PIN)
-        self.assertEqual(len(a['cusps']),12)
-        self.assertEqual(len(a['planets']),9)
-
-    def test_sky_owns_sidereal_state_and_is_number_independent(self):
-        req=PrashnaRequest(*ARGS)
-        a=judgment_sky(req)
+    def test_sky_is_number_independent_and_unmoved_by_outside_state(self):
+        a=judgment_sky(PrashnaRequest(*ARGS))
         swe.set_sid_mode(swe.SIDM_KRISHNAMURTI_VP291)
-        b=judgment_sky(PrashnaRequest(1,AT,18.52,73.86))
-        c=judgment_sky(PrashnaRequest(*ARGS,mode='vp291'))
-        d=judgment_sky(req)
-        self.assertEqual(a,b)
-        self.assertEqual(a,d)
-        self.assertNotAlmostEqual(a.ayanamsa_deg,c.ayanamsa_deg,places=5)
+        self.assertEqual(a,judgment_sky(PrashnaRequest(1,AT,18.52,73.86)))
         self.assertEqual({f['de_number'] for f in a.files},{441})
+        self.assertEqual(a.revision,PIN)
 
     def test_custom_path_does_not_leak(self):
-        default=chart(*ARGS)
+        default=calculate_chart(PrashnaRequest(*ARGS))
         prior=os.environ.get('SE_EPHE_PATH')
         with tempfile.TemporaryDirectory() as tmp:
             for name in PAIR:
                 shutil.copyfile(ROOT/'_shared/ephe'/name,Path(tmp)/name)
-            alternate=chart(*ARGS,mode='vp291',node='true',ephe_path=tmp)
+            alternate=calculate_chart(PrashnaRequest(*ARGS,ephe_path=tmp))
             self.assertTrue(all(Path(f['path']).parent==Path(tmp).resolve()
-                                for f in alternate['ephemeris_files']))
-            self.assertEqual(alternate['planets']['Rahu']['ephemeris_source'],'swiss')
+                                for f in alternate.provenance['ephemeris_files']))
+            self.assertEqual(alternate.chart_state,default.chart_state)
         self.assertEqual(os.environ.get('SE_EPHE_PATH'),prior)
-        self.assertEqual(chart(*ARGS),default)
+        self.assertEqual(calculate_chart(PrashnaRequest(*ARGS)),default)
 
-    def test_explicit_ayanamsa_uses_same_tropical_sky(self):
-        a=chart(*ARGS,override=23.0,node='true')
-        b=chart(*ARGS,override=24.0,node='true')
-        self.assertEqual(a['ayanamsa_mode'],'override')
-        self.assertEqual(b['ayanamsa_deg'],24)
-        for planet in a['planets']:
-            self.assertAlmostEqual((a['planets'][planet]['longitude']-b['planets'][planet]['longitude'])%360,1,places=8)
-        self.assertEqual(a['cusps'][0]['longitude'],b['cusps'][0]['longitude'])
+    def test_time_scales_differ_by_less_than_a_second_of_motion(self):
+        a,b=(judgment_sky(PrashnaRequest(*ARGS,time_scale_model=m)) for m in ('legacy-ut','utc-tt'))
+        self.assertAlmostEqual((b.julian_day_tt-b.julian_day_utc)*86400,69.184,delta=.0001)
+        for x,y in zip(a.grahas,b.grahas):
+            self.assertLess(abs(x.tropical_longitude-y.tropical_longitude)*3600,1)
 
     def test_file_transition_sunrise_and_provenance(self):
         # Swiss files overlap, and planetary/lunar transitions are staggered.
         # Exercise both sides and actual multi-file transitions; do not assume
         # that the nominal 600-year filename dictates the native switch date.
+        # The port is asked directly: the playbook refuses charts before 1840 (B1.3).
         for year in (1800,2400):
             with self.subTest(year=year):
-                dates=(f'{year-1}-12-25',f'{year}-01-01',f'{year}-01-08',
-                       f'{year}-01-16',f'{year}-01-31')
                 encountered=set()
-                for date in dates:
-                    at=datetime.fromisoformat(date+'T04:00:00+05:30')
-                    d=chart(74,at,18.52,73.86,node='true')
-                    jd=d['julian_day_ut']
-                    rise=d['ruling_factors']['preceding_sunrise_jd']
+                for date in (f'{year-1}-12-25',f'{year}-01-01',f'{year}-01-08',f'{year}-01-16',f'{year}-01-31'):
+                    sky=judgment_sky(PrashnaRequest(74,datetime.fromisoformat(date+'T04:00:00+05:30'),18.52,73.86))
+                    jd,rise,files=sky.julian_day_ut,sky.sunrise['julian_day_ut'],sky.files
                     self.assertLessEqual(rise,jd)
-                    self.assertEqual({f['de_number'] for f in d['ephemeris_files']},{441})
-                    files=d['ephemeris_files']
+                    self.assertEqual({f['de_number'] for f in files},{441})
                     encountered.update(Path(f['path']).name for f in files)
                     for t in (jd-3,jd,rise,jd+4):
                         for kind in ('sepl','semo'):
-                            self.assertTrue(any(Path(f['path']).name.startswith(kind)
-                                                and f['start_jd']<=t<=f['end_jd']
+                            self.assertTrue(any(Path(f['path']).name.startswith(kind) and f['start_jd']<=t<=f['end_jd']
                                                 for f in files),(date,t,kind))
-                    self.assertTrue(all(d['planets'][p]['ephemeris_source']=='swiss'
-                                        for p in ('Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu')))
                     if date in ('2400-01-08','2400-01-16'):
                         self.assertGreaterEqual(len(files),3)
                 expected={f'se{kind}_{suffix}.se1' for kind in ('pl','mo')
                           for suffix in (f'{year//100-6:02d}',f'{year//100:02d}')}
                 self.assertEqual(encountered,expected)
-
-    def test_house_and_significator_consistency(self):
-        d=chart(*ARGS)
-        for i,c in enumerate(d['cusps']):
-            h=i+1
-            occupants=[name for name,p in d['planets'].items() if p['house']==h]
-            s=d['significators'][str(h)]
-            self.assertEqual(s['B_occupant'],occupants)
-            self.assertEqual(s['D_owner'],[c['sign_lord']])
-            self.assertEqual(s['A_star_of_occupant'],[name for name,p in d['planets'].items() if p['star_lord'] in occupants])
-            self.assertEqual(s['C_star_of_owner'],[name for name,p in d['planets'].items() if p['star_lord']==c['sign_lord']])
-        self.assertEqual(d['ruling_factors']['moon_star'],d['planets']['Moon']['star_lord'])
-
-class TestPartition(unittest.TestCase):
-    def test_all_nakshatra_endpoints_and_neighbours(self):
-        jd=2451545.0
-        for endpoint in STAR_STARTS[1:]:
-            for lon in (math.nextafter(endpoint,0.0),endpoint,math.nextafter(endpoint,math.inf)):
-                with self.subTest(lon=lon):
-                    balance=dasha_balance(lon)
-                    d=vimshottari(lon,jd)
-                    self.assertEqual(balance['lord'],chain(lon)['star_lord'])
-                    self.assertEqual(d['mahadasha']['lord'],balance['lord'])
-                    for k in ('mahadasha','antardasha','pratyantardasha'):
-                        self.assertLessEqual(d[k]['start_jd'],jd)
-                        self.assertGreater(d[k]['end_jd'],jd)
-                    for parent,child in (('mahadasha','antardasha'),('antardasha','pratyantardasha')):
-                        self.assertLessEqual(d[parent]['start_jd'],d[child]['start_jd'])
-                        self.assertGreaterEqual(d[parent]['end_jd'],d[child]['end_jd'])
-                    for key in ('mahadashas','antardashas_in_current_mahadasha','pratyantardashas_in_current_antardasha'):
-                        periods=d[key]
-                        self.assertEqual(len(periods),9)
-                        self.assertTrue(all(a['end_jd']==b['start_jd'] for a,b in zip(periods,periods[1:])))
-
-    def test_circular_wrap_and_negative_subnormal(self):
-        for lon in (0.0,360.0,-360.0,math.nextafter(0.0,-math.inf),math.nextafter(0.0,math.inf)):
-            with self.subTest(lon=lon):
-                self.assertEqual(dasha_balance(lon)['lord'],chain(lon)['star_lord'])
-                self.assertEqual(vimshottari(lon,2451545.0)['mahadasha']['lord'],chain(lon)['star_lord'])
 
 class TestPinnedCorpus(unittest.TestCase):
     def fixture(self,root):

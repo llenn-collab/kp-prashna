@@ -1,9 +1,29 @@
 # Calculation rules and decisions
-Founder: 27 equal stars of 48,000 arcseconds, each divided in Vimshottari order starting with its own lord, length proportional to years / 120. Intersect with signs, yielding 249 numbered intervals, half-open. Ascendant is the first endpoint, not midpoint. Reader VI uses tropical Raphael houses at judgment latitude and subtracts judgment ayanamsa; planets are at actual judgment time, not the fictitious rising time. See [sources](sources/catalog.md).
-Implementation decisions: Swiss Ephemeris KP mode 5 by default; mode 45 (VP291) and explicit numerical ayanamsa selectable, because original annual values are rounded and exact reconstruction disputed. Apparent tropical geocentric positions and true obliquity, subtract apparent ayanamsa (or supplied override). Mean node default, true node selectable; Ketu opposite Rahu. Only official file-backed Swiss Ephemeris is permitted. Each loaded planetary/lunar file must match the pinned official manifest: upstream Git blob, SHA-256, size and DE441 source; exact returned ephemeris flags are checked, including true node and ayanamsa. Missing files and fallback flags are errors. Sunrise uses the Swiss rise routine after file-backed Sun/Moon coverage preflight and checks each search start and returned event. The routine does not expose its internal ephemeris return flags. Mean node, obliquity, ayanamsa, house geometry and Ketu are mathematical definitions, not standalone JPL bodies. See [data shelf](ephe/CONTEXT.md). Placidus geographic latitude; reject polar-circle inputs rather than substitute another house system. Numbered cusp geometry uses ARMC from the rising point; actual Ascendant is separate for ruling planet factors. House occupancy starts at cusp, extends to next cusp. Sign owners classical seven planets only; basic A/B/C/D significators do not fold in node agency, aspects, or judgment-specific rules. Vimshottari balance and MD/AD/PD dates in Julian days use the shared exact relative half-open partition, based on judgment Moon and configurable year length (default 365.25 days, not an exact historical calendar convention). Day lord changes at local sunrise (Reader VI pp. 138–139, Reader III p. 511); sunrise uses Swiss Ephemeris apparent upper limb at sea level, standard atmospheric settings. Civil weekday separately labeled. Raw ruling factors are not filtered or ranked; retrograde-star rejection in Reader VI is specifically discussed in birth-time rectification, not indiscriminately applied to horary. Astrology is not scientifically validated; outputs are reproducible calculations, not validated predictions.
 
+**The rules are in [PLAYBOOK.md](../PLAYBOOK.md), and it overrules this page.** This page records only what the playbook leaves to the engine: how the real sky is read.
 
-The authoritative data manifest pins an upstream commit; repairs use commit-qualified URLs. An explicit staged release must pass the native audit before atomic activation. Rounded absolute dasha endpoints strictly before/after judgment are moved one representable Julian-day step away from judgment if rounding would collapse them onto it; the active period is selected before serialization.
+## What comes from the book
 
-## H01–H04 revision
-Chart epoch anchors the Moon and balance; optional as-of query selects current periods only. Pre-chart query has no active periods. Apparent-civil houses are an opt-in parity convention. Experimental stellar-fit-v1 is explicitly fitted to H01 and H02, restricted to the observed epoch span and legacy UT, not a founder or confirmed Stellar formula. Legacy defaults and 249 subdivisions unchanged. See [revision report](../stellar-H01-H04-report.md).
+Every step from the positions onward: the 249 rows, star and sub lords, houses, significators with the nodes' agency, ruling planets with the rejection rule,
+dasha on 30-day months, badhaka and maraka, yes or no, and dates. Clause numbers are in the code and in each `derivation_trace.json`. The ayanamsa is the yearly
+table of Reader I (B1.1 to B1.3), constant through the calendar year.
+
+## What the engine decides
+
+- **Positions:** apparent geocentric tropical longitudes at the moment of judgment, from official Swiss Ephemeris files only, rounded half up to a whole arcsecond.
+- **Rahu and Ketu:** mean node, Ketu opposite.
+- **Numbered cusps:** Placidus, geographic latitude of the place of judgment. The ascendant is the first point of the row; the sidereal time follows from it.
+  Polar latitudes are refused rather than given another house system.
+- **Actual ascendant:** used only for the ruling planets, apart from the numbered cusps.
+- **Day lord:** from sunrise to sunrise. Sunrise is the upper limb at sea level with the standard atmosphere of the Swiss routine. The record also keeps the civil weekday.
+- **Time scale and obliquity:** `--time-scale` and `--cusp-obliquity` stay as settings of the astronomy. The playbook does not mention them.
+- **Transits (E3.3):** found by searching the same ephemeris. The ayanamsa is the one for the year in which the body stands there. The readings are listed in the
+  [conformance report](../02_verification/playbook-conformance.md).
+
+## Data files
+
+Each loaded file must match the pinned manifest: upstream Git blob, SHA-256, size and DE441 source. The flags that the ephemeris returns are checked on every call, so
+a missing or altered file, or a silent fallback to another model, is an error and not a chart. The sunrise routine does not report its own flags, so the Sun and Moon
+files are checked before it is called and its result is checked after. Repairs use commit-qualified addresses. See the [data shelf](ephe/CONTEXT.md).
+
+Astrology is not scientifically validated. The outputs are reproducible calculations, not validated predictions.

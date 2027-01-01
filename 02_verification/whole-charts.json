@@ -1,0 +1,731 @@
+{
+ "charts": [
+  {
+   "chart": 72,
+   "at": "1968-05-20T07:30:00+05:30",
+   "place": "Delhi",
+   "locus": "p.161",
+   "graha_minutes": {
+    "sun": -1.1,
+    "moon": 3.2,
+    "mars": -0.7,
+    "mercury": 1.6,
+    "jupiter": -0.4,
+    "venus": 0.0,
+    "saturn": -0.3,
+    "rahu": 0.5,
+    "ketu": 0.5
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": 11.1,
+    "3": -4.4,
+    "4": 0.2,
+    "5": -0.5,
+    "6": -27.0
+   },
+   "graha_lords_differ": [],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [
+    12
+   ],
+   "balance_days": -25,
+   "questions": {
+    "buy_article/1": {
+     "period": {
+      "he_prints": [
+       {
+        "dasha": "rahu",
+        "bhukti": "venus",
+        "antara": "saturn"
+       }
+      ],
+      "agrees": false
+     }
+    }
+   }
+  },
+  {
+   "chart": 5,
+   "at": "1968-09-21T12:30:00+05:30",
+   "place": "Delhi",
+   "locus": "pp.284-285",
+   "graha_minutes": {
+    "sun": 3.0,
+    "moon": -36.2,
+    "mars": -0.3,
+    "mercury": 0.5,
+    "jupiter": -0.7,
+    "venus": 0.9,
+    "saturn": 0.2,
+    "rahu": -0.1,
+    "ketu": -0.1
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": -34.5,
+    "3": -29.1,
+    "4": -1.1,
+    "5": -2.7,
+    "6": -20.5
+   },
+   "graha_lords_differ": [
+    "moon.sub_lord"
+   ],
+   "graha_houses_differ": [],
+   "retrograde_differ": [
+    "saturn"
+   ],
+   "cusp_sub_lords_differ": [
+    2,
+    3,
+    6
+   ],
+   "balance_days": 326,
+   "questions": {}
+  },
+  {
+   "chart": 217,
+   "at": "1968-12-01T17:30:00+05:30",
+   "place": "Bombay",
+   "locus": "p.181",
+   "graha_minutes": {
+    "sun": 0.3,
+    "moon": -0.2,
+    "mars": -0.1,
+    "mercury": -0.8,
+    "jupiter": 0.1,
+    "venus": -0.7,
+    "saturn": 0.5,
+    "rahu": -0.3,
+    "ketu": -0.3
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": 9.2,
+    "3": 4.2,
+    "4": -0.9,
+    "5": 1.4,
+    "6": -14.4
+   },
+   "graha_lords_differ": [],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [
+    2
+   ],
+   "balance_days": 1,
+   "ruling_roles_differ": [],
+   "questions": {
+    "buy_vehicle/1": {
+     "answer": {
+      "he_prints": "PROMISED",
+      "agrees": true,
+      "engine": "PROMISED"
+     },
+     "period": {
+      "he_prints": [
+       {
+        "dasha": "venus",
+        "bhukti": "venus",
+        "antara": "ketu"
+       }
+      ],
+      "agrees": true
+     }
+    }
+   }
+  },
+  {
+   "chart": 37,
+   "at": "1969-04-19T19:30:00+05:30",
+   "place": "Bombay",
+   "locus": "pp.185-186",
+   "graha_minutes": {
+    "sun": -0.1,
+    "moon": 0.7,
+    "mars": -0.6,
+    "mercury": -0.7,
+    "jupiter": -0.3,
+    "venus": 0.0,
+    "saturn": -0.8,
+    "rahu": 9.8,
+    "ketu": 9.8
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": 28.8,
+    "3": -17.0,
+    "4": 1.7,
+    "5": -9.8,
+    "6": 0.2
+   },
+   "graha_lords_differ": [
+    "rahu.sub_lord"
+   ],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [
+    2
+   ],
+   "balance_days": -2,
+   "ruling_roles_differ": [],
+   "questions": {
+    "sell_vehicle/1": {
+     "period": {
+      "he_prints": [
+       {
+        "dasha": "sun",
+        "bhukti": "venus",
+        "antara": "rahu"
+       }
+      ],
+      "agrees": true
+     }
+    }
+   }
+  },
+  {
+   "chart": 29,
+   "at": "1969-05-06T17:30:00+05:30",
+   "place": "Bombay",
+   "locus": "p.165",
+   "graha_minutes": {
+    "sun": 0.4,
+    "moon": -0.1,
+    "mars": 0.3,
+    "mercury": -0.7,
+    "jupiter": 0.0,
+    "venus": 0.4,
+    "saturn": -0.6,
+    "rahu": 0.1,
+    "ketu": 0.1
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": 9.0,
+    "3": 3.0,
+    "4": 1.9,
+    "5": -29.4,
+    "6": -3.3
+   },
+   "graha_lords_differ": [],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [],
+   "balance_days": 1,
+   "ruling_roles_differ": [],
+   "questions": {
+    "second_marriage/1": {
+     "answer": {
+      "he_prints": "PROMISED",
+      "agrees": true,
+      "engine": "PROMISED"
+     },
+     "period": {
+      "he_prints": [
+       {
+        "dasha": "venus",
+        "bhukti": "jupiter",
+        "antara": "rahu"
+       }
+      ],
+      "agrees": false
+     }
+    }
+   }
+  },
+  {
+   "chart": 71,
+   "at": "1969-05-11T08:30:00+05:30",
+   "place": "28 deg 31 min N, 76 deg 12 min E",
+   "locus": "p.278",
+   "graha_minutes": {
+    "sun": -1.3,
+    "moon": 0.8,
+    "mars": -0.1,
+    "mercury": 36.1,
+    "jupiter": -0.2,
+    "venus": 0.3,
+    "saturn": -0.2,
+    "rahu": 0.4,
+    "ketu": 0.4
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": 23.6,
+    "3": 2.7,
+    "4": 4.3,
+    "5": 6.3,
+    "6": -15.3
+   },
+   "graha_lords_differ": [
+    "jupiter.sub_lord"
+   ],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [],
+   "balance_days": -6,
+   "questions": {
+    "own_earnings/1": {
+     "answer": {
+      "he_prints": "PROMISED",
+      "agrees": true,
+      "engine": "PROMISED"
+     }
+    }
+   }
+  },
+  {
+   "chart": 247,
+   "at": "1969-07-01T17:30:00+05:30",
+   "place": "Bombay",
+   "locus": "p.287",
+   "graha_minutes": {
+    "sun": 0.5,
+    "moon": 0.1,
+    "mars": -0.1,
+    "mercury": -0.8,
+    "jupiter": 0.2,
+    "venus": -0.7,
+    "saturn": 0.1,
+    "rahu": 0.2,
+    "ketu": 0.2
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": -22.7,
+    "3": -2.7,
+    "4": -8.4,
+    "5": 32.5,
+    "6": -9.4
+   },
+   "graha_lords_differ": [],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [
+    2,
+    11
+   ],
+   "balance_days": 0,
+   "ruling_roles_differ": [],
+   "questions": {
+    "promotion/1": {
+     "answer": {
+      "he_prints": "PROMISED",
+      "agrees": true,
+      "engine": "PROMISED"
+     },
+     "period": {
+      "he_prints": [
+       {
+        "dasha": "mars",
+        "bhukti": "saturn",
+        "antara": "sun"
+       }
+      ],
+      "agrees": true
+     }
+    }
+   }
+  },
+  {
+   "chart": 63,
+   "at": "1969-07-06T06:30:00+05:30",
+   "place": "Calcutta",
+   "locus": "pp.168-169",
+   "graha_minutes": {
+    "sun": 1.2,
+    "moon": 3.6,
+    "mars": -0.0,
+    "mercury": -0.5,
+    "jupiter": -0.3,
+    "venus": -1.5,
+    "saturn": 9.2,
+    "rahu": 0.8,
+    "ketu": 0.8
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": -23.8,
+    "3": 16.6,
+    "4": -1.3,
+    "5": 39.1,
+    "6": -4.3
+   },
+   "graha_lords_differ": [],
+   "graha_houses_differ": [],
+   "retrograde_differ": [
+    "mars"
+   ],
+   "cusp_sub_lords_differ": [
+    3,
+    6,
+    11,
+    12
+   ],
+   "balance_days": -31,
+   "questions": {
+    "negotiation_business/1": {
+     "answer": {
+      "he_prints": "PROMISED",
+      "agrees": true,
+      "engine": "PROMISED"
+     },
+     "period": {
+      "he_prints": [
+       {
+        "dasha": "saturn",
+        "bhukti": "rahu",
+        "antara": "sun"
+       }
+      ],
+      "agrees": true
+     }
+    }
+   }
+  },
+  {
+   "chart": 125,
+   "at": "1969-07-10T11:00:00+05:30",
+   "place": "Calcutta",
+   "locus": "p.283",
+   "graha_minutes": {
+    "sun": -0.2,
+    "moon": -13.5,
+    "mars": -0.5,
+    "mercury": -2.7,
+    "jupiter": 1.1,
+    "venus": -7.0,
+    "saturn": 0.1,
+    "rahu": 0.5,
+    "ketu": 0.5
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": -14.7,
+    "3": -67.7,
+    "4": -193.2,
+    "5": -286.8,
+    "6": -194.1
+   },
+   "graha_lords_differ": [],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "balance_days": 36,
+   "ruling_roles_differ": [],
+   "questions": {
+    "promotion/1": {
+     "answer": {
+      "he_prints": "PROMISED",
+      "agrees": true,
+      "engine": "PROMISED"
+     },
+     "period": {
+      "he_prints": [
+       {
+        "dasha": "sun",
+        "bhukti": "ketu",
+        "antara": "jupiter"
+       },
+       {
+        "dasha": "sun",
+        "bhukti": "venus",
+        "antara": "jupiter"
+       }
+      ],
+      "agrees": true
+     }
+    },
+    "overseas/1": {
+     "answer": {
+      "he_prints": "PROMISED",
+      "agrees": true,
+      "engine": "PROMISED"
+     }
+    }
+   }
+  },
+  {
+   "chart": 114,
+   "at": "1969-07-27T13:40:00+05:30",
+   "place": "Bombay",
+   "locus": "pp.174-175",
+   "graha_minutes": {
+    "sun": 2.8,
+    "moon": 0.2,
+    "mars": -0.3,
+    "mercury": -0.3,
+    "jupiter": -0.1,
+    "venus": -0.4,
+    "saturn": -0.5,
+    "rahu": 0.1,
+    "ketu": 0.1
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": -19.2,
+    "3": -8.0,
+    "4": 0.2,
+    "5": 20.6,
+    "6": -10.5
+   },
+   "graha_lords_differ": [],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [
+    5,
+    6,
+    8
+   ],
+   "balance_days": -1,
+   "ruling_roles_differ": [],
+   "questions": {
+    "build_house/9": {
+     "answer": {
+      "he_prints": "PROMISED",
+      "agrees": true,
+      "engine": "PROMISED"
+     },
+     "period": {
+      "he_prints": [
+       {
+        "dasha": "venus",
+        "bhukti": "rahu",
+        "antara": "jupiter"
+       }
+      ],
+      "agrees": true
+     }
+    }
+   }
+  },
+  {
+   "chart": 21,
+   "at": "1969-07-30T15:32:00+05:30",
+   "place": "Delhi",
+   "locus": "p.172",
+   "graha_minutes": {
+    "sun": -4.7,
+    "moon": -72.2,
+    "mars": -1.4,
+    "mercury": -10.5,
+    "jupiter": -0.6,
+    "venus": -6.3,
+    "saturn": -0.1,
+    "rahu": 0.3,
+    "ketu": 0.3
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": 20.0,
+    "3": -12.2,
+    "4": 2.1,
+    "5": -8.7,
+    "6": 2.2
+   },
+   "graha_lords_differ": [
+    "moon.sub_lord"
+   ],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [
+    3
+   ],
+   "balance_days": 227,
+   "slip_in_the_book": "The page prints 3-32 P.M. (and the years 1919 and 1963). Every moving body fits 5-32 P.M. within 2 minutes of arc. Cast for the printed time.",
+   "questions": {
+    "report_true/1": {
+     "answer": {
+      "he_prints": "DENIED",
+      "agrees": true,
+      "engine": "DENIED"
+     }
+    }
+   }
+  },
+  {
+   "chart": 171,
+   "at": "1969-08-13T19:30:00+05:30",
+   "place": "Bombay",
+   "locus": "p.188",
+   "graha_minutes": {
+    "sun": -0.2,
+    "moon": 0.3,
+    "mars": -0.4,
+    "mercury": -0.3,
+    "jupiter": -0.2,
+    "venus": -0.7,
+    "saturn": -0.2,
+    "rahu": 0.3,
+    "ketu": 0.3
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": 22.6,
+    "3": 16.2,
+    "4": -2.4,
+    "5": 6.4,
+    "6": 24.1
+   },
+   "graha_lords_differ": [],
+   "graha_houses_differ": [],
+   "retrograde_differ": [],
+   "cusp_sub_lords_differ": [
+    6
+   ],
+   "balance_days": -1,
+   "questions": {
+    "competitive_examination/1": {
+     "answer": {
+      "he_prints": "DENIED",
+      "agrees": true,
+      "engine": "DENIED"
+     }
+    }
+   }
+  },
+  {
+   "chart": 248,
+   "at": "1969-10-06T06:30:00+05:30",
+   "place": "Delhi",
+   "locus": "p.290",
+   "graha_minutes": {
+    "sun": -0.8,
+    "moon": -0.6,
+    "mars": 359.5,
+    "mercury": -0.8,
+    "jupiter": -0.3,
+    "venus": -0.8,
+    "saturn": -0.2,
+    "rahu": 0.5,
+    "ketu": 0.5
+   },
+   "cusp_minutes": {
+    "1": 0.0,
+    "2": 92.7,
+    "3": 50.7,
+    "4": 79.5,
+    "5": 92.0,
+    "6": 111.0
+   },
+   "graha_lords_differ": [
+    "mars.star_lord",
+    "mars.sub_lord",
+    "rahu.sub_lord"
+   ],
+   "graha_houses_differ": [],
+   "retrograde_differ": [
+    "mercury",
+    "saturn"
+   ],
+   "cusp_sub_lords_differ": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    11,
+    12
+   ],
+   "balance_days": 5,
+   "slip_in_the_book": "The chart prints Mars 10-06 Sagittarius; the text on p.291 puts Mars in the star of Venus and the sub of the Sun, which is 16-06, and so does the sky. The vectors pin 10-06.",
+   "questions": {
+    "promotion/1": {
+     "answer": {
+      "he_prints": "PROMISED",
+      "agrees": true,
+      "engine": "PROMISED"
+     },
+     "period": {
+      "he_prints": [
+       {
+        "dasha": "mercury",
+        "bhukti": "mercury",
+        "antara": "mars"
+       }
+      ],
+      "agrees": false
+     }
+    }
+   }
+  }
+ ],
+ "summary": {
+  "charts": 13,
+  "grahas_minutes": {
+   "median": 0.4,
+   "largest": 359.5,
+   "count": 117
+  },
+  "grahas_within_2_minutes": "100/117",
+  "grahas_over_5_minutes": [
+   "No. 5 moon: -36.2",
+   "No. 37 rahu: 9.8",
+   "No. 37 ketu: 9.8",
+   "No. 71 mercury: 36.1",
+   "No. 63 saturn: 9.2",
+   "No. 125 moon: -13.5",
+   "No. 125 venus: -7.0",
+   "No. 21 moon: -72.2",
+   "No. 21 mercury: -10.5",
+   "No. 21 venus: -6.3",
+   "No. 248 mars: 359.5"
+  ],
+  "cusps_over_45_minutes": [
+   "No. 125 house 3: -67.7",
+   "No. 125 house 4: -193.2",
+   "No. 125 house 5: -286.8",
+   "No. 125 house 6: -194.1",
+   "No. 248 house 2: 92.7",
+   "No. 248 house 3: 50.7",
+   "No. 248 house 4: 79.5",
+   "No. 248 house 5: 92.0",
+   "No. 248 house 6: 111.0"
+  ],
+  "cusp_minutes": {
+   "2": {
+    "median": 22.6,
+    "largest": 92.7,
+    "count": 13
+   },
+   "3": {
+    "median": 12.2,
+    "largest": 67.7,
+    "count": 13
+   },
+   "4": {
+    "median": 1.9,
+    "largest": 193.2,
+    "count": 13
+   },
+   "5": {
+    "median": 9.8,
+    "largest": 286.8,
+    "count": 13
+   },
+   "6": {
+    "median": 14.4,
+    "largest": 194.1,
+    "count": 13
+   }
+  },
+  "graha_sub_lords_same": "111/117",
+  "cusp_sub_lords_same": "123/156",
+  "graha_houses_same": "117/117",
+  "printed_answers_reached": "11/11",
+  "printed_periods_listed": "6/9"
+ }
+}

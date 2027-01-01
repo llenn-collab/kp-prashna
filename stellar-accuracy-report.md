@@ -1,5 +1,8 @@
 # KP Stellar numerical conformance — 2026-12-26
 
+> **Historical.** The engine now follows [PLAYBOOK.md](PLAYBOOK.md). The ayanamsa, house-frame and geocentric options and the comparison scripts named here no longer exist.
+> The last commit that has them is `b83a735`.
+
 **Engineering PASS; strict external acceptance NOT MET.**
 
 Reference: user chart 117, Nashik, 2026-12-26 13:55 IST, 19.9975 N 73.7898 E, KP New, mean node, Placidus. Longitudes printed to integer arcseconds; rounding policy unknown.

@@ -1,5 +1,36 @@
 # Where the current engine differs from the playbook
 
+> **All 20 are resolved.** The engine now follows the playbook. All 1,139 vectors and 26 invariants pass, and whole charts were run with Swiss Ephemeris: see the
+> [conformance report](02_verification/playbook-conformance.md). The list below is kept as it was written, about the engine at `b83a735`, and its line numbers belong to that commit.
+
+| # | Now in `01_calculation/` |
+|---|---|
+| E-01 | `kernel/significators.py` |
+| E-02 | `kernel/dasha.py` |
+| E-03 | `kernel/positions.py`, `kernel/ruling.py` |
+| E-04 | `kernel/ruling.py` |
+| E-05 | `kernel/ruling.py` |
+| E-06 | `kernel/positions.py`, `conventions.py` |
+| E-07 | `kernel/positions.py` |
+| E-08 | `kernel/significators.py` |
+| E-09 | `kernel/significators.py` |
+| E-10 | `kernel/significators.py` |
+| E-11 | `kernel/positions.py` |
+| E-12 | `engine.py`, `kernel/contract.py` |
+| E-13 | `kernel/chart.py`, `kernel/trace.py` |
+| E-14 | `kernel/contract.py`, `request.py` |
+| E-15 | `kernel/questions.py` |
+| E-16 | `kernel/significators.py` |
+| E-17 | `kernel/timing.py` |
+| E-18 | `kernel/timing.py` |
+| E-19 | `kernel/timing.py`, `ephemeris.py` |
+| E-20 | `kernel/contract.py` |
+
+The options without a witness are answered with `UNSUPPORTED_BOUNDARY_PARAM`. Not in the list, and kept: `--time-scale` and `--cusp-obliquity`, settings of the
+astronomy that the playbook does not mention.
+
+---
+
 The playbook is the authority. The engine was read and its pure-Python parts were run, only to find differences; nothing in it
 counted as evidence for a rule. **No engine file was changed.** Compared at commit `b83a735`.
 

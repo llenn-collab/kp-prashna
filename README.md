@@ -1,29 +1,104 @@
-# KP Prashna CLI
-Local numbered horary calculation engine. Python 3 and pyswisseph 2.10.3.2. No GUI or API server.
-## Run
+# KP Prashna
+
+A command-line engine for KP horary: a number from 1 to 249, a moment, a place and a question go in; a yes or no and dates come out. It follows
+[PLAYBOOK.md](PLAYBOOK.md), which was written from K.S. Krishnamurti's Reader VI. It is a faithful calculator of a book's rules. Nothing here shows that the
+rules predict anything.
+
+## Set up once
+
 ```sh
 cd ~/Desktop/KP-Prashna
-python3 kp.py --help
-python3 kp.py number 74
-python3 kp.py table > table.json
-python3 kp.py chart --number 74 --at 2026-12-21T16:24:00+05:30 --lat 18.52 --lon 73.86 > chart.json
-python3 -m unittest discover -s 02_verification -v
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install --upgrade pip
+python3 -m pip install -r requirements.txt
+python3 _tools/fetch_ephe.py
 ```
-For another Python environment: create a venv and install requirements.txt.
-Required arguments: user-selected horary number (1–249), actual judgment timestamp including offset, and geographic coordinates of judgment location (north/east positive).
-Optional: --ayanamsa kp (default) or vp291; --ayanamsa-deg for historical reproduction; --node mean (default) or true; --ephemeris swiss (the only allowed backend); --ephe-path overrides the local data directory only for files matching the official index. Default: _shared/ephe.
-Official Swiss Ephemeris data are stored in [the data shelf](_shared/ephe/CONTEXT.md); every chart includes the actual file names, DE source numbers, coverage and SHA-256 hashes. Missing, altered, or fallback data cause an error, not a chart. To repair the pinned corpus run `python3 _tools/fetch_ephe.py`. Upgrades require explicit staging and activation; see the data shelf contract.
-Read [calculation policies](_shared/rules.md), [sources](_shared/sources/catalog.md), and [verification](02_verification/CONTEXT.md). The engine does not make predictive verdicts, claim founder-exact astronomical constants, or support polar Placidus. JSON degrees are absolute ecliptic longitudes, not sign-relative. Significators are raw A/B/C/D groups. Both sunrise-based and civil weekday are returned. Vimshottari balance, active MD/AD/PD and period lists are expressed in Julian days; use --dasha-year-days to select year length.
-Licensing: Swiss Ephemeris / pyswisseph have AGPL or commercial terms; review before distributing. Research clones are not imported by the engine.
 
+`requirements.txt` holds one package, pyswisseph 2.10.3.2. `fetch_ephe.py` brings the 102 official Swiss Ephemeris files (about 118 MB) into `_shared/ephe` and
+checks each against its pinned hash. It skips files that are already right. If pyswisseph fails to build, upgrade pip and setuptools first.
 
-The complete 102-file Swiss planetary/lunar corpus (117,643,535 bytes) has been acquired and audited. Run `python3 _tools/audit_ephe.py` to repeat the full audit. Python datetime limits CLI years to 1–9999; actual data coverage is broader.
+## Ask a question
 
-## Architecture
-[Domain glossary](GLOSSARY.md) · [Calculation contract](01_calculation/CONTEXT.md) · [Architecture review](architecture-review-2026-12-26.html). The CLI and schema version 1 remain compatible; chart JSON includes the added ephemeris_revision provenance field. Dasha selection uses exact relative intervals before converting absolute dates to floating-point Julian days.
+1. Find the question. There are 98.
 
-## Experimental KP Stellar precision
-[Report](stellar-accuracy-report.md). CLI: --ayanamsa kp-new --cusp-latitude geocentric --time-scale utc-tt --node mean. Legacy defaults preserved; five dasha levels now returned. Strict reference gate: python3 _tools/compare_stellar.py (currently exit 1).
+   ```sh
+   python3 kp.py topics vehicle
+   ```
 
-## H01–H04 revision
-[Detailed report](stellar-H01-H04-report.md). Source profile: --ayanamsa kp-new --time-scale utc-tt --cusp-latitude geocentric --house-frame apparent-civil --include-auxiliary. For current dasha selection use --dasha-now (snapshot actual UTC clock) or --dasha-at OFFSET_TIMESTAMP for an explicit offline replay; default remains chart epoch. Experimental fit: --ayanamsa stellar-fit-v1 --time-scale legacy-ut --cusp-latitude geocentric --house-frame apparent-civil --include-auxiliary. It meets observed planet/numbered-cusp and available dasha limits but is not independently certified. Strict gate: python3 _tools/compare_holdouts.py (currently exit 1).
+2. Ask it with the number, the moment you judge it, and the place where you judge it.
+
+   ```sh
+   python3 kp.py ask --topic buy_vehicle --number 74 --at 2026-12-21T16:24:00+05:30 --lat 18.52 --lon 73.86
+   ```
+
+`--at` needs the offset from UTC (`+05:30` for India). North and east are positive.
+
+The answer gives: yes, no, conflict, undecided or not judged, with the sub lord and houses that decided it; the ruling planets; the planets for the date; and
+the periods they rule. Three things to know when reading it:
+
+- **The periods are a shortlist.** They cover the whole 120-year cycle, and the book gives no rule for choosing one.
+- **Period dates use the book's 30-day months**, so they can be a few days off the wall calendar.
+- **Conflict and undecided are real answers.** The rule does not settle those charts.
+
+Useful options:
+
+| Option | What it does |
+|---|---|
+| `--person first_child` | the question is about someone else; `kp.py topics --persons` lists them |
+| `--horizon same_day`, `within_month`, `within_year` or `years` | adds the times or days when the ascendant, Moon, Sun or Jupiter crosses the right arcs |
+| `--event-date 2027-05-04` | the day of the examination, for `competitive_examination` |
+| `--houses 2,7,11` | significators for a group of houses of your own |
+| `--roles four` | count four ruling planets, without the star lord of the ascendant |
+| `--record DIR` | save the full record: `chart_state.json`, `derivation_trace.json`, `inputs.json`, `provenance.json` |
+| `--sensitive` | needed for the two questions about death |
+
+`kp.py ask --help` lists the rest.
+
+## Other commands
+
+```sh
+python3 kp.py chart --number 74 --at 2026-12-21T16:24:00+05:30 --lat 18.52 --lon 73.86   # the whole chart as JSON
+python3 kp.py replay DIR/inputs.json      # the same chart again from a saved record, no ephemeris needed
+python3 kp.py replay DIR/inputs.json --trace   # which clause gave each part of it
+python3 kp.py number 74                   # one of the 249 rows
+python3 kp.py table                       # all of them
+```
+
+`chart` prints a `ChartState` (K0.6): whole arcseconds, lower-case names, and only what the playbook defines. File hashes, settings and the actual ascendant are in
+`provenance.json`. Ecliptic longitudes are counted from 0° Aries, not from the start of the sign. Two runs with the same inputs give the same `chart_id` and the same
+bytes. An input the playbook refuses gives a `ChartState` with one error code, and exit code 2.
+
+## Check it
+
+```sh
+python3 02_verification/conformance.py                    # 1,139 test cases and 26 general checks; needs nothing installed
+python3 -m unittest discover -s 02_verification -v        # the engine's own tests; needs pyswisseph and the data
+python3 _tools/audit_ephe.py                              # every data file against its hash
+python3 02_verification/whole_charts.py                   # 13 printed charts cast again from time and place
+```
+
+What these showed, what they can't show, and where the playbook is unclear: [conformance report](02_verification/playbook-conformance.md).
+
+## What no longer works
+
+The playbook finds no witness for these in the founder's books, so they are answered with `UNSUPPORTED_BOUNDARY_PARAM` (K0.4):
+
+- `--ayanamsa kp`, `vp291`, `kp-new` and `stellar-fit-v1`, and `--ayanamsa-deg`. The only ayanamsa is the yearly table in Reader I.
+- `--cusp-latitude geocentric`, `--house-frame apparent-civil`, `--node true`, and `--dasha-year-days` with any value.
+
+Also changed or gone:
+
+- `chart` prints a new JSON shape. The old schema version 1 is gone, and with it sookshma and prana, Julian-day dates, planet speeds and decimal degrees.
+- `--dasha-at` and `--dasha-now` give the dasha, bhukti and antara lords of that day, beside the chart. They no longer change it.
+- Years before 1840 are refused, because the yearly table starts there.
+- `_tools/compare_stellar.py` and `_tools/compare_holdouts.py` are gone. They measured the KP Stellar options.
+
+The engine before this change is at commit `b83a735`.
+
+## Where things are
+
+[Rules](PLAYBOOK.md) · [words](GLOSSARY.md) · [calculation](01_calculation/CONTEXT.md) · [verification](02_verification/CONTEXT.md) ·
+[sources](_shared/sources/catalog.md) · [data files](_shared/ephe/CONTEXT.md)
+
+Swiss Ephemeris and pyswisseph come under AGPL or a commercial licence. Review that before you distribute this.

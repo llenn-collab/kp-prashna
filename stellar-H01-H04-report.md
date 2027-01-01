@@ -1,5 +1,8 @@
 # H01–H04 revised KP Prashna engine
 
+> **Historical.** The engine now follows [PLAYBOOK.md](PLAYBOOK.md). The ayanamsa, house-frame and geocentric options and the comparison scripts named here no longer exist.
+> The last commit that has them is `b83a735`.
+
 **Source-based strict conformance NOT MET. Experimental linear fit meets the supplied planetary/numbered-cusp and available five-level dasha timing targets retrospectively; not independently certified.**
 
 ## Architect decision
