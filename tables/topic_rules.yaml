@@ -1,0 +1,1100 @@
+# One row for each kind of question in Reader VI. How a row is read: specs/adapters/topic_judgment.md (Q) and event_timing.md (E).
+# Houses are counted from the base house of the person asked about. badhaka, maraka and six_or_ten are groups (Q2.2).
+# row_from: stated = the chapter gives the rule in general words; worked_chart = the row was drawn from the way he handles one chart.
+# timing_houses null = the chapter names none, so no dates are given. deciders empty = the chapter gives no yes-or-no rule.
+schema_version: "1.0"
+source_id: SRC-KR6
+evidence_tier: 1
+confidence: VERIFIED_PRIMARY
+tables:
+  TBL-RELATIONS:
+    rows:
+      - {person: querent, base_house: 1, locus: "p.216"}
+      - {person: younger_sibling, base_house: 3, locus: "pp.160, 174, 216"}
+      - {person: mother, base_house: 4, locus: "pp.216, 218"}
+      - {person: first_child, base_house: 5, locus: "p.174"}
+      - {person: second_child, base_house: 7, locus: "p.174"}
+      - {person: third_child, base_house: 9, locus: "p.174"}
+      - {person: spouse, base_house: 7, locus: "p.216"}
+      - {person: partner_in_business, base_house: 7, locus: "p.231"}
+      - {person: other_party, base_house: 7, locus: "pp.177, 231, 241"}
+      - {person: father, base_house: 9, locus: "pp.160, 218"}
+      - {person: unrelated_person, base_house: 9, locus: "pp.159-160"}
+      - {person: elder_sibling, base_house: 11, locus: "p.216"}
+      - {person: friend, base_house: 11, locus: "p.222"}
+      - {person: maternal_uncle, base_house: 6, locus: "p.235"}
+  TBL-TOPICS:
+    rows:
+      - topic: short_life
+        question: "Is the life after the question short?"
+        locus: "pp.154-157"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 1, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": ["badhaka", "maraka"]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "DISEASE", "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "ACCIDENT", "level": "star", "mode": "any", "houses": [8], "conditions": []}, {"label": "LONG_CONFINEMENT", "level": "star", "mode": "any", "houses": [12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: ["badhaka", "maraka"]
+        timing_source: "significators"
+        sensitive: "death"
+      - topic: good_health
+        question: "Is health good?"
+        locus: "p.158"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 1, "motion": "general", "level": "star_occupied", "favourable": {"mode": "any", "houses": [1, 11]}, "adverse": {"mode": "all", "houses": [1, 6]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: illness
+        question: "Will I fall ill?"
+        locus: "p.158"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 6, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [1, 6]}, "adverse": {"mode": "any", "houses": [11]}, "both": "adverse", "otherwise": "undecided", "conditions": [], "labels": [{"label": "CHRONIC", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["saturn"]}, {"test": "star_lord_connected", "of": ["saturn"]}]]}, {"label": "ACUTE", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_connected", "of": ["mars"]}]]}, {"label": "COMPLICATIONS", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}]]}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [1, 6]
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: cure
+        question: "Will the illness be cured?"
+        locus: "pp.158, 308"
+        row_from: "worked_chart"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": null, "adverse": {"mode": "any", "houses": [6]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "HOSPITAL", "level": "sub", "mode": "all", "houses": [3, 6, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [5, 11]
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: accident
+        question: "Will there be an accident?"
+        locus: "p.159"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 8, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [8]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "FEVER", "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "HOSPITAL", "level": "star", "mode": "any", "houses": [12], "conditions": []}, {"label": "LIFE_THREATENING", "level": "sub", "mode": "all", "houses": ["badhaka", "maraka"], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: absent_person_alive
+        question: "Is the absent person alive?"
+        locus: "p.160"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 1, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [1]}, "adverse": {"mode": "all", "houses": ["badhaka", "maraka"]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "ILL", "level": "star", "mode": "any", "houses": [6], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: "death"
+      - topic: news
+        question: "Will there be news?"
+        locus: "p.160"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 3, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [3, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [3, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: telephone_call
+        question: "Will the booked call come through?"
+        locus: "pp.124-126"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 3, "motion": "star", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": "CALL_FAILS", "adverse_conditions": []}
+          - {"cusp": 9, "motion": "sub", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": "PARTY_NOT_REACHED", "adverse_conditions": []}
+          - {"cusp": 11, "motion": "star", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": "NO_PURPOSE", "adverse_conditions": []}
+        timing_houses: [3, 9, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: arrival_same_day
+        question: "When does the visitor arrive?"
+        locus: "pp.127-128"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: null
+        timing_source: "ruling_planets"
+        sensitive: null
+      - topic: servant_returns
+        question: "When does the messenger return with the money?"
+        locus: "pp.129-130"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [2, 6, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: child_returns_from_school
+        question: "Will the child return, and when?"
+        locus: "p.130"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "star", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [5, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: parcel
+        question: "When does the parcel come?"
+        locus: "pp.130-131"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: null
+        timing_source: "ruling_planets"
+        sensitive: null
+      - topic: goods_delivered
+        question: "Will the goods be delivered, and when?"
+        locus: "pp.132-133"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [4, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: reach_home
+        question: "Will we reach home, and when?"
+        locus: "pp.134-136"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 4, "motion": "general", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "SOON", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_sign_in", "of": ["aries", "cancer", "libra", "capricorn"]}]]}, {"label": "LONG_HALT", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_sign_in", "of": ["taurus", "leo", "scorpio", "aquarius"]}]]}, {"label": "DELAY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]]}, {"label": "UNDUE_DELAY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_afflicted_by", "of": ["saturn"]}]]}, {"label": "REPAIRS", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_afflicted_by", "of": ["mars", "rahu"]}]]}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [4, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: appeal
+        question: "Will the appeal succeed?"
+        locus: "p.168"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 3, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": {"mode": "all", "houses": [5, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: negotiation_business
+        question: "Will the business negotiation succeed?"
+        locus: "pp.168-169"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 3, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [3, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [3, 6, 9, 10]
+        timing_source: "significators"
+        sensitive: null
+      - topic: negotiation_marriage
+        question: "Will the marriage negotiation succeed?"
+        locus: "pp.168-169"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 3, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [3, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [3, 7, 9]
+        timing_source: "significators"
+        sensitive: null
+      - topic: negotiation_adoption
+        question: "Will the adoption negotiation succeed?"
+        locus: "pp.168-169"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 3, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [3, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [3, 5, 9]
+        timing_source: "significators"
+        sensitive: null
+      - topic: interview
+        question: "Will I get the interview?"
+        locus: "p.171"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "star", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [3, 9, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: report_true
+        question: "Is the report true?"
+        locus: "pp.171-172"
+        row_from: "stated"
+        kind: "ladder"
+        combine: "all"
+        deciders: []
+        ladder:
+          - {"cusp": 3, "conditions": [[{"test": "star_lord_in", "of": ["saturn"]}]], "outcome": "DENIED", "label": null}
+          - {"cusp": 3, "conditions": [[{"test": "star_lord_in", "of": ["mars"]}]], "outcome": "DENIED", "label": "MISCHIEF"}
+          - {"cusp": 3, "conditions": [[{"test": "star_lord_in", "of": ["jupiter"]}]], "outcome": "PROMISED", "label": null}
+          - {"cusp": 3, "conditions": [[{"test": "star_lord_connected", "of": ["saturn"]}], [{"test": "star_lord_connected", "of": ["jupiter"]}]], "outcome": "CONFLICT", "label": null}
+          - {"cusp": 3, "conditions": [[{"test": "star_lord_connected", "of": ["saturn"]}]], "outcome": "DENIED", "label": null}
+          - {"cusp": 3, "conditions": [[{"test": "star_lord_connected", "of": ["jupiter"]}]], "outcome": "PROMISED", "label": null}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: exchange
+        question: "Will I gain by the exchange?"
+        locus: "p.173"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 6, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [6, 11]}, "adverse": {"mode": "any", "houses": [5, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 12, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": {"mode": "all", "houses": [5, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 6, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: journalism
+        question: "Is journalism good for me?"
+        locus: "pp.173-174"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [3, 9]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "sub_lord_connected", "of": ["jupiter", "mercury"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: sign_agreement
+        question: "Is the moment good for signing an agreement?"
+        locus: "p.322"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 3, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: move_gains
+        question: "Will I gain by moving my business?"
+        locus: "p.305"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 3, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [2, 10, 11]}, "adverse": {"mode": "all", "houses": [8, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [3]
+        timing_source: "significators"
+        sensitive: null
+      - topic: build_house
+        question: "Will I build a house?"
+        locus: "pp.174-175"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 4, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [4, 11, 12]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [4, 11, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: buy_built_house
+        question: "Will I buy a finished house?"
+        locus: "pp.174-175"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 4, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [4, 11, 12]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [4, 6, 9, 11, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: sell_property
+        question: "Will I sell the property?"
+        locus: "pp.177-178"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 10, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [3, 10]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [3, 5, 10]
+        timing_source: "significators"
+        sensitive: null
+      - topic: give_possession
+        question: "When is possession given?"
+        locus: "pp.178-179"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [3, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: buy_vehicle
+        question: "Will I have a vehicle?"
+        locus: "pp.181-182, 186"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "any"
+        deciders:
+          - {"cusp": 4, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [4]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "sub_lord_in", "of": ["venus"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 4, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [4]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "star_lord_connected", "of": ["venus"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [4, 9, 10, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: sell_vehicle
+        question: "When do I sell the vehicle?"
+        locus: "pp.186-187"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [3, 4, 5, 10]
+        timing_source: "significators"
+        sensitive: null
+      - topic: buy_article
+        question: "When do I buy it?"
+        locus: "pp.161-162"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [4, 11, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: sale_profit
+        question: "Will the sale of goods bring profit?"
+        locus: "p.163"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 3, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [11]}, "adverse": {"mode": "any", "houses": [12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [{"label": "REPEATED_SALES", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}, {"test": "sub_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}, {"test": "star_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]]}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [3, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: competitive_examination
+        question: "Will I pass the competitive examination?"
+        locus: "pp.188-190"
+        row_from: "stated"
+        kind: "lords_at_date"
+        combine: "all"
+        deciders: []
+        houses_at_date: [4, 9, 11]
+        timing_houses: [4, 9, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: treasure
+        question: "Is there treasure in the building?"
+        locus: "p.191"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 4, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [2, 6, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "star_lord_connected", "of": ["saturn"]}], [{"test": "direct", "of": ["saturn"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: college_admission
+        question: "Will I be admitted to the college?"
+        locus: "p.191"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 4, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [4, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: lay_foundation
+        question: "Is the moment good for laying a foundation?"
+        locus: "p.322"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 4, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [11]}, "adverse": {"mode": "any", "houses": [5, 12]}, "both": "adverse", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: medical_examination
+        question: "Will I pass the medical examination?"
+        locus: "pp.266-267"
+        row_from: "worked_chart"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 4, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: love_materialises
+        question: "Will the love affair end in union?"
+        locus: "p.191"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [7, 11]}, "adverse": {"mode": "any", "houses": [6, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "OTHER_PARTY_WITHDRAWS", "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "QUERENT_WITHDRAWS", "level": "star", "mode": "any", "houses": [12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: child_recovers
+        question: "Will the sick child recover?"
+        locus: "p.191"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [3, 5]}, "adverse": {"mode": "any", "houses": [10]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": [[{"test": "star_lord_connected", "of": ["saturn"]}]]}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: business_partner
+        question: "Will I find a business partner?"
+        locus: "p.192"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 8, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": {"mode": "all", "houses": [5, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: actor
+        question: "Will I prosper as an actor?"
+        locus: "p.192"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [5, 6, 10]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PROSPEROUS", "level": "star", "mode": "any", "houses": [11], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: children_querent
+        question: "Will I have children?"
+        locus: "pp.192-193"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 5, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [2, 5, 11]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 5, 11]
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: children_partner
+        question: "Will my partner have children?"
+        locus: "pp.193-194"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [5, 8, 11]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [5, 8, 11]
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: twins
+        question: "Will there be twins?"
+        locus: "p.204"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "star_lord_in", "of": ["mercury"]}, {"test": "star_lord_sign_in", "of": ["gemini", "sagittarius", "pisces"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: pregnant
+        question: "Is there a pregnancy?"
+        locus: "p.204"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [2, 5, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "sub_lord_sign_in", "of": ["cancer", "scorpio", "pisces"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: birth_date
+        question: "When is the child born?"
+        locus: "pp.202-208"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [2, 5, 11]
+        timing_source: "significators"
+        sensitive: "health"
+      - topic: adopted_child_moves
+        question: "Will this child be given in adoption?"
+        locus: "pp.210-211"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 4, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [8]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}, {"test": "sub_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [4, 8]
+        timing_source: "significators"
+        sensitive: null
+      - topic: lottery
+        question: "Will I win in the lottery?"
+        locus: "pp.213-215"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [2, 6, 11]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 6, 11]
+        timing_source: "significators"
+        drop_houses: [5, 8, 12]
+        sensitive: null
+      - topic: politician
+        question: "Will I succeed in politics?"
+        locus: "p.282"
+        row_from: "worked_chart"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 5, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: overdraft
+        question: "Will the bank grant the overdraft?"
+        locus: "pp.218-219"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 6, "motion": "sub", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 6, 10]
+        timing_source: "significators"
+        sensitive: null
+      - topic: borrow
+        question: "Will I be able to borrow?"
+        locus: "pp.220-221"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 6, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_aspected_by", "of": ["saturn"]}]]}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [6]
+        timing_source: "significators"
+        sensitive: null
+      - topic: repay
+        question: "Will I be able to repay or invest?"
+        locus: "pp.222-224"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 12, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_aspected_by", "of": ["saturn"]}]]}, {"label": "INSTALMENTS", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}]]}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: recover_loan
+        question: "Will I recover money lent?"
+        locus: "pp.229-233"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 6, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_aspected_by", "of": ["saturn"]}]]}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: recover_stolen
+        question: "Will I recover what was stolen?"
+        locus: "pp.225-226"
+        row_from: "worked_chart"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: lost_property
+        question: "Will the lost property come back?"
+        locus: "pp.235-236"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [2, 6, 11]
+        timing_source: "significators"
+        drop_houses: [5, 8, 12]
+        sensitive: null
+      - topic: reappointment
+        question: "Will I be appointed?"
+        locus: "p.307"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 6, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [2, 6, 10]}, "adverse": {"mode": "any", "houses": [1, 5, 9, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 6, 10]
+        timing_source: "significators"
+        sensitive: null
+      - topic: enter_service
+        question: "Is the moment good for entering service?"
+        locus: "p.321"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 6, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [10, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: employ_servant
+        question: "Is the moment good for engaging a servant?"
+        locus: "p.321"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 1, "motion": "general", "level": "sub", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": {"mode": "any", "houses": [8, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: litigation
+        question: "When do I win the case, the contest or the election?"
+        locus: "pp.147, 273"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [6, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: pets
+        question: "When do I get a pet?"
+        locus: "p.272"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [6, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: win_person_over
+        question: "Can the person be won over?"
+        locus: "p.241"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 7, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [11]}, "adverse": {"mode": "all", "houses": [5, 8, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: marriage
+        question: "Will I marry, and when?"
+        locus: "pp.146, 164, 244-246"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 7, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [2, 7, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 7, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: second_marriage
+        question: "Will there be a second marriage?"
+        locus: "pp.164-165"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 7, "motion": "none", "level": "sub", "favourable": {"mode": "any", "houses": [2, 11]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}, {"test": "sub_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}, {"test": "star_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}, {"test": "star_lord_owns_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: divorce
+        question: "When does the divorce come?"
+        locus: "p.147"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [1, 6, 10]
+        timing_source: "significators"
+        sensitive: null
+      - topic: spouse_returns
+        question: "Will my husband or wife return to me?"
+        locus: "pp.246-251"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [7, 11]}, "adverse": {"mode": "any", "houses": [6, 12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [{"label": "SEPARATION_FIRST", "level": "sub", "mode": "any", "houses": [6, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [6, 7, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: reunion
+        question: "When do we live together again?"
+        locus: "pp.246-250"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [2, 7, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: partnership_continues
+        question: "Will the partnership continue?"
+        locus: "pp.251-254"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 7, "motion": "sub_falls_through", "level": "star", "favourable": {"mode": "any", "houses": [5, 11]}, "adverse": {"mode": "any", "houses": [6, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "OTHER_PARTY_WITHDRAWS", "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "QUERENT_WITHDRAWS", "level": "star", "mode": "any", "houses": [12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [6, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: start_business
+        question: "Is the moment good for starting a business?"
+        locus: "p.322"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 7, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: release_film
+        question: "Is the moment good for releasing a film?"
+        locus: "p.322"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 7, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: faithful
+        question: "Will the person be faithful?"
+        locus: "p.256"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [6, 7]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 7, "motion": "none", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "sub_lord_not_in", "of": ["mercury"]}], [{"test": "star_lord_not_in", "of": ["mercury"]}], [{"test": "sub_lord_sign_not_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}], [{"test": "star_lord_sign_not_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: "private_life"
+      - topic: dowry
+        question: "Can I expect money from my partner at marriage?"
+        locus: "p.255"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 8, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": {"mode": "all", "houses": [5, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "QUERENT_GIVES", "level": "star", "mode": "all", "houses": [5, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: scholarship
+        question: "Will I get a scholarship?"
+        locus: "p.256"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [2, 6, 11]}, "adverse": {"mode": "any", "houses": [8, 12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [{"label": "TO_BE_REPAID", "level": "star", "mode": "any", "houses": [8, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: donation
+        question: "Will I get a donation or a legacy?"
+        locus: "pp.256-257"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 8, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [6]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 6, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [2, 6, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 6, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: absent_person_returns
+        question: "When does the absent person return?"
+        locus: "pp.260-261, 310"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [2, 8, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: absent_person_left
+        question: "When did the person leave?"
+        locus: "pp.260, 309"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [3, 9, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: overseas
+        question: "Will I go overseas?"
+        locus: "pp.262, 264, 301-303"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 12, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [3, 9, 12]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [{"label": "SETTLES_THERE", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_sign_in", "of": ["aries", "cancer", "libra", "capricorn"]}]]}, {"label": "COMES_BACK", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]]}, {"label": "DOES_NOT_LEAVE", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_sign_in", "of": ["taurus", "leo", "scorpio", "aquarius"]}]]}, {"label": "FOR_SERVICE", "level": "sub", "mode": "any", "houses": [6], "conditions": []}, {"label": "FOR_STUDY", "level": "sub", "mode": "any", "houses": [9], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [3, 9, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: higher_studies
+        question: "Will the higher studies succeed?"
+        locus: "pp.263-266"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "sub", "level": "sub", "favourable": {"mode": "any", "houses": [9]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [9, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: research
+        question: "Will the research succeed?"
+        locus: "pp.271-273"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [9, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: passport
+        question: "Will I get the passport?"
+        locus: "pp.320-321"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [3, 9, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: settle_abroad
+        question: "Will I settle there?"
+        locus: "p.321"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [2, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: overseas_for_training
+        question: "Will I be sent overseas for training?"
+        locus: "p.322"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 6, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [9, 12]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: overseas_on_promotion
+        question: "Will I be sent overseas on promotion?"
+        locus: "p.322"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 6, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [11, "six_or_ten"]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: imprisonment
+        question: "Will I go to prison?"
+        locus: "pp.313-314"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 12, "motion": "star", "level": "sub", "favourable": {"mode": "any", "houses": [2, 3, 8, 12]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [[{"test": "sub_lord_in", "of": ["rahu"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 3, 8, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: raid
+        question: "Will my house be raided?"
+        locus: "pp.315-318"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 12, "motion": "none", "level": "sub", "favourable": {"mode": "any", "houses": [12]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: transfer
+        question: "When am I transferred?"
+        locus: "pp.273-275"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [3, 10, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: leave_or_tour
+        question: "When do I go on leave or on tour?"
+        locus: "p.273"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [3, 9, 12]
+        timing_source: "significators"
+        sensitive: null
+      - topic: own_earnings
+        question: "Will I earn at all?"
+        locus: "p.278"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 10, "motion": "sub", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [10]
+        timing_source: "significators"
+        sensitive: null
+      - topic: promotion
+        question: "Will I be promoted?"
+        locus: "pp.283, 287-289"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [2, 6, 10, 11]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 6, 10, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: seniority
+        question: "Will my seniority be restored?"
+        locus: "p.293"
+        row_from: "worked_chart"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [2, 6, 10, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [10, 11]
+        timing_source: "significators"
+        sensitive: null
+      - topic: change_of_job
+        question: "When do I change my job?"
+        locus: "pp.296-299"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [3, 5, 9]
+        timing_source: "significators"
+        sensitive: null
+      - topic: reinstatement
+        question: "Will I be reinstated?"
+        locus: "pp.299-300"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 10, "motion": "none", "level": "star", "favourable": {"mode": "any", "houses": [2, 6, 10]}, "adverse": {"mode": "any", "houses": [1, 5, 9, 12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: [2, 6, 10]
+        timing_source: "significators"
+        sensitive: null
+      - topic: own_press
+        question: "Can I have my own press?"
+        locus: "p.306"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 10, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [2, 6, 10]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "sub_lord_connected", "of": ["mars"]}], [{"test": "sub_lord_connected", "of": ["mercury"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: high_office
+        question: "Will I reach the highest office?"
+        locus: "p.321"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [9, 10, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "sub_lord_connected", "of": ["mars"]}], [{"test": "sub_lord_connected", "of": ["jupiter"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: spiritual_life
+        question: "Will spiritual practice bear fruit?"
+        locus: "p.307"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [5, 10]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: renunciation
+        question: "Will I become a sanyasi?"
+        locus: "p.307"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 1, "motion": "general", "level": "sub", "favourable": {"mode": "all", "houses": [3, 10, 12]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [[{"test": "sub_lord_connected", "of": ["saturn"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: buy_moment
+        question: "Is the moment good for buying?"
+        locus: "p.321"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 2, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: sell_moment
+        question: "Is the moment good for selling?"
+        locus: "p.321"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders:
+          - {"cusp": 12, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+        timing_houses: null
+        timing_source: "significators"
+        sensitive: null
+      - topic: education
+        question: "When does education succeed?"
+        locus: "p.272"
+        row_from: "stated"
+        kind: "cusp"
+        combine: "all"
+        deciders: []
+        timing_houses: [4, 11]
+        timing_source: "significators"
+        sensitive: null

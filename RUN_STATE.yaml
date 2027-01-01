@@ -1,10 +1,10 @@
 schema_version: "1.0"
 project: "kp-prashna-playbook"
 scope:
-  included_modules: ["sub_lord_tables", "rasi_bhava_core", "vimshottari_dasha", "ruling_planets", "significators"]
+  included_modules: ["sub_lord_tables", "rasi_bhava_core", "vimshottari_dasha", "ruling_planets", "significators", "badhaka_maraka", "topic_judgment", "event_timing"]
   excluded_see: "SYSTEM_MANIFEST.yaml"
 
-status: "COMPLETE"                     # ACTIVE | PAUSED_NEEDS_SOURCE | PAUSED_NEEDS_WAIVER | COMPLETE
+status: "ACTIVE"                       # ACTIVE | PAUSED_NEEDS_SOURCE | PAUSED_NEEDS_WAIVER | COMPLETE
 last_run_id: "RUN-0003"
 next_run_number: 4
 updated_at: "2027-01-01"
