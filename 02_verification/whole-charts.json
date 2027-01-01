@@ -641,7 +641,7 @@
     12
    ],
    "balance_days": 5,
-   "slip_in_the_book": "The chart prints Mars 10-06 Sagittarius; the text on p.291 puts Mars in the star of Venus and the sub of the Sun, which is 16-06, and so does the sky. The vectors pin 10-06.",
+   "slip_in_the_book": "The chart prints Mars 10-06 Sagittarius; the text on p.291 puts Mars in the star of Venus and the sub of the Sun, which is 16-06, and so does the sky. The vectors pin 10-06; no expected value changes if it is corrected.",
    "questions": {
     "promotion/1": {
      "answer": {
