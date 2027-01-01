@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "chart_inputs.schema.json",
+  "title": "ChartInputs",
+  "description": "The inputs object of one chart: pinned port outputs plus the caller's optional questions. All three ports are always present; null means not supplied.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "input_ports"
+  ],
+  "properties": {
+    "input_ports": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cast",
+        "astronomical",
+        "calendrical"
+      ],
+      "properties": {
+        "cast": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "horary_number"
+              ],
+              "properties": {
+                "horary_number": {
+                  "type": "integer"
+                }
+              }
+            }
+          ]
+        },
+        "astronomical": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "node_model"
+              ],
+              "properties": {
+                "node_model": {
+                  "const": "mean"
+                },
+                "cusps_tropical_arcsec": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "house_2",
+                    "house_3",
+                    "house_10",
+                    "house_11",
+                    "house_12"
+                  ],
+                  "properties": {
+                    "house_2": {
+                      "$ref": "#/$defs/arcsec"
+                    },
+                    "house_3": {
+                      "$ref": "#/$defs/arcsec"
+                    },
+                    "house_10": {
+                      "$ref": "#/$defs/arcsec"
+                    },
+                    "house_11": {
+                      "$ref": "#/$defs/arcsec"
+                    },
+                    "house_12": {
+                      "$ref": "#/$defs/arcsec"
+                    }
+                  }
+                },
+                "grahas": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "minProperties": 1,
+                  "properties": {
+                    "sun": {
+                      "$ref": "#/$defs/graha_port"
+                    },
+                    "moon": {
+                      "$ref": "#/$defs/graha_port"
+                    },
+                    "mars": {
+                      "$ref": "#/$defs/graha_port"
+                    },
+                    "mercury": {
+                      "$ref": "#/$defs/graha_port"
+                    },
+                    "jupiter": {
+                      "$ref": "#/$defs/graha_port"
+                    },
+                    "venus": {
+                      "$ref": "#/$defs/graha_port"
+                    },
+                    "saturn": {
+                      "$ref": "#/$defs/graha_port"
+                    },
+                    "rahu": {
+                      "$ref": "#/$defs/graha_port"
+                    }
+                  }
+                },
+                "actual_ascendant_tropical_arcsec": {
+                  "$ref": "#/$defs/arcsec"
+                }
+              }
+            }
+          ]
+        },
+        "calendrical": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "civil_date",
+                "weekday",
+                "before_sunrise"
+              ],
+              "properties": {
+                "civil_date": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "year",
+                    "month",
+                    "day"
+                  ],
+                  "properties": {
+                    "year": {
+                      "type": "integer"
+                    },
+                    "month": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 12
+                    },
+                    "day": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 31
+                    }
+                  }
+                },
+                "weekday": {
+                  "enum": [
+                    "sunday",
+                    "monday",
+                    "tuesday",
+                    "wednesday",
+                    "thursday",
+                    "friday",
+                    "saturday"
+                  ]
+                },
+                "before_sunrise": {
+                  "type": "boolean"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "judgment_houses": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "stated_balance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lord",
+        "years",
+        "months",
+        "days"
+      ],
+      "properties": {
+        "lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "years": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20
+        },
+        "months": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 11
+        },
+        "days": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 29
+        }
+      }
+    }
+  },
+  "$defs": {
+    "arcsec": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1295999
+    },
+    "graha": {
+      "enum": [
+        "sun",
+        "moon",
+        "mars",
+        "mercury",
+        "jupiter",
+        "venus",
+        "saturn",
+        "rahu",
+        "ketu"
+      ]
+    },
+    "graha_port": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tropical_longitude_arcsec",
+        "is_retrograde"
+      ],
+      "properties": {
+        "tropical_longitude_arcsec": {
+          "$ref": "#/$defs/arcsec"
+        },
+        "is_retrograde": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}
