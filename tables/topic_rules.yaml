@@ -65,7 +65,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": null, "adverse": {"mode": "any", "houses": [6]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "HOSPITAL", "level": "sub", "mode": "all", "houses": [3, 6, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": null, "adverse": {"mode": "any", "houses": [6]}, "both": "adverse", "otherwise": "undecided", "conditions": [], "labels": [{"label": "HOSPITAL", "level": "sub", "mode": "all", "houses": [3, 6, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: [5, 11]
         timing_source: "significators"
         sensitive: "health"
@@ -530,8 +530,8 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders: []
-        timing_houses: [2, 5, 11]
-        timing_source: "significators"
+        timing_houses: null
+        timing_source: "ruling_planets"
         sensitive: "health"
       - topic: adopted_child_moves
         question: "Will this child be given in adoption?"
@@ -586,8 +586,8 @@ tables:
         combine: "all"
         deciders:
           - {"cusp": 6, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_aspected_by", "of": ["saturn"]}]]}], "denied_label": null, "adverse_conditions": []}
-        timing_houses: [6]
-        timing_source: "significators"
+        timing_houses: null
+        timing_source: "ruling_planets"
         sensitive: null
       - topic: repay
         question: "Will I be able to repay or invest?"
@@ -597,8 +597,8 @@ tables:
         combine: "all"
         deciders:
           - {"cusp": 12, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_aspected_by", "of": ["saturn"]}]]}, {"label": "INSTALMENTS", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}]]}], "denied_label": null, "adverse_conditions": []}
-        timing_houses: [12]
-        timing_source: "significators"
+        timing_houses: null
+        timing_source: "ruling_planets"
         sensitive: null
       - topic: recover_loan
         question: "Will I recover money lent?"

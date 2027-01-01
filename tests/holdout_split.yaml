@@ -72,7 +72,7 @@ periods:                                # dasha, bhukti, antara he names
   - {chart: "37", topic: sell_vehicle, base_house: 1, periods: [["sun", "venus", "rahu"]], locus: "p.187", role: test}
   - {chart: "247b", topic: adopted_child_moves, base_house: 3, periods: [["rahu", "moon", "ketu"]], locus: "p.212", role: test}
   - {chart: "108", topic: overdraft, base_house: 1, periods: [["mercury", "mercury", "jupiter"]], locus: "p.219", role: test}
-  - {chart: "20", topic: repay, base_house: 1, periods: [["mercury", "moon", "saturn"], ["mercury", "moon", "mercury"], ["mercury", "moon", "ketu"]], locus: "p.224", role: test}
+  - {chart: "20", topic: repay, base_house: 1, periods: [["mercury", "moon", "saturn"], ["mercury", "moon", "mercury"], ["mercury", "moon", "ketu"]], locus: "p.224", role: settle}
   - {chart: "237", topic: recover_loan, base_house: 1, periods: [["moon", "rahu", "saturn"], ["moon", "rahu", "ketu"]], locus: "p.233", role: test}
   - {chart: "74", topic: marriage, base_house: 1, periods: [["mercury", "rahu", "moon"]], locus: "p.245", role: test}
   - {chart: "1", topic: spouse_returns, base_house: 1, periods: [["ketu", "mercury", "moon"]], locus: "p.251", role: test}
@@ -95,4 +95,5 @@ not_testable:
   - {chart: "No. 80 within 108", locus: "pp.236-240", reason: "number within 108, which he says he has given up"}
   - {chart: "No. 75", locus: "p.293", reason: "no chart is printed"}
   - {chart: "Nos. 137 and 7", locus: "pp.253-254", reason: "invented numbers; only two cusps are printed"}
-moves: []
+moves:
+  - {chart: "20", list: periods, from: test, to: settle, before_scoring: true, reason: "the rule that the periods come from the ruling planets alone is stated on this chart's own pages (pp.223-224)"}
