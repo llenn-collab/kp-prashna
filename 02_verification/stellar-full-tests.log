@@ -1,0 +1,52 @@
+test_all_nakshatra_endpoints_and_neighbours (test_architecture.TestPartition.test_all_nakshatra_endpoints_and_neighbours) ... ok
+test_circular_wrap_and_negative_subnormal (test_architecture.TestPartition.test_circular_wrap_and_negative_subnormal) ... ok
+test_active_manifest_identity (test_architecture.TestPinnedCorpus.test_active_manifest_identity) ... ok
+test_bad_download_does_not_replace_file (test_architecture.TestPinnedCorpus.test_bad_download_does_not_replace_file) ... ok
+test_failed_stage_and_activation_leave_active_unchanged (test_architecture.TestPinnedCorpus.test_failed_stage_and_activation_leave_active_unchanged) ... ok
+test_repair_stages_before_any_replacement (test_architecture.TestPinnedCorpus.test_repair_stages_before_any_replacement) ... ok
+test_stage_and_activate_are_distinct_and_audited (test_architecture.TestPinnedCorpus.test_stage_and_activate_are_distinct_and_audited) ... ok
+test_custom_path_does_not_leak (test_architecture.TestRequestAndSky.test_custom_path_does_not_leak) ... ok
+test_explicit_ayanamsa_uses_same_tropical_sky (test_architecture.TestRequestAndSky.test_explicit_ayanamsa_uses_same_tropical_sky) ... ok
+test_file_transition_sunrise_and_provenance (test_architecture.TestRequestAndSky.test_file_transition_sunrise_and_provenance) ... ok
+test_house_and_significator_consistency (test_architecture.TestRequestAndSky.test_house_and_significator_consistency) ... ok
+test_invalid_direct_configuration (test_architecture.TestRequestAndSky.test_invalid_direct_configuration) ... ok
+test_sky_owns_sidereal_state_and_is_number_independent (test_architecture.TestRequestAndSky.test_sky_owns_sidereal_state_and_is_number_independent) ... ok
+test_validated_request_and_legacy_entry_agree (test_architecture.TestRequestAndSky.test_validated_request_and_legacy_entry_agree) ... ok
+test_actual_planets (test_engine.TestEngine.test_actual_planets) ... ok
+test_all_numbered_cusps (test_engine.TestEngine.test_all_numbered_cusps) ... ok
+test_invalid (test_engine.TestEngine.test_invalid) ... ok
+test_table (test_engine.TestEngine.test_table) ... ok
+test_altered_file_rejected (test_ephe_integrity.TestEpheIntegrity.test_altered_file_rejected) ... ok
+test_explicit_swiss (test_ephe_integrity.TestEpheIntegrity.test_explicit_swiss) ... ok
+test_default_official_files (test_ephemeris.TestEphemeris.test_default_official_files) ... ok
+test_empty_directory (test_ephemeris.TestEphemeris.test_empty_directory) ... ok
+test_environment_override_not_allowed (test_ephemeris.TestEphemeris.test_environment_override_not_allowed) ... ok
+test_missing_moon_file (test_ephemeris.TestEphemeris.test_missing_moon_file) ... ok
+test_reject_moshier (test_ephemeris.TestEphemeris.test_reject_moshier) ... ok
+test_true_node (test_ephemeris.TestEphemeris.test_true_node) ... ok
+test_all_nine_printed_pages (test_reader_vi.TestReaderVI.test_all_nine_printed_pages) ... ok
+test_founder_number_48 (test_reader_vi.TestReaderVI.test_founder_number_48) ... ok
+test_calibrated_diagnostic_keeps_mahadasha_fit_separate (test_stellar_comparison.TestComparison.test_calibrated_diagnostic_keeps_mahadasha_fit_separate) ... ok
+test_incomplete_fixture_rejected (test_stellar_comparison.TestComparison.test_incomplete_fixture_rejected) ... ok
+test_strict_gate_does_not_accept_a_near_miss (test_stellar_comparison.TestComparison.test_strict_gate_does_not_accept_a_near_miss) ... ok
+test_geocentric_latitude_reference (test_stellar_conventions.TestConventions.test_geocentric_latitude_reference) ... ok
+test_invalid_geometry_choice_rejected (test_stellar_conventions.TestConventions.test_invalid_geometry_choice_rejected) ... ok
+test_new_profile_rejects_missing_ephemeris (test_stellar_conventions.TestConventions.test_new_profile_rejects_missing_ephemeris) ... ok
+test_override_uses_selected_mean_frame (test_stellar_conventions.TestConventions.test_override_uses_selected_mean_frame) ... ok
+test_published_new_kp_anchor (test_stellar_conventions.TestConventions.test_published_new_kp_anchor) ... ok
+test_source_based_candidate_cli (test_stellar_conventions.TestConventions.test_source_based_candidate_cli) ... ok
+test_switching_new_and_legacy_does_not_leak (test_stellar_conventions.TestConventions.test_switching_new_and_legacy_does_not_leak) ... ok
+test_all_five_at_star_start (test_stellar_conventions.TestFiveLevels.test_all_five_at_star_start) ... ok
+test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) ... ok
+test_single_chart_calibrated_lunar_phase_predicts_other_four (test_stellar_conventions.TestFiveLevels.test_single_chart_calibrated_lunar_phase_predicts_other_four) ... ok
+test_explicit_civil_utc_to_tt (test_stellar_timescales.TestTimeScales.test_explicit_civil_utc_to_tt) ... ok
+test_time_scale_change_is_local_and_improves_this_fixture (test_stellar_timescales.TestTimeScales.test_time_scale_change_is_local_and_improves_this_fixture) ... ok
+test_unknown_time_scale_rejected (test_stellar_timescales.TestTimeScales.test_unknown_time_scale_rejected) ... ok
+test_dasha_at_star_start (test_timing.TestTiming.test_dasha_at_star_start) ... ok
+test_dasha_halfway (test_timing.TestTiming.test_dasha_halfway) ... ok
+test_sunrise_weekday (test_timing.TestTiming.test_sunrise_weekday) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 1.109s
+
+OK

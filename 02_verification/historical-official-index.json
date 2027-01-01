@@ -1,0 +1,614 @@
+[
+  {
+    "name": "semo_00.se1",
+    "size": 1322594,
+    "sha": "1a3797bf8f6d8c36a2053e203db1560728054360",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_00.se1"
+  },
+  {
+    "name": "semo_06.se1",
+    "size": 1316056,
+    "sha": "f4905fcea5e57b317d6eee9789c2f6d79b276ebb",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_06.se1"
+  },
+  {
+    "name": "semo_102.se1",
+    "size": 1411369,
+    "sha": "a29883c5df906d923667b405d2b13ae80a0f195b",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_102.se1"
+  },
+  {
+    "name": "semo_108.se1",
+    "size": 1416781,
+    "sha": "1ed7ddf46d01b9c3a8e0e915402ea3696c1d4c98",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_108.se1"
+  },
+  {
+    "name": "semo_114.se1",
+    "size": 1419848,
+    "sha": "72db7deba4dec7cfcf43ed8c85dd2a3f58bf8675",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_114.se1"
+  },
+  {
+    "name": "semo_12.se1",
+    "size": 1305932,
+    "sha": "52fc1c9a4a457943a15e6cf8a99588d5a7c7fd13",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_12.se1"
+  },
+  {
+    "name": "semo_120.se1",
+    "size": 1422531,
+    "sha": "7becc020ad27cbb13a619f042623603680578019",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_120.se1"
+  },
+  {
+    "name": "semo_126.se1",
+    "size": 1431516,
+    "sha": "fc4c2150e49db63a9fe0950b1c912eedd55261a1",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_126.se1"
+  },
+  {
+    "name": "semo_132.se1",
+    "size": 1442452,
+    "sha": "ee3fe6c095d5bf21505e80c64b897ef394accb12",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_132.se1"
+  },
+  {
+    "name": "semo_138.se1",
+    "size": 1447918,
+    "sha": "7a71adb8b525267064ed7074dc62e555e3a0f577",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_138.se1"
+  },
+  {
+    "name": "semo_144.se1",
+    "size": 1456028,
+    "sha": "03496e1da8e3dc3e388deb60a54c33513e4353cf",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_144.se1"
+  },
+  {
+    "name": "semo_150.se1",
+    "size": 1471378,
+    "sha": "3087e9562bc4bcf9881436792159520ae0772a0c",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_150.se1"
+  },
+  {
+    "name": "semo_156.se1",
+    "size": 1494335,
+    "sha": "1d0d0ef32c9b9e77e39e479c7f2b6a73279c58f9",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_156.se1"
+  },
+  {
+    "name": "semo_162.se1",
+    "size": 1502139,
+    "sha": "11d277d0594d2dbb3ef14bfa9d66820e27414c53",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_162.se1"
+  },
+  {
+    "name": "semo_168.se1",
+    "size": 508407,
+    "sha": "5eb84ad7803590f28d196aca00178d2174959e57",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_168.se1"
+  },
+  {
+    "name": "semo_18.se1",
+    "size": 1304771,
+    "sha": "5427d9f885fd6cb9489584ade37e52c6abb4d407",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_18.se1"
+  },
+  {
+    "name": "semo_24.se1",
+    "size": 1308128,
+    "sha": "22b392f68f761d9f20acc44b4b1c36441090343d",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_24.se1"
+  },
+  {
+    "name": "semo_30.se1",
+    "size": 1312194,
+    "sha": "d4e10b704c5cb4870c5a8071e0b5d20960d24ce8",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_30.se1"
+  },
+  {
+    "name": "semo_36.se1",
+    "size": 1326260,
+    "sha": "ecc9d0c6ce5aadd5f5c68fff6399657eec02ebb5",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_36.se1"
+  },
+  {
+    "name": "semo_42.se1",
+    "size": 1339610,
+    "sha": "e8d7b5642c7165d773316e722ad24743d90c0aa4",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_42.se1"
+  },
+  {
+    "name": "semo_48.se1",
+    "size": 1349805,
+    "sha": "4e74b25c1622d6bdddef23bbb42e3c03228884f0",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_48.se1"
+  },
+  {
+    "name": "semo_54.se1",
+    "size": 1358182,
+    "sha": "e6cbec2476ca40635268a9b0640167222439bf57",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_54.se1"
+  },
+  {
+    "name": "semo_60.se1",
+    "size": 1366697,
+    "sha": "28de3f1e38d5e5852637437b8967d53f493d387b",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_60.se1"
+  },
+  {
+    "name": "semo_66.se1",
+    "size": 1375360,
+    "sha": "78a849acda177fbd4cac7fcb21b2030a20d23e79",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_66.se1"
+  },
+  {
+    "name": "semo_72.se1",
+    "size": 1383367,
+    "sha": "885d93352816a96676253c3e0b4ed7438b5a94b0",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_72.se1"
+  },
+  {
+    "name": "semo_78.se1",
+    "size": 1391023,
+    "sha": "47350ec3c2d09053a45f427cdf86b36624f4cf10",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_78.se1"
+  },
+  {
+    "name": "semo_84.se1",
+    "size": 1397463,
+    "sha": "c52a1aa3f66c646311c1196bfefc2e20202e924d",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_84.se1"
+  },
+  {
+    "name": "semo_90.se1",
+    "size": 1402608,
+    "sha": "9d84254b4f85f4ac209896b1cf921edbac6b5af1",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_90.se1"
+  },
+  {
+    "name": "semo_96.se1",
+    "size": 1406419,
+    "sha": "32dcff1fe0f40daa456f0ee881d49be461b0d852",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semo_96.se1"
+  },
+  {
+    "name": "semom06.se1",
+    "size": 1332989,
+    "sha": "01aee7f89972b8b94e21f25e5b4cf1b433e1aaea",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom06.se1"
+  },
+  {
+    "name": "semom102.se1",
+    "size": 1459154,
+    "sha": "9ed4824f7f852981b1fcf8c63129af41efebb881",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom102.se1"
+  },
+  {
+    "name": "semom108.se1",
+    "size": 1467913,
+    "sha": "8b2816211cd594b922cbcf967c68981d92565932",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom108.se1"
+  },
+  {
+    "name": "semom114.se1",
+    "size": 1477016,
+    "sha": "82f1517b2fa2dff5a73c6ecc29fb6c09d779977d",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom114.se1"
+  },
+  {
+    "name": "semom12.se1",
+    "size": 1347252,
+    "sha": "fa0ea3270612430cc0884efbd38defd7dd482ace",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom12.se1"
+  },
+  {
+    "name": "semom120.se1",
+    "size": 1492272,
+    "sha": "75e3d0c7a31b64a57d5971e9219c45e0e62b411a",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom120.se1"
+  },
+  {
+    "name": "semom126.se1",
+    "size": 1503372,
+    "sha": "fd122e510fa58c4e27b82560415d65cc189e27a1",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom126.se1"
+  },
+  {
+    "name": "semom132.se1",
+    "size": 1039876,
+    "sha": "d528197c4ce9fb47558aca286e6afbc21b21df14",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom132.se1"
+  },
+  {
+    "name": "semom18.se1",
+    "size": 1356303,
+    "sha": "221d6ed096a660912c504fdca4ab4065cdff136a",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom18.se1"
+  },
+  {
+    "name": "semom24.se1",
+    "size": 1365135,
+    "sha": "1f1c451457b1d2a8771b456ed02a8ec6c617b7eb",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom24.se1"
+  },
+  {
+    "name": "semom30.se1",
+    "size": 1371496,
+    "sha": "6b3328b4e769c69c168647c2415795872134f6e3",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom30.se1"
+  },
+  {
+    "name": "semom36.se1",
+    "size": 1380647,
+    "sha": "9780338b59f6c9ba058d0fd344b447f26212161e",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom36.se1"
+  },
+  {
+    "name": "semom42.se1",
+    "size": 1389703,
+    "sha": "00cace5f7a95643d50abacbfad687f3ad50f1914",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom42.se1"
+  },
+  {
+    "name": "semom48.se1",
+    "size": 1398113,
+    "sha": "09903eb78bb5c6341b456918f55a26743c141048",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom48.se1"
+  },
+  {
+    "name": "semom54.se1",
+    "size": 1403440,
+    "sha": "754600736288bfddc71f0dc5d19aea29d9dd5cc0",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom54.se1"
+  },
+  {
+    "name": "semom60.se1",
+    "size": 1409493,
+    "sha": "879e39e1fa7abd2fdb92ab406533627b01c67b77",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom60.se1"
+  },
+  {
+    "name": "semom66.se1",
+    "size": 1414482,
+    "sha": "9a593770deea70cf2d16c502ac26575cfce8ee9e",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom66.se1"
+  },
+  {
+    "name": "semom72.se1",
+    "size": 1422325,
+    "sha": "b94ab899f9a22a0558d72ad1fafe1e8797b49610",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom72.se1"
+  },
+  {
+    "name": "semom78.se1",
+    "size": 1427713,
+    "sha": "7f26aeae922b52d26761128935007251da82a17b",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom78.se1"
+  },
+  {
+    "name": "semom84.se1",
+    "size": 1434405,
+    "sha": "b40e136b07fdca3cb3381766bf9fff18eade35f1",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom84.se1"
+  },
+  {
+    "name": "semom90.se1",
+    "size": 1443259,
+    "sha": "7ce103cff96615ad1b9dda358fdcaf0c2d6d5d70",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom90.se1"
+  },
+  {
+    "name": "semom96.se1",
+    "size": 1453018,
+    "sha": "6394757d0e1b4cef15900521407bf2b7528f5362",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/semom96.se1"
+  },
+  {
+    "name": "sepl_00.se1",
+    "size": 865794,
+    "sha": "acf68e12dbb7ff873d511934d570a70d9eaa3874",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_00.se1"
+  },
+  {
+    "name": "sepl_06.se1",
+    "size": 865489,
+    "sha": "c1eb64bd1473f0d5643ee4d8c0f6bc60b04563b5",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_06.se1"
+  },
+  {
+    "name": "sepl_102.se1",
+    "size": 958137,
+    "sha": "3af88b353c3b0a449408d270f6d20e1e245f6c22",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_102.se1"
+  },
+  {
+    "name": "sepl_108.se1",
+    "size": 955718,
+    "sha": "ca769fb8d0a0e41acdde6b0ca08e972895e99fe2",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_108.se1"
+  },
+  {
+    "name": "sepl_114.se1",
+    "size": 973227,
+    "sha": "a065db6b92ef87159985f92a0c50bdd5bf2a0e8a",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_114.se1"
+  },
+  {
+    "name": "sepl_12.se1",
+    "size": 865353,
+    "sha": "45fb4d2af1027af1c9165eefc0efcfd0ff0accdd",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_12.se1"
+  },
+  {
+    "name": "sepl_120.se1",
+    "size": 970613,
+    "sha": "04a08fefe92f4b38de1fb6124fcb76bbdb6cbd3f",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_120.se1"
+  },
+  {
+    "name": "sepl_126.se1",
+    "size": 994714,
+    "sha": "58532a9b896c1e496cd8a31e17a07ef58b303242",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_126.se1"
+  },
+  {
+    "name": "sepl_132.se1",
+    "size": 1003505,
+    "sha": "bbb7d90e60e09b4383c258741233298aaa843a90",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_132.se1"
+  },
+  {
+    "name": "sepl_138.se1",
+    "size": 1025506,
+    "sha": "396a19859521d78b62157760055377831e9f4232",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_138.se1"
+  },
+  {
+    "name": "sepl_144.se1",
+    "size": 1042811,
+    "sha": "5c9df5d864b8eeb6561e1b6c417625097127494d",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_144.se1"
+  },
+  {
+    "name": "sepl_150.se1",
+    "size": 1045239,
+    "sha": "a7e0acfadd1bb51e8073cf754e3f46fb65655120",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_150.se1"
+  },
+  {
+    "name": "sepl_156.se1",
+    "size": 1072404,
+    "sha": "9a35ac6fa78f6462e473bfb7d27b87b27904233e",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_156.se1"
+  },
+  {
+    "name": "sepl_162.se1",
+    "size": 1067242,
+    "sha": "38505be50d507065f24f813400c791ab4b3f4a55",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_162.se1"
+  },
+  {
+    "name": "sepl_168.se1",
+    "size": 363998,
+    "sha": "c4126782fb9800b2c4e140fb7599c700480464b0",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_168.se1"
+  },
+  {
+    "name": "sepl_18.se1",
+    "size": 864591,
+    "sha": "7a804636f93bd9d8bb78816eb07c68f87262e754",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_18.se1"
+  },
+  {
+    "name": "sepl_24.se1",
+    "size": 865341,
+    "sha": "a244633595cf33f601af077adab3a92366c499fd",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_24.se1"
+  },
+  {
+    "name": "sepl_30.se1",
+    "size": 864958,
+    "sha": "36fd1d56987eb02b89995274bf98772eb438aaf5",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_30.se1"
+  },
+  {
+    "name": "sepl_36.se1",
+    "size": 864693,
+    "sha": "c850a786a9500ee6b6787f8b51e7bf6771f5ac54",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_36.se1"
+  },
+  {
+    "name": "sepl_42.se1",
+    "size": 870805,
+    "sha": "1ffd041a5ce6435fac83e83510b8636e0c728dbb",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_42.se1"
+  },
+  {
+    "name": "sepl_48.se1",
+    "size": 865803,
+    "sha": "249b4ceca999fcf77e544c5c657c3318017b4b02",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_48.se1"
+  },
+  {
+    "name": "sepl_54.se1",
+    "size": 868719,
+    "sha": "688bae997b3d9670b6cfd760dce8c518e96e2722",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_54.se1"
+  },
+  {
+    "name": "sepl_60.se1",
+    "size": 873737,
+    "sha": "dd2721b8794dd62ad2091e281f6b61572ef70c76",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_60.se1"
+  },
+  {
+    "name": "sepl_66.se1",
+    "size": 884075,
+    "sha": "cd99236fc1fe80999faac56a97046c2ce7f1e11e",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_66.se1"
+  },
+  {
+    "name": "sepl_72.se1",
+    "size": 903611,
+    "sha": "c0e5b6f50ca91c2413f9b6ea55c13a56992dad14",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_72.se1"
+  },
+  {
+    "name": "sepl_78.se1",
+    "size": 900619,
+    "sha": "396185251f1fafcc94639b808122717466940b94",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_78.se1"
+  },
+  {
+    "name": "sepl_84.se1",
+    "size": 918181,
+    "sha": "7282e8124cde38c6389c0407134eaa9d3d5dfd12",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_84.se1"
+  },
+  {
+    "name": "sepl_90.se1",
+    "size": 933286,
+    "sha": "b3704706ca24cb03c48e6c056996126053dccb47",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_90.se1"
+  },
+  {
+    "name": "sepl_96.se1",
+    "size": 944830,
+    "sha": "eb2172a47c1ed017dd061aa7e7f937f9982c4919",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sepl_96.se1"
+  },
+  {
+    "name": "seplm06.se1",
+    "size": 866999,
+    "sha": "75326746c00990779c36b6b56112d65b3168b3c7",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm06.se1"
+  },
+  {
+    "name": "seplm102.se1",
+    "size": 1039307,
+    "sha": "c12253a7d8d03adc4816393a4e94d5baa532d98f",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm102.se1"
+  },
+  {
+    "name": "seplm108.se1",
+    "size": 1047307,
+    "sha": "7b449589b5bd79621c9b24382a0829fc277111c7",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm108.se1"
+  },
+  {
+    "name": "seplm114.se1",
+    "size": 1061934,
+    "sha": "cf8c0ad51c16b0c805390ff525560bac4e70c57b",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm114.se1"
+  },
+  {
+    "name": "seplm12.se1",
+    "size": 870107,
+    "sha": "13a66db3b080d9eb88a241286fd2f23c7a266b6f",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm12.se1"
+  },
+  {
+    "name": "seplm120.se1",
+    "size": 1073952,
+    "sha": "03dcf5240621954db2647302ff163b60c4e5daf7",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm120.se1"
+  },
+  {
+    "name": "seplm126.se1",
+    "size": 1078013,
+    "sha": "af15aa1c809a0ce289c564651073b42766ec4a5f",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm126.se1"
+  },
+  {
+    "name": "seplm132.se1",
+    "size": 724601,
+    "sha": "c905e252baccc82ef601c4774a0884c77c2ae721",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm132.se1"
+  },
+  {
+    "name": "seplm18.se1",
+    "size": 875671,
+    "sha": "d8846e722164ac4759a54a95a58a04ae0d0a910f",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm18.se1"
+  },
+  {
+    "name": "seplm24.se1",
+    "size": 882383,
+    "sha": "c58bad7d2419e1e55a217f5b353a4106610e5a99",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm24.se1"
+  },
+  {
+    "name": "seplm30.se1",
+    "size": 890433,
+    "sha": "824ba64bfed7255c6337be1318d7d0f7ad89e9c1",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm30.se1"
+  },
+  {
+    "name": "seplm36.se1",
+    "size": 898285,
+    "sha": "353f49047785fc4e7d48e5b97d44e678eaf1aa53",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm36.se1"
+  },
+  {
+    "name": "seplm42.se1",
+    "size": 907609,
+    "sha": "3cb0ab9a0b88b69454d328e0eb044e525cc384a7",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm42.se1"
+  },
+  {
+    "name": "seplm48.se1",
+    "size": 919705,
+    "sha": "f6f9eb8d31c77643c09a5add17c3daa9ae4e63eb",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm48.se1"
+  },
+  {
+    "name": "seplm54.se1",
+    "size": 931408,
+    "sha": "5c4e656b3702fb4859262596d20c90c0d7a094aa",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm54.se1"
+  },
+  {
+    "name": "seplm60.se1",
+    "size": 947844,
+    "sha": "cc352ff3e953f33d8c9c24af4a5bc83ce16a6f2d",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm60.se1"
+  },
+  {
+    "name": "seplm66.se1",
+    "size": 961816,
+    "sha": "1b5c538a06e71b7fcbbfd5493ce0a81dbd3c5d7d",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm66.se1"
+  },
+  {
+    "name": "seplm72.se1",
+    "size": 974797,
+    "sha": "ffa67223b4a3e45f55303d95ebcd0e671748e07f",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm72.se1"
+  },
+  {
+    "name": "seplm78.se1",
+    "size": 982163,
+    "sha": "d4f61b2c1af08d1cb2711349efb2fce3f1e83590",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm78.se1"
+  },
+  {
+    "name": "seplm84.se1",
+    "size": 990801,
+    "sha": "d56f9b1101cba75fff5f0002ca2186d21e8b2eb1",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm84.se1"
+  },
+  {
+    "name": "seplm90.se1",
+    "size": 1013591,
+    "sha": "04f2e604d5f219570bf523b5cc65d3b30dd34a21",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm90.se1"
+  },
+  {
+    "name": "seplm96.se1",
+    "size": 1031263,
+    "sha": "368786c4f7aff1795fd380a185bf0a8cd22593b0",
+    "download_url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/seplm96.se1"
+  }
+]

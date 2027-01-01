@@ -1,0 +1,148 @@
+{
+  "training": [
+    "H01",
+    "H02"
+  ],
+  "evaluation": "H03 not fitted but already observed during investigation; not a blind holdout; H04 lacks timing",
+  "legacy_ut": true,
+  "constant_arcsec": 0.3687327700390597,
+  "affine_epoch_jd": 2461400.8506944445,
+  "affine_offset_arcsec": 0.39076722187019186,
+  "affine_slope_arcsec_per_day": 2.5837240598376204e-06,
+  "results": {
+    "constant": [
+      {
+        "id": "H01",
+        "correction_arcsec": 0.3687327700390597,
+        "max_planet_arcsec": 0.7053346554243944,
+        "max_cusp_arcsec": 0.5647576345268135,
+        "actual_ascendant_error_arcsec": 1.128899882451151,
+        "max_dasha_seconds": 275.244466,
+        "dasha_lords": 5
+      },
+      {
+        "id": "H02",
+        "correction_arcsec": 0.3687327700390597,
+        "max_planet_arcsec": 0.9498179496290504,
+        "max_cusp_arcsec": 0.8920797149812643,
+        "actual_ascendant_error_arcsec": 0.7651189498801614,
+        "max_dasha_seconds": 246.856348,
+        "dasha_lords": 5
+      },
+      {
+        "id": "H03",
+        "correction_arcsec": 0.3687327700390597,
+        "max_planet_arcsec": 0.8975605649311547,
+        "max_cusp_arcsec": 0.5516699061217878,
+        "actual_ascendant_error_arcsec": -0.14503297466035292,
+        "max_dasha_seconds": 4.165784,
+        "dasha_lords": 5
+      },
+      {
+        "id": "H04",
+        "correction_arcsec": 0.3687327700390597,
+        "max_planet_arcsec": 0.8230835937297343,
+        "max_cusp_arcsec": 0.9659456308099834,
+        "actual_ascendant_error_arcsec": 0.8920935168816868,
+        "max_dasha_seconds": null,
+        "dasha_lords": 0
+      }
+    ],
+    "affine_epoch": [
+      {
+        "id": "H01",
+        "correction_arcsec": 0.39076722187019186,
+        "max_planet_arcsec": 0.7273691072555266,
+        "max_cusp_arcsec": 0.5618451750819986,
+        "actual_ascendant_error_arcsec": 1.150934334282283,
+        "max_dasha_seconds": 0.25001,
+        "dasha_lords": 5
+      },
+      {
+        "id": "H02",
+        "correction_arcsec": 0.3466983182079275,
+        "max_planet_arcsec": 0.9277834977979182,
+        "max_cusp_arcsec": 0.8924098533043434,
+        "actual_ascendant_error_arcsec": 0.7430844980490292,
+        "max_dasha_seconds": 0.584982,
+        "dasha_lords": 5
+      },
+      {
+        "id": "H03",
+        "correction_arcsec": 0.38933842246510164,
+        "max_planet_arcsec": 0.9181662174114535,
+        "max_cusp_arcsec": 0.553382490295462,
+        "actual_ascendant_error_arcsec": -0.12442732228237219,
+        "max_dasha_seconds": 91.339501,
+        "dasha_lords": 5
+      },
+      {
+        "id": "H04",
+        "correction_arcsec": 0.4080385111125325,
+        "max_planet_arcsec": 0.8623893348044476,
+        "max_cusp_arcsec": 0.9618648595051127,
+        "actual_ascendant_error_arcsec": 0.9313992579564001,
+        "max_dasha_seconds": null,
+        "dasha_lords": 0
+      }
+    ]
+  },
+  "promoted_to_production": false,
+  "linear_ayanamsa_candidate": {
+    "meaning": "Two-epoch empirical linear precession model, H01 and H02 fitted; H03 already observed, so retrospective only",
+    "epoch_tt": 2415124.5,
+    "base_deg": 22.374612145027225,
+    "annual_rate_arcsec": 50.26084724471191,
+    "cases": [
+      {
+        "id": "H01",
+        "ayanamsa_deg": 24.143483263225775,
+        "max_planet_arcsec": 0.7273691072555266,
+        "max_cusp_arcsec": 0.5618451750819986,
+        "actual_ascendant_error_arcsec": 1.150934334282283,
+        "fortune_error_arcsec": 1.508239975100878,
+        "max_dasha_seconds": 0.25001,
+        "dasha_lords": 5,
+        "all_lords": 104,
+        "significator_groups": 48
+      },
+      {
+        "id": "H02",
+        "ayanamsa_deg": 23.491519884046454,
+        "max_planet_arcsec": 0.9277834977979182,
+        "max_cusp_arcsec": 0.8924098533043434,
+        "actual_ascendant_error_arcsec": 0.7430844980490292,
+        "fortune_error_arcsec": 0.7074272170939366,
+        "max_dasha_seconds": 0.584982,
+        "dasha_lords": 5,
+        "all_lords": 104,
+        "significator_groups": 48
+      },
+      {
+        "id": "H03",
+        "ayanamsa_deg": 24.12234534518076,
+        "max_planet_arcsec": 0.9105727560381638,
+        "max_cusp_arcsec": 0.5527513799506778,
+        "actual_ascendant_error_arcsec": -0.13202078365566194,
+        "fortune_error_arcsec": 0.4539492109188359,
+        "max_dasha_seconds": 56.393241,
+        "dasha_lords": 5,
+        "all_lords": 104,
+        "significator_groups": 48
+      },
+      {
+        "id": "H04",
+        "ayanamsa_deg": 24.39899785765207,
+        "max_planet_arcsec": 0.994433791299798,
+        "max_cusp_arcsec": 0.9481558291781766,
+        "actual_ascendant_error_arcsec": 1.0634437144517506,
+        "fortune_error_arcsec": 0.5914701952406176,
+        "max_dasha_seconds": null,
+        "dasha_lords": 0,
+        "all_lords": 104,
+        "significator_groups": 48
+      }
+    ],
+    "promoted_to_production": false
+  }
+}

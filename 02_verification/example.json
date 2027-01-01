@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "number": 74,
+  "division": {
+    "number": 74,
+    "start_arcsec": 377600,
+    "end_arcsec": 384000,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Jupiter"
+  },
+  "judgment_local": "2026-12-21T16:24:00+05:30",
+  "judgment_utc": "2026-12-21T10:54:00+00:00",
+  "julian_day_ut": 2461395.9541666666,
+  "latitude": 18.52,
+  "longitude": 73.86,
+  "ayanamsa_deg": 24.139696994742675,
+  "ayanamsa_mode": "kp",
+  "ephemeris": "swiss",
+  "ephemeris_files": [
+    {
+      "path": "/Users/llenn/Desktop/KP-Prashna/_shared/ephe/sepl_18.se1",
+      "sha256": "9f057b316b1890a7f9340d0bf92db96edbab4939dbcc54762b62f6a70a059eb0",
+      "official_git_blob": "7a804636f93bd9d8bb78816eb07c68f87262e754",
+      "start_jd": 2378496.5,
+      "end_jd": 2597651.3591467496,
+      "de_number": 441
+    },
+    {
+      "path": "/Users/llenn/Desktop/KP-Prashna/_shared/ephe/semo_18.se1",
+      "sha256": "1ca07bd67c24374d77226180c20a4f9996cba013697894810518e7eb582ca4f7",
+      "official_git_blob": "5427d9f885fd6cb9489584ade37e52c6abb4d407",
+      "start_jd": 2378487.555370702,
+      "end_jd": 2597656.4574524714,
+      "de_number": 441
+    }
+  ],
+  "ephemeris_revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+  "swisseph_version": "2.10.03",
+  "node": "mean",
+  "house_system": "Placidus",
+  "numbered_armc_deg": 35.212868665774714,
+  "actual_ascendant": {
+    "longitude": 42.65017958282314,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Rahu",
+    "sub_sub_lord": "Saturn"
+  },
+  "cusps": [
+    {
+      "house": 1,
+      "longitude": 104.88888888888889,
+      "sign": "Cancer",
+      "sign_lord": "Moon",
+      "nakshatra": "Pushya",
+      "star_lord": "Saturn",
+      "sub_lord": "Jupiter",
+      "sub_sub_lord": "Jupiter"
+    },
+    {
+      "house": 2,
+      "longitude": 131.40400370361917,
+      "sign": "Leo",
+      "sign_lord": "Sun",
+      "nakshatra": "Magha",
+      "star_lord": "Ketu",
+      "sub_lord": "Saturn",
+      "sub_sub_lord": "Jupiter"
+    },
+    {
+      "house": 3,
+      "longitude": 161.27736660147283,
+      "sign": "Virgo",
+      "sign_lord": "Mercury",
+      "nakshatra": "Hasta",
+      "star_lord": "Moon",
+      "sub_lord": "Mars",
+      "sub_sub_lord": "Jupiter"
+    },
+    {
+      "house": 4,
+      "longitude": 193.4286829847244,
+      "sign": "Libra",
+      "sign_lord": "Venus",
+      "nakshatra": "Swati",
+      "star_lord": "Rahu",
+      "sub_lord": "Mercury",
+      "sub_sub_lord": "Moon"
+    },
+    {
+      "house": 5,
+      "longitude": 225.32238636049004,
+      "sign": "Scorpio",
+      "sign_lord": "Mars",
+      "nakshatra": "Anuradha",
+      "star_lord": "Saturn",
+      "sub_lord": "Jupiter",
+      "sub_sub_lord": "Saturn"
+    },
+    {
+      "house": 6,
+      "longitude": 255.67929914390749,
+      "sign": "Sagittarius",
+      "sign_lord": "Jupiter",
+      "nakshatra": "Purva Ashadha",
+      "star_lord": "Venus",
+      "sub_lord": "Sun",
+      "sub_sub_lord": "Mars"
+    },
+    {
+      "house": 7,
+      "longitude": 284.8888888888889,
+      "sign": "Capricorn",
+      "sign_lord": "Saturn",
+      "nakshatra": "Shravana",
+      "star_lord": "Moon",
+      "sub_lord": "Jupiter",
+      "sub_sub_lord": "Venus"
+    },
+    {
+      "house": 8,
+      "longitude": 311.40400370361914,
+      "sign": "Aquarius",
+      "sign_lord": "Saturn",
+      "nakshatra": "Shatabhisha",
+      "star_lord": "Rahu",
+      "sub_lord": "Saturn",
+      "sub_sub_lord": "Venus"
+    },
+    {
+      "house": 9,
+      "longitude": 341.2773666014728,
+      "sign": "Pisces",
+      "sign_lord": "Jupiter",
+      "nakshatra": "Uttara Bhadrapada",
+      "star_lord": "Saturn",
+      "sub_lord": "Moon",
+      "sub_sub_lord": "Rahu"
+    },
+    {
+      "house": 10,
+      "longitude": 13.4286829847244,
+      "sign": "Aries",
+      "sign_lord": "Mars",
+      "nakshatra": "Bharani",
+      "star_lord": "Venus",
+      "sub_lord": "Venus",
+      "sub_sub_lord": "Venus"
+    },
+    {
+      "house": 11,
+      "longitude": 45.32238636049004,
+      "sign": "Taurus",
+      "sign_lord": "Venus",
+      "nakshatra": "Rohini",
+      "star_lord": "Moon",
+      "sub_lord": "Jupiter",
+      "sub_sub_lord": "Mars"
+    },
+    {
+      "house": 12,
+      "longitude": 75.6792991439075,
+      "sign": "Gemini",
+      "sign_lord": "Mercury",
+      "nakshatra": "Ardra",
+      "star_lord": "Rahu",
+      "sub_lord": "Venus",
+      "sub_sub_lord": "Sun"
+    }
+  ],
+  "planets": {
+    "Sun": {
+      "longitude": 245.43879945982704,
+      "speed_deg_per_day": 1.0178863523826696,
+      "retrograde": false,
+      "ephemeris_source": "swiss",
+      "house": 5,
+      "sign": "Sagittarius",
+      "sign_lord": "Jupiter",
+      "nakshatra": "Mula",
+      "star_lord": "Ketu",
+      "sub_lord": "Mars",
+      "sub_sub_lord": "Venus"
+    },
+    "Moon": {
+      "longitude": 28.746902397972942,
+      "speed_deg_per_day": 14.67870391459627,
+      "retrograde": false,
+      "ephemeris_source": "swiss",
+      "house": 10,
+      "sign": "Aries",
+      "sign_lord": "Mars",
+      "nakshatra": "Krittika",
+      "star_lord": "Sun",
+      "sub_lord": "Mars",
+      "sub_sub_lord": "Saturn"
+    },
+    "Mars": {
+      "longitude": 133.947916096003,
+      "speed_deg_per_day": 0.2199188149846309,
+      "retrograde": false,
+      "ephemeris_source": "swiss",
+      "house": 2,
+      "sign": "Leo",
+      "sign_lord": "Sun",
+      "nakshatra": "Purva Phalguni",
+      "star_lord": "Venus",
+      "sub_lord": "Venus",
+      "sub_sub_lord": "Moon"
+    },
+    "Mercury": {
+      "longitude": 239.10422377831176,
+      "speed_deg_per_day": 1.5600361399515683,
+      "retrograde": false,
+      "ephemeris_source": "swiss",
+      "house": 5,
+      "sign": "Scorpio",
+      "sign_lord": "Mars",
+      "nakshatra": "Jyeshtha",
+      "star_lord": "Mercury",
+      "sub_lord": "Saturn",
+      "sub_sub_lord": "Moon"
+    },
+    "Jupiter": {
+      "longitude": 122.76890584004914,
+      "speed_deg_per_day": -0.027512935101409033,
+      "retrograde": true,
+      "ephemeris_source": "swiss",
+      "house": 1,
+      "sign": "Leo",
+      "sign_lord": "Sun",
+      "nakshatra": "Magha",
+      "star_lord": "Ketu",
+      "sub_lord": "Venus",
+      "sub_sub_lord": "Mercury"
+    },
+    "Venus": {
+      "longitude": 199.2834385357464,
+      "speed_deg_per_day": 0.9028465784459682,
+      "retrograde": false,
+      "ephemeris_source": "swiss",
+      "house": 4,
+      "sign": "Libra",
+      "sign_lord": "Venus",
+      "nakshatra": "Swati",
+      "star_lord": "Rahu",
+      "sub_lord": "Mars",
+      "sub_sub_lord": "Rahu"
+    },
+    "Saturn": {
+      "longitude": 343.89158425213765,
+      "speed_deg_per_day": 0.019070416265315075,
+      "retrograde": false,
+      "ephemeris_source": "swiss",
+      "house": 9,
+      "sign": "Pisces",
+      "sign_lord": "Jupiter",
+      "nakshatra": "Uttara Bhadrapada",
+      "star_lord": "Saturn",
+      "sub_lord": "Rahu",
+      "sub_sub_lord": "Mercury"
+    },
+    "Rahu": {
+      "longitude": 299.26252914255593,
+      "speed_deg_per_day": -0.05299196199255692,
+      "retrograde": true,
+      "ephemeris_source": "mean_node_model",
+      "house": 7,
+      "sign": "Capricorn",
+      "sign_lord": "Saturn",
+      "nakshatra": "Dhanishta",
+      "star_lord": "Mars",
+      "sub_lord": "Saturn",
+      "sub_sub_lord": "Moon"
+    },
+    "Ketu": {
+      "longitude": 119.26252914255593,
+      "speed_deg_per_day": -0.05299196199255692,
+      "retrograde": true,
+      "ephemeris_source": "opposite_rahu",
+      "house": 1,
+      "sign": "Cancer",
+      "sign_lord": "Moon",
+      "nakshatra": "Ashlesha",
+      "star_lord": "Mercury",
+      "sub_lord": "Saturn",
+      "sub_sub_lord": "Moon"
+    }
+  },
+  "significators": {
+    "1": {
+      "A_star_of_occupant": [
+        "Sun",
+        "Jupiter"
+      ],
+      "B_occupant": [
+        "Jupiter",
+        "Ketu"
+      ],
+      "C_star_of_owner": [],
+      "D_owner": [
+        "Moon"
+      ]
+    },
+    "2": {
+      "A_star_of_occupant": [
+        "Rahu"
+      ],
+      "B_occupant": [
+        "Mars"
+      ],
+      "C_star_of_owner": [
+        "Moon"
+      ],
+      "D_owner": [
+        "Sun"
+      ]
+    },
+    "3": {
+      "A_star_of_occupant": [],
+      "B_occupant": [],
+      "C_star_of_owner": [
+        "Mercury",
+        "Ketu"
+      ],
+      "D_owner": [
+        "Mercury"
+      ]
+    },
+    "4": {
+      "A_star_of_occupant": [
+        "Mars"
+      ],
+      "B_occupant": [
+        "Venus"
+      ],
+      "C_star_of_owner": [
+        "Mars"
+      ],
+      "D_owner": [
+        "Venus"
+      ]
+    },
+    "5": {
+      "A_star_of_occupant": [
+        "Moon",
+        "Mercury",
+        "Ketu"
+      ],
+      "B_occupant": [
+        "Sun",
+        "Mercury"
+      ],
+      "C_star_of_owner": [
+        "Rahu"
+      ],
+      "D_owner": [
+        "Mars"
+      ]
+    },
+    "6": {
+      "A_star_of_occupant": [],
+      "B_occupant": [],
+      "C_star_of_owner": [],
+      "D_owner": [
+        "Jupiter"
+      ]
+    },
+    "7": {
+      "A_star_of_occupant": [
+        "Venus"
+      ],
+      "B_occupant": [
+        "Rahu"
+      ],
+      "C_star_of_owner": [
+        "Saturn"
+      ],
+      "D_owner": [
+        "Saturn"
+      ]
+    },
+    "8": {
+      "A_star_of_occupant": [],
+      "B_occupant": [],
+      "C_star_of_owner": [
+        "Saturn"
+      ],
+      "D_owner": [
+        "Saturn"
+      ]
+    },
+    "9": {
+      "A_star_of_occupant": [
+        "Saturn"
+      ],
+      "B_occupant": [
+        "Saturn"
+      ],
+      "C_star_of_owner": [],
+      "D_owner": [
+        "Jupiter"
+      ]
+    },
+    "10": {
+      "A_star_of_occupant": [],
+      "B_occupant": [
+        "Moon"
+      ],
+      "C_star_of_owner": [
+        "Rahu"
+      ],
+      "D_owner": [
+        "Mars"
+      ]
+    },
+    "11": {
+      "A_star_of_occupant": [],
+      "B_occupant": [],
+      "C_star_of_owner": [
+        "Mars"
+      ],
+      "D_owner": [
+        "Venus"
+      ]
+    },
+    "12": {
+      "A_star_of_occupant": [],
+      "B_occupant": [],
+      "C_star_of_owner": [
+        "Mercury",
+        "Ketu"
+      ],
+      "D_owner": [
+        "Mercury"
+      ]
+    }
+  },
+  "ruling_factors": {
+    "actual_asc_star": "Moon",
+    "actual_asc_sign": "Venus",
+    "moon_star": "Sun",
+    "moon_sign": "Mars",
+    "civil_weekday_lord": "Moon",
+    "sunrise_weekday_lord": "Moon",
+    "preceding_sunrise_jd": 2461395.563861097,
+    "preceding_sunrise_local": "2026-12-21T07:01:57.598804+05:30"
+  },
+  "dasha_balance": {
+    "lord": "Sun",
+    "remaining_fraction": 0.8439823201520295,
+    "remaining_years": 5.063893920912177
+  },
+  "vimshottari": {
+    "year_days": 365.25,
+    "mahadasha": {
+      "lord": "Sun",
+      "start_jd": 2461054.04142128,
+      "end_jd": 2463245.54142128
+    },
+    "antardasha": {
+      "lord": "Mars",
+      "start_jd": 2461346.24142128,
+      "end_jd": 2461474.07892128
+    },
+    "pratyantardasha": {
+      "lord": "Saturn",
+      "start_jd": 2461389.91923378,
+      "end_jd": 2461410.1601712797
+    },
+    "mahadashas": [
+      {
+        "lord": "Sun",
+        "start_jd": 2461054.04142128,
+        "end_jd": 2463245.54142128
+      },
+      {
+        "lord": "Moon",
+        "start_jd": 2463245.54142128,
+        "end_jd": 2466898.04142128
+      },
+      {
+        "lord": "Mars",
+        "start_jd": 2466898.04142128,
+        "end_jd": 2469454.79142128
+      },
+      {
+        "lord": "Rahu",
+        "start_jd": 2469454.79142128,
+        "end_jd": 2476029.29142128
+      },
+      {
+        "lord": "Jupiter",
+        "start_jd": 2476029.29142128,
+        "end_jd": 2481873.29142128
+      },
+      {
+        "lord": "Saturn",
+        "start_jd": 2481873.29142128,
+        "end_jd": 2488813.04142128
+      },
+      {
+        "lord": "Mercury",
+        "start_jd": 2488813.04142128,
+        "end_jd": 2495022.29142128
+      },
+      {
+        "lord": "Ketu",
+        "start_jd": 2495022.29142128,
+        "end_jd": 2497579.04142128
+      },
+      {
+        "lord": "Venus",
+        "start_jd": 2497579.04142128,
+        "end_jd": 2504884.04142128
+      }
+    ],
+    "antardashas_in_current_mahadasha": [
+      {
+        "lord": "Sun",
+        "start_jd": 2461054.04142128,
+        "end_jd": 2461163.61642128
+      },
+      {
+        "lord": "Moon",
+        "start_jd": 2461163.61642128,
+        "end_jd": 2461346.24142128
+      },
+      {
+        "lord": "Mars",
+        "start_jd": 2461346.24142128,
+        "end_jd": 2461474.07892128
+      },
+      {
+        "lord": "Rahu",
+        "start_jd": 2461474.07892128,
+        "end_jd": 2461802.80392128
+      },
+      {
+        "lord": "Jupiter",
+        "start_jd": 2461802.80392128,
+        "end_jd": 2462095.0039212797
+      },
+      {
+        "lord": "Saturn",
+        "start_jd": 2462095.0039212797,
+        "end_jd": 2462441.99142128
+      },
+      {
+        "lord": "Mercury",
+        "start_jd": 2462441.99142128,
+        "end_jd": 2462752.45392128
+      },
+      {
+        "lord": "Ketu",
+        "start_jd": 2462752.45392128,
+        "end_jd": 2462880.29142128
+      },
+      {
+        "lord": "Venus",
+        "start_jd": 2462880.29142128,
+        "end_jd": 2463245.54142128
+      }
+    ],
+    "pratyantardashas_in_current_antardasha": [
+      {
+        "lord": "Mars",
+        "start_jd": 2461346.24142128,
+        "end_jd": 2461353.69860878
+      },
+      {
+        "lord": "Rahu",
+        "start_jd": 2461353.69860878,
+        "end_jd": 2461372.87423378
+      },
+      {
+        "lord": "Jupiter",
+        "start_jd": 2461372.87423378,
+        "end_jd": 2461389.91923378
+      },
+      {
+        "lord": "Saturn",
+        "start_jd": 2461389.91923378,
+        "end_jd": 2461410.1601712797
+      },
+      {
+        "lord": "Mercury",
+        "start_jd": 2461410.1601712797,
+        "end_jd": 2461428.2704837797
+      },
+      {
+        "lord": "Ketu",
+        "start_jd": 2461428.2704837797,
+        "end_jd": 2461435.7276712796
+      },
+      {
+        "lord": "Venus",
+        "start_jd": 2461435.7276712796,
+        "end_jd": 2461457.03392128
+      },
+      {
+        "lord": "Sun",
+        "start_jd": 2461457.03392128,
+        "end_jd": 2461463.4257962797
+      },
+      {
+        "lord": "Moon",
+        "start_jd": 2461463.4257962797,
+        "end_jd": 2461474.07892128
+      }
+    ]
+  }
+}

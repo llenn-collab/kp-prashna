@@ -1,0 +1,71 @@
+test_default_official_files (test_ephemeris.TestEphemeris.test_default_official_files) ... FAIL
+test_empty_directory (test_ephemeris.TestEphemeris.test_empty_directory) ... FAIL
+test_environment_override_not_allowed (test_ephemeris.TestEphemeris.test_environment_override_not_allowed) ... FAIL
+test_missing_moon_file (test_ephemeris.TestEphemeris.test_missing_moon_file) ... FAIL
+test_reject_moshier (test_ephemeris.TestEphemeris.test_reject_moshier) ... FAIL
+test_true_node (test_ephemeris.TestEphemeris.test_true_node) ... ERROR
+
+======================================================================
+ERROR: test_true_node (test_ephemeris.TestEphemeris.test_true_node)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_ephemeris.py", line 38, in test_true_node
+    self.assertEqual(json.loads(p.stdout)['planets']['Rahu']['ephemeris_source'],'swiss')
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'ephemeris_source'
+
+======================================================================
+FAIL: test_default_official_files (test_ephemeris.TestEphemeris.test_default_official_files)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_ephemeris.py", line 11, in test_default_official_files
+    self.assertEqual(d['ephemeris'],'swiss')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'moshier' != 'swiss'
+- moshier
++ swiss
+
+
+======================================================================
+FAIL: test_empty_directory (test_ephemeris.TestEphemeris.test_empty_directory)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_ephemeris.py", line 21, in test_empty_directory
+    self.assertNotEqual(p.returncode,0)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: 0 == 0
+
+======================================================================
+FAIL: test_environment_override_not_allowed (test_ephemeris.TestEphemeris.test_environment_override_not_allowed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_ephemeris.py", line 34, in test_environment_override_not_allowed
+    self.assertEqual(json.loads(p.stdout)['ephemeris'],'swiss')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'moshier' != 'swiss'
+- moshier
++ swiss
+
+
+======================================================================
+FAIL: test_missing_moon_file (test_ephemeris.TestEphemeris.test_missing_moon_file)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_ephemeris.py", line 28, in test_missing_moon_file
+    self.assertNotEqual(p.returncode,0)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: 0 == 0
+
+======================================================================
+FAIL: test_reject_moshier (test_ephemeris.TestEphemeris.test_reject_moshier)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_ephemeris.py", line 16, in test_reject_moshier
+    self.assertNotEqual(p.returncode,0)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: 0 == 0
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.186s
+
+FAILED (failures=5, errors=1)

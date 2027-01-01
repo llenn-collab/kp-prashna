@@ -1,0 +1,60 @@
+test_cycle_repeats_at_120_years (test_stellar_revision.RevisedEngine.test_cycle_repeats_at_120_years) ... ERROR
+test_london_apparent_civil_geometry (test_stellar_revision.RevisedEngine.test_london_apparent_civil_geometry) ... ERROR
+test_outer_planets_are_auxiliary_not_significators (test_stellar_revision.RevisedEngine.test_outer_planets_are_auxiliary_not_significators) ... ERROR
+test_query_before_chart_no_active_period (test_stellar_revision.RevisedEngine.test_query_before_chart_no_active_period) ... ERROR
+test_query_does_not_change_birth_anchor (test_stellar_revision.RevisedEngine.test_query_does_not_change_birth_anchor) ... ERROR
+test_query_requires_offset (test_stellar_revision.RevisedEngine.test_query_requires_offset) ... ERROR
+
+======================================================================
+ERROR: test_cycle_repeats_at_120_years (test_stellar_revision.RevisedEngine.test_cycle_repeats_at_120_years)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_revision.py", line 24, in test_cycle_repeats_at_120_years
+    a=vimshottari(0,jd,y,query_jd=jd)
+TypeError: vimshottari() got an unexpected keyword argument 'query_jd'
+
+======================================================================
+ERROR: test_london_apparent_civil_geometry (test_stellar_revision.RevisedEngine.test_london_apparent_civil_geometry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_revision.py", line 39, in test_london_apparent_civil_geometry
+    d=chart(117,at,51.50853,-.12574,mode='kp-new',cusp_latitude_model='geocentric',time_scale_model='utc-tt',house_frame_model='apparent-civil')
+TypeError: chart() got an unexpected keyword argument 'house_frame_model'
+
+======================================================================
+ERROR: test_outer_planets_are_auxiliary_not_significators (test_stellar_revision.RevisedEngine.test_outer_planets_are_auxiliary_not_significators)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_revision.py", line 51, in test_outer_planets_are_auxiliary_not_significators
+    a=chart(*args,**opts)
+TypeError: chart() got an unexpected keyword argument 'house_frame_model'
+
+======================================================================
+ERROR: test_query_before_chart_no_active_period (test_stellar_revision.RevisedEngine.test_query_before_chart_no_active_period)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_revision.py", line 30, in test_query_before_chart_no_active_period
+    d=vimshottari(0,2451545.,query_jd=2451544.)
+TypeError: vimshottari() got an unexpected keyword argument 'query_jd'
+
+======================================================================
+ERROR: test_query_does_not_change_birth_anchor (test_stellar_revision.RevisedEngine.test_query_does_not_change_birth_anchor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_revision.py", line 16, in test_query_does_not_change_birth_anchor
+    after=chart(74,at,19.9975,73.7898,dasha_at=query,**opts)
+TypeError: chart() got an unexpected keyword argument 'dasha_at'
+
+======================================================================
+ERROR: test_query_requires_offset (test_stellar_revision.RevisedEngine.test_query_requires_offset)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_revision.py", line 36, in test_query_requires_offset
+    PrashnaRequest(117,datetime.fromisoformat('2026-12-26T13:55:00+05:30'),19.9975,73.7898,dasha_at=datetime(2026,12,26))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: PrashnaRequest.__init__() got an unexpected keyword argument 'dasha_at'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+FAILED (errors=6)

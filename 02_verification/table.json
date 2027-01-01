@@ -1,0 +1,2492 @@
+[
+  {
+    "number": 1,
+    "start_arcsec": 0,
+    "end_arcsec": 2800,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Ashwini",
+    "star_lord": "Ketu",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 2,
+    "start_arcsec": 2800,
+    "end_arcsec": 10800,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Ashwini",
+    "star_lord": "Ketu",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 3,
+    "start_arcsec": 10800,
+    "end_arcsec": 13200,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Ashwini",
+    "star_lord": "Ketu",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 4,
+    "start_arcsec": 13200,
+    "end_arcsec": 17200,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Ashwini",
+    "star_lord": "Ketu",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 5,
+    "start_arcsec": 17200,
+    "end_arcsec": 20000,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Ashwini",
+    "star_lord": "Ketu",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 6,
+    "start_arcsec": 20000,
+    "end_arcsec": 27200,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Ashwini",
+    "star_lord": "Ketu",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 7,
+    "start_arcsec": 27200,
+    "end_arcsec": 33600,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Ashwini",
+    "star_lord": "Ketu",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 8,
+    "start_arcsec": 33600,
+    "end_arcsec": 41200,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Ashwini",
+    "star_lord": "Ketu",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 9,
+    "start_arcsec": 41200,
+    "end_arcsec": 48000,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Ashwini",
+    "star_lord": "Ketu",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 10,
+    "start_arcsec": 48000,
+    "end_arcsec": 56000,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Bharani",
+    "star_lord": "Venus",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 11,
+    "start_arcsec": 56000,
+    "end_arcsec": 58400,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Bharani",
+    "star_lord": "Venus",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 12,
+    "start_arcsec": 58400,
+    "end_arcsec": 62400,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Bharani",
+    "star_lord": "Venus",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 13,
+    "start_arcsec": 62400,
+    "end_arcsec": 65200,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Bharani",
+    "star_lord": "Venus",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 14,
+    "start_arcsec": 65200,
+    "end_arcsec": 72400,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Bharani",
+    "star_lord": "Venus",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 15,
+    "start_arcsec": 72400,
+    "end_arcsec": 78800,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Bharani",
+    "star_lord": "Venus",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 16,
+    "start_arcsec": 78800,
+    "end_arcsec": 86400,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Bharani",
+    "star_lord": "Venus",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 17,
+    "start_arcsec": 86400,
+    "end_arcsec": 93200,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Bharani",
+    "star_lord": "Venus",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 18,
+    "start_arcsec": 93200,
+    "end_arcsec": 96000,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Bharani",
+    "star_lord": "Venus",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 19,
+    "start_arcsec": 96000,
+    "end_arcsec": 98400,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 20,
+    "start_arcsec": 98400,
+    "end_arcsec": 102400,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 21,
+    "start_arcsec": 102400,
+    "end_arcsec": 105200,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 22,
+    "start_arcsec": 105200,
+    "end_arcsec": 108000,
+    "sign": "Aries",
+    "sign_lord": "Mars",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 23,
+    "start_arcsec": 108000,
+    "end_arcsec": 112400,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 24,
+    "start_arcsec": 112400,
+    "end_arcsec": 118800,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 25,
+    "start_arcsec": 118800,
+    "end_arcsec": 126400,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 26,
+    "start_arcsec": 126400,
+    "end_arcsec": 133200,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 27,
+    "start_arcsec": 133200,
+    "end_arcsec": 136000,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 28,
+    "start_arcsec": 136000,
+    "end_arcsec": 144000,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Krittika",
+    "star_lord": "Sun",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 29,
+    "start_arcsec": 144000,
+    "end_arcsec": 148000,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 30,
+    "start_arcsec": 148000,
+    "end_arcsec": 150800,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 31,
+    "start_arcsec": 150800,
+    "end_arcsec": 158000,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 32,
+    "start_arcsec": 158000,
+    "end_arcsec": 164400,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 33,
+    "start_arcsec": 164400,
+    "end_arcsec": 172000,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 34,
+    "start_arcsec": 172000,
+    "end_arcsec": 178800,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 35,
+    "start_arcsec": 178800,
+    "end_arcsec": 181600,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 36,
+    "start_arcsec": 181600,
+    "end_arcsec": 189600,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 37,
+    "start_arcsec": 189600,
+    "end_arcsec": 192000,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Rohini",
+    "star_lord": "Moon",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 38,
+    "start_arcsec": 192000,
+    "end_arcsec": 194800,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Mrigashira",
+    "star_lord": "Mars",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 39,
+    "start_arcsec": 194800,
+    "end_arcsec": 202000,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Mrigashira",
+    "star_lord": "Mars",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 40,
+    "start_arcsec": 202000,
+    "end_arcsec": 208400,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Mrigashira",
+    "star_lord": "Mars",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 41,
+    "start_arcsec": 208400,
+    "end_arcsec": 216000,
+    "sign": "Taurus",
+    "sign_lord": "Venus",
+    "nakshatra": "Mrigashira",
+    "star_lord": "Mars",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 42,
+    "start_arcsec": 216000,
+    "end_arcsec": 222800,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Mrigashira",
+    "star_lord": "Mars",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 43,
+    "start_arcsec": 222800,
+    "end_arcsec": 225600,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Mrigashira",
+    "star_lord": "Mars",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 44,
+    "start_arcsec": 225600,
+    "end_arcsec": 233600,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Mrigashira",
+    "star_lord": "Mars",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 45,
+    "start_arcsec": 233600,
+    "end_arcsec": 236000,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Mrigashira",
+    "star_lord": "Mars",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 46,
+    "start_arcsec": 236000,
+    "end_arcsec": 240000,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Mrigashira",
+    "star_lord": "Mars",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 47,
+    "start_arcsec": 240000,
+    "end_arcsec": 247200,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Ardra",
+    "star_lord": "Rahu",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 48,
+    "start_arcsec": 247200,
+    "end_arcsec": 253600,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Ardra",
+    "star_lord": "Rahu",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 49,
+    "start_arcsec": 253600,
+    "end_arcsec": 261200,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Ardra",
+    "star_lord": "Rahu",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 50,
+    "start_arcsec": 261200,
+    "end_arcsec": 268000,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Ardra",
+    "star_lord": "Rahu",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 51,
+    "start_arcsec": 268000,
+    "end_arcsec": 270800,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Ardra",
+    "star_lord": "Rahu",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 52,
+    "start_arcsec": 270800,
+    "end_arcsec": 278800,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Ardra",
+    "star_lord": "Rahu",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 53,
+    "start_arcsec": 278800,
+    "end_arcsec": 281200,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Ardra",
+    "star_lord": "Rahu",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 54,
+    "start_arcsec": 281200,
+    "end_arcsec": 285200,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Ardra",
+    "star_lord": "Rahu",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 55,
+    "start_arcsec": 285200,
+    "end_arcsec": 288000,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Ardra",
+    "star_lord": "Rahu",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 56,
+    "start_arcsec": 288000,
+    "end_arcsec": 294400,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 57,
+    "start_arcsec": 294400,
+    "end_arcsec": 302000,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 58,
+    "start_arcsec": 302000,
+    "end_arcsec": 308800,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 59,
+    "start_arcsec": 308800,
+    "end_arcsec": 311600,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 60,
+    "start_arcsec": 311600,
+    "end_arcsec": 319600,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 61,
+    "start_arcsec": 319600,
+    "end_arcsec": 322000,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 62,
+    "start_arcsec": 322000,
+    "end_arcsec": 324000,
+    "sign": "Gemini",
+    "sign_lord": "Mercury",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 63,
+    "start_arcsec": 324000,
+    "end_arcsec": 326000,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 64,
+    "start_arcsec": 326000,
+    "end_arcsec": 328800,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 65,
+    "start_arcsec": 328800,
+    "end_arcsec": 336000,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Punarvasu",
+    "star_lord": "Jupiter",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 66,
+    "start_arcsec": 336000,
+    "end_arcsec": 343600,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 67,
+    "start_arcsec": 343600,
+    "end_arcsec": 350400,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 68,
+    "start_arcsec": 350400,
+    "end_arcsec": 353200,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 69,
+    "start_arcsec": 353200,
+    "end_arcsec": 361200,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 70,
+    "start_arcsec": 361200,
+    "end_arcsec": 363600,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 71,
+    "start_arcsec": 363600,
+    "end_arcsec": 367600,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 72,
+    "start_arcsec": 367600,
+    "end_arcsec": 370400,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 73,
+    "start_arcsec": 370400,
+    "end_arcsec": 377600,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 74,
+    "start_arcsec": 377600,
+    "end_arcsec": 384000,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Pushya",
+    "star_lord": "Saturn",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 75,
+    "start_arcsec": 384000,
+    "end_arcsec": 390800,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Ashlesha",
+    "star_lord": "Mercury",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 76,
+    "start_arcsec": 390800,
+    "end_arcsec": 393600,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Ashlesha",
+    "star_lord": "Mercury",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 77,
+    "start_arcsec": 393600,
+    "end_arcsec": 401600,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Ashlesha",
+    "star_lord": "Mercury",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 78,
+    "start_arcsec": 401600,
+    "end_arcsec": 404000,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Ashlesha",
+    "star_lord": "Mercury",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 79,
+    "start_arcsec": 404000,
+    "end_arcsec": 408000,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Ashlesha",
+    "star_lord": "Mercury",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 80,
+    "start_arcsec": 408000,
+    "end_arcsec": 410800,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Ashlesha",
+    "star_lord": "Mercury",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 81,
+    "start_arcsec": 410800,
+    "end_arcsec": 418000,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Ashlesha",
+    "star_lord": "Mercury",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 82,
+    "start_arcsec": 418000,
+    "end_arcsec": 424400,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Ashlesha",
+    "star_lord": "Mercury",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 83,
+    "start_arcsec": 424400,
+    "end_arcsec": 432000,
+    "sign": "Cancer",
+    "sign_lord": "Moon",
+    "nakshatra": "Ashlesha",
+    "star_lord": "Mercury",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 84,
+    "start_arcsec": 432000,
+    "end_arcsec": 434800,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Magha",
+    "star_lord": "Ketu",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 85,
+    "start_arcsec": 434800,
+    "end_arcsec": 442800,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Magha",
+    "star_lord": "Ketu",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 86,
+    "start_arcsec": 442800,
+    "end_arcsec": 445200,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Magha",
+    "star_lord": "Ketu",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 87,
+    "start_arcsec": 445200,
+    "end_arcsec": 449200,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Magha",
+    "star_lord": "Ketu",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 88,
+    "start_arcsec": 449200,
+    "end_arcsec": 452000,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Magha",
+    "star_lord": "Ketu",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 89,
+    "start_arcsec": 452000,
+    "end_arcsec": 459200,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Magha",
+    "star_lord": "Ketu",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 90,
+    "start_arcsec": 459200,
+    "end_arcsec": 465600,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Magha",
+    "star_lord": "Ketu",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 91,
+    "start_arcsec": 465600,
+    "end_arcsec": 473200,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Magha",
+    "star_lord": "Ketu",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 92,
+    "start_arcsec": 473200,
+    "end_arcsec": 480000,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Magha",
+    "star_lord": "Ketu",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 93,
+    "start_arcsec": 480000,
+    "end_arcsec": 488000,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Purva Phalguni",
+    "star_lord": "Venus",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 94,
+    "start_arcsec": 488000,
+    "end_arcsec": 490400,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Purva Phalguni",
+    "star_lord": "Venus",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 95,
+    "start_arcsec": 490400,
+    "end_arcsec": 494400,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Purva Phalguni",
+    "star_lord": "Venus",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 96,
+    "start_arcsec": 494400,
+    "end_arcsec": 497200,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Purva Phalguni",
+    "star_lord": "Venus",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 97,
+    "start_arcsec": 497200,
+    "end_arcsec": 504400,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Purva Phalguni",
+    "star_lord": "Venus",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 98,
+    "start_arcsec": 504400,
+    "end_arcsec": 510800,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Purva Phalguni",
+    "star_lord": "Venus",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 99,
+    "start_arcsec": 510800,
+    "end_arcsec": 518400,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Purva Phalguni",
+    "star_lord": "Venus",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 100,
+    "start_arcsec": 518400,
+    "end_arcsec": 525200,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Purva Phalguni",
+    "star_lord": "Venus",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 101,
+    "start_arcsec": 525200,
+    "end_arcsec": 528000,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Purva Phalguni",
+    "star_lord": "Venus",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 102,
+    "start_arcsec": 528000,
+    "end_arcsec": 530400,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 103,
+    "start_arcsec": 530400,
+    "end_arcsec": 534400,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 104,
+    "start_arcsec": 534400,
+    "end_arcsec": 537200,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 105,
+    "start_arcsec": 537200,
+    "end_arcsec": 540000,
+    "sign": "Leo",
+    "sign_lord": "Sun",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 106,
+    "start_arcsec": 540000,
+    "end_arcsec": 544400,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 107,
+    "start_arcsec": 544400,
+    "end_arcsec": 550800,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 108,
+    "start_arcsec": 550800,
+    "end_arcsec": 558400,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 109,
+    "start_arcsec": 558400,
+    "end_arcsec": 565200,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 110,
+    "start_arcsec": 565200,
+    "end_arcsec": 568000,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 111,
+    "start_arcsec": 568000,
+    "end_arcsec": 576000,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Uttara Phalguni",
+    "star_lord": "Sun",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 112,
+    "start_arcsec": 576000,
+    "end_arcsec": 580000,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Hasta",
+    "star_lord": "Moon",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 113,
+    "start_arcsec": 580000,
+    "end_arcsec": 582800,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Hasta",
+    "star_lord": "Moon",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 114,
+    "start_arcsec": 582800,
+    "end_arcsec": 590000,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Hasta",
+    "star_lord": "Moon",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 115,
+    "start_arcsec": 590000,
+    "end_arcsec": 596400,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Hasta",
+    "star_lord": "Moon",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 116,
+    "start_arcsec": 596400,
+    "end_arcsec": 604000,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Hasta",
+    "star_lord": "Moon",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 117,
+    "start_arcsec": 604000,
+    "end_arcsec": 610800,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Hasta",
+    "star_lord": "Moon",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 118,
+    "start_arcsec": 610800,
+    "end_arcsec": 613600,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Hasta",
+    "star_lord": "Moon",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 119,
+    "start_arcsec": 613600,
+    "end_arcsec": 621600,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Hasta",
+    "star_lord": "Moon",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 120,
+    "start_arcsec": 621600,
+    "end_arcsec": 624000,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Hasta",
+    "star_lord": "Moon",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 121,
+    "start_arcsec": 624000,
+    "end_arcsec": 626800,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Chitra",
+    "star_lord": "Mars",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 122,
+    "start_arcsec": 626800,
+    "end_arcsec": 634000,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Chitra",
+    "star_lord": "Mars",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 123,
+    "start_arcsec": 634000,
+    "end_arcsec": 640400,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Chitra",
+    "star_lord": "Mars",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 124,
+    "start_arcsec": 640400,
+    "end_arcsec": 648000,
+    "sign": "Virgo",
+    "sign_lord": "Mercury",
+    "nakshatra": "Chitra",
+    "star_lord": "Mars",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 125,
+    "start_arcsec": 648000,
+    "end_arcsec": 654800,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Chitra",
+    "star_lord": "Mars",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 126,
+    "start_arcsec": 654800,
+    "end_arcsec": 657600,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Chitra",
+    "star_lord": "Mars",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 127,
+    "start_arcsec": 657600,
+    "end_arcsec": 665600,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Chitra",
+    "star_lord": "Mars",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 128,
+    "start_arcsec": 665600,
+    "end_arcsec": 668000,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Chitra",
+    "star_lord": "Mars",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 129,
+    "start_arcsec": 668000,
+    "end_arcsec": 672000,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Chitra",
+    "star_lord": "Mars",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 130,
+    "start_arcsec": 672000,
+    "end_arcsec": 679200,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Swati",
+    "star_lord": "Rahu",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 131,
+    "start_arcsec": 679200,
+    "end_arcsec": 685600,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Swati",
+    "star_lord": "Rahu",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 132,
+    "start_arcsec": 685600,
+    "end_arcsec": 693200,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Swati",
+    "star_lord": "Rahu",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 133,
+    "start_arcsec": 693200,
+    "end_arcsec": 700000,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Swati",
+    "star_lord": "Rahu",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 134,
+    "start_arcsec": 700000,
+    "end_arcsec": 702800,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Swati",
+    "star_lord": "Rahu",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 135,
+    "start_arcsec": 702800,
+    "end_arcsec": 710800,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Swati",
+    "star_lord": "Rahu",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 136,
+    "start_arcsec": 710800,
+    "end_arcsec": 713200,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Swati",
+    "star_lord": "Rahu",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 137,
+    "start_arcsec": 713200,
+    "end_arcsec": 717200,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Swati",
+    "star_lord": "Rahu",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 138,
+    "start_arcsec": 717200,
+    "end_arcsec": 720000,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Swati",
+    "star_lord": "Rahu",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 139,
+    "start_arcsec": 720000,
+    "end_arcsec": 726400,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 140,
+    "start_arcsec": 726400,
+    "end_arcsec": 734000,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 141,
+    "start_arcsec": 734000,
+    "end_arcsec": 740800,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 142,
+    "start_arcsec": 740800,
+    "end_arcsec": 743600,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 143,
+    "start_arcsec": 743600,
+    "end_arcsec": 751600,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 144,
+    "start_arcsec": 751600,
+    "end_arcsec": 754000,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 145,
+    "start_arcsec": 754000,
+    "end_arcsec": 756000,
+    "sign": "Libra",
+    "sign_lord": "Venus",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 146,
+    "start_arcsec": 756000,
+    "end_arcsec": 758000,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 147,
+    "start_arcsec": 758000,
+    "end_arcsec": 760800,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 148,
+    "start_arcsec": 760800,
+    "end_arcsec": 768000,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Vishakha",
+    "star_lord": "Jupiter",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 149,
+    "start_arcsec": 768000,
+    "end_arcsec": 775600,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Anuradha",
+    "star_lord": "Saturn",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 150,
+    "start_arcsec": 775600,
+    "end_arcsec": 782400,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Anuradha",
+    "star_lord": "Saturn",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 151,
+    "start_arcsec": 782400,
+    "end_arcsec": 785200,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Anuradha",
+    "star_lord": "Saturn",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 152,
+    "start_arcsec": 785200,
+    "end_arcsec": 793200,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Anuradha",
+    "star_lord": "Saturn",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 153,
+    "start_arcsec": 793200,
+    "end_arcsec": 795600,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Anuradha",
+    "star_lord": "Saturn",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 154,
+    "start_arcsec": 795600,
+    "end_arcsec": 799600,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Anuradha",
+    "star_lord": "Saturn",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 155,
+    "start_arcsec": 799600,
+    "end_arcsec": 802400,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Anuradha",
+    "star_lord": "Saturn",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 156,
+    "start_arcsec": 802400,
+    "end_arcsec": 809600,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Anuradha",
+    "star_lord": "Saturn",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 157,
+    "start_arcsec": 809600,
+    "end_arcsec": 816000,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Anuradha",
+    "star_lord": "Saturn",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 158,
+    "start_arcsec": 816000,
+    "end_arcsec": 822800,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Jyeshtha",
+    "star_lord": "Mercury",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 159,
+    "start_arcsec": 822800,
+    "end_arcsec": 825600,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Jyeshtha",
+    "star_lord": "Mercury",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 160,
+    "start_arcsec": 825600,
+    "end_arcsec": 833600,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Jyeshtha",
+    "star_lord": "Mercury",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 161,
+    "start_arcsec": 833600,
+    "end_arcsec": 836000,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Jyeshtha",
+    "star_lord": "Mercury",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 162,
+    "start_arcsec": 836000,
+    "end_arcsec": 840000,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Jyeshtha",
+    "star_lord": "Mercury",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 163,
+    "start_arcsec": 840000,
+    "end_arcsec": 842800,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Jyeshtha",
+    "star_lord": "Mercury",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 164,
+    "start_arcsec": 842800,
+    "end_arcsec": 850000,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Jyeshtha",
+    "star_lord": "Mercury",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 165,
+    "start_arcsec": 850000,
+    "end_arcsec": 856400,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Jyeshtha",
+    "star_lord": "Mercury",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 166,
+    "start_arcsec": 856400,
+    "end_arcsec": 864000,
+    "sign": "Scorpio",
+    "sign_lord": "Mars",
+    "nakshatra": "Jyeshtha",
+    "star_lord": "Mercury",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 167,
+    "start_arcsec": 864000,
+    "end_arcsec": 866800,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Mula",
+    "star_lord": "Ketu",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 168,
+    "start_arcsec": 866800,
+    "end_arcsec": 874800,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Mula",
+    "star_lord": "Ketu",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 169,
+    "start_arcsec": 874800,
+    "end_arcsec": 877200,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Mula",
+    "star_lord": "Ketu",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 170,
+    "start_arcsec": 877200,
+    "end_arcsec": 881200,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Mula",
+    "star_lord": "Ketu",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 171,
+    "start_arcsec": 881200,
+    "end_arcsec": 884000,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Mula",
+    "star_lord": "Ketu",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 172,
+    "start_arcsec": 884000,
+    "end_arcsec": 891200,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Mula",
+    "star_lord": "Ketu",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 173,
+    "start_arcsec": 891200,
+    "end_arcsec": 897600,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Mula",
+    "star_lord": "Ketu",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 174,
+    "start_arcsec": 897600,
+    "end_arcsec": 905200,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Mula",
+    "star_lord": "Ketu",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 175,
+    "start_arcsec": 905200,
+    "end_arcsec": 912000,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Mula",
+    "star_lord": "Ketu",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 176,
+    "start_arcsec": 912000,
+    "end_arcsec": 920000,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Ashadha",
+    "star_lord": "Venus",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 177,
+    "start_arcsec": 920000,
+    "end_arcsec": 922400,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Ashadha",
+    "star_lord": "Venus",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 178,
+    "start_arcsec": 922400,
+    "end_arcsec": 926400,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Ashadha",
+    "star_lord": "Venus",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 179,
+    "start_arcsec": 926400,
+    "end_arcsec": 929200,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Ashadha",
+    "star_lord": "Venus",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 180,
+    "start_arcsec": 929200,
+    "end_arcsec": 936400,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Ashadha",
+    "star_lord": "Venus",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 181,
+    "start_arcsec": 936400,
+    "end_arcsec": 942800,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Ashadha",
+    "star_lord": "Venus",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 182,
+    "start_arcsec": 942800,
+    "end_arcsec": 950400,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Ashadha",
+    "star_lord": "Venus",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 183,
+    "start_arcsec": 950400,
+    "end_arcsec": 957200,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Ashadha",
+    "star_lord": "Venus",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 184,
+    "start_arcsec": 957200,
+    "end_arcsec": 960000,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Ashadha",
+    "star_lord": "Venus",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 185,
+    "start_arcsec": 960000,
+    "end_arcsec": 962400,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 186,
+    "start_arcsec": 962400,
+    "end_arcsec": 966400,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 187,
+    "start_arcsec": 966400,
+    "end_arcsec": 969200,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 188,
+    "start_arcsec": 969200,
+    "end_arcsec": 972000,
+    "sign": "Sagittarius",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 189,
+    "start_arcsec": 972000,
+    "end_arcsec": 976400,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 190,
+    "start_arcsec": 976400,
+    "end_arcsec": 982800,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 191,
+    "start_arcsec": 982800,
+    "end_arcsec": 990400,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 192,
+    "start_arcsec": 990400,
+    "end_arcsec": 997200,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 193,
+    "start_arcsec": 997200,
+    "end_arcsec": 1000000,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 194,
+    "start_arcsec": 1000000,
+    "end_arcsec": 1008000,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Uttara Ashadha",
+    "star_lord": "Sun",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 195,
+    "start_arcsec": 1008000,
+    "end_arcsec": 1012000,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shravana",
+    "star_lord": "Moon",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 196,
+    "start_arcsec": 1012000,
+    "end_arcsec": 1014800,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shravana",
+    "star_lord": "Moon",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 197,
+    "start_arcsec": 1014800,
+    "end_arcsec": 1022000,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shravana",
+    "star_lord": "Moon",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 198,
+    "start_arcsec": 1022000,
+    "end_arcsec": 1028400,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shravana",
+    "star_lord": "Moon",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 199,
+    "start_arcsec": 1028400,
+    "end_arcsec": 1036000,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shravana",
+    "star_lord": "Moon",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 200,
+    "start_arcsec": 1036000,
+    "end_arcsec": 1042800,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shravana",
+    "star_lord": "Moon",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 201,
+    "start_arcsec": 1042800,
+    "end_arcsec": 1045600,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shravana",
+    "star_lord": "Moon",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 202,
+    "start_arcsec": 1045600,
+    "end_arcsec": 1053600,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shravana",
+    "star_lord": "Moon",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 203,
+    "start_arcsec": 1053600,
+    "end_arcsec": 1056000,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shravana",
+    "star_lord": "Moon",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 204,
+    "start_arcsec": 1056000,
+    "end_arcsec": 1058800,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Dhanishta",
+    "star_lord": "Mars",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 205,
+    "start_arcsec": 1058800,
+    "end_arcsec": 1066000,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Dhanishta",
+    "star_lord": "Mars",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 206,
+    "start_arcsec": 1066000,
+    "end_arcsec": 1072400,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Dhanishta",
+    "star_lord": "Mars",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 207,
+    "start_arcsec": 1072400,
+    "end_arcsec": 1080000,
+    "sign": "Capricorn",
+    "sign_lord": "Saturn",
+    "nakshatra": "Dhanishta",
+    "star_lord": "Mars",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 208,
+    "start_arcsec": 1080000,
+    "end_arcsec": 1086800,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Dhanishta",
+    "star_lord": "Mars",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 209,
+    "start_arcsec": 1086800,
+    "end_arcsec": 1089600,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Dhanishta",
+    "star_lord": "Mars",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 210,
+    "start_arcsec": 1089600,
+    "end_arcsec": 1097600,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Dhanishta",
+    "star_lord": "Mars",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 211,
+    "start_arcsec": 1097600,
+    "end_arcsec": 1100000,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Dhanishta",
+    "star_lord": "Mars",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 212,
+    "start_arcsec": 1100000,
+    "end_arcsec": 1104000,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Dhanishta",
+    "star_lord": "Mars",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 213,
+    "start_arcsec": 1104000,
+    "end_arcsec": 1111200,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shatabhisha",
+    "star_lord": "Rahu",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 214,
+    "start_arcsec": 1111200,
+    "end_arcsec": 1117600,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shatabhisha",
+    "star_lord": "Rahu",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 215,
+    "start_arcsec": 1117600,
+    "end_arcsec": 1125200,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shatabhisha",
+    "star_lord": "Rahu",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 216,
+    "start_arcsec": 1125200,
+    "end_arcsec": 1132000,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shatabhisha",
+    "star_lord": "Rahu",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 217,
+    "start_arcsec": 1132000,
+    "end_arcsec": 1134800,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shatabhisha",
+    "star_lord": "Rahu",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 218,
+    "start_arcsec": 1134800,
+    "end_arcsec": 1142800,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shatabhisha",
+    "star_lord": "Rahu",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 219,
+    "start_arcsec": 1142800,
+    "end_arcsec": 1145200,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shatabhisha",
+    "star_lord": "Rahu",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 220,
+    "start_arcsec": 1145200,
+    "end_arcsec": 1149200,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shatabhisha",
+    "star_lord": "Rahu",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 221,
+    "start_arcsec": 1149200,
+    "end_arcsec": 1152000,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Shatabhisha",
+    "star_lord": "Rahu",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 222,
+    "start_arcsec": 1152000,
+    "end_arcsec": 1158400,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 223,
+    "start_arcsec": 1158400,
+    "end_arcsec": 1166000,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 224,
+    "start_arcsec": 1166000,
+    "end_arcsec": 1172800,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 225,
+    "start_arcsec": 1172800,
+    "end_arcsec": 1175600,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 226,
+    "start_arcsec": 1175600,
+    "end_arcsec": 1183600,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 227,
+    "start_arcsec": 1183600,
+    "end_arcsec": 1186000,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 228,
+    "start_arcsec": 1186000,
+    "end_arcsec": 1188000,
+    "sign": "Aquarius",
+    "sign_lord": "Saturn",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 229,
+    "start_arcsec": 1188000,
+    "end_arcsec": 1190000,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 230,
+    "start_arcsec": 1190000,
+    "end_arcsec": 1192800,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 231,
+    "start_arcsec": 1192800,
+    "end_arcsec": 1200000,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Purva Bhadrapada",
+    "star_lord": "Jupiter",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 232,
+    "start_arcsec": 1200000,
+    "end_arcsec": 1207600,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Bhadrapada",
+    "star_lord": "Saturn",
+    "sub_lord": "Saturn"
+  },
+  {
+    "number": 233,
+    "start_arcsec": 1207600,
+    "end_arcsec": 1214400,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Bhadrapada",
+    "star_lord": "Saturn",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 234,
+    "start_arcsec": 1214400,
+    "end_arcsec": 1217200,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Bhadrapada",
+    "star_lord": "Saturn",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 235,
+    "start_arcsec": 1217200,
+    "end_arcsec": 1225200,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Bhadrapada",
+    "star_lord": "Saturn",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 236,
+    "start_arcsec": 1225200,
+    "end_arcsec": 1227600,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Bhadrapada",
+    "star_lord": "Saturn",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 237,
+    "start_arcsec": 1227600,
+    "end_arcsec": 1231600,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Bhadrapada",
+    "star_lord": "Saturn",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 238,
+    "start_arcsec": 1231600,
+    "end_arcsec": 1234400,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Bhadrapada",
+    "star_lord": "Saturn",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 239,
+    "start_arcsec": 1234400,
+    "end_arcsec": 1241600,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Bhadrapada",
+    "star_lord": "Saturn",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 240,
+    "start_arcsec": 1241600,
+    "end_arcsec": 1248000,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Uttara Bhadrapada",
+    "star_lord": "Saturn",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 241,
+    "start_arcsec": 1248000,
+    "end_arcsec": 1254800,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Revati",
+    "star_lord": "Mercury",
+    "sub_lord": "Mercury"
+  },
+  {
+    "number": 242,
+    "start_arcsec": 1254800,
+    "end_arcsec": 1257600,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Revati",
+    "star_lord": "Mercury",
+    "sub_lord": "Ketu"
+  },
+  {
+    "number": 243,
+    "start_arcsec": 1257600,
+    "end_arcsec": 1265600,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Revati",
+    "star_lord": "Mercury",
+    "sub_lord": "Venus"
+  },
+  {
+    "number": 244,
+    "start_arcsec": 1265600,
+    "end_arcsec": 1268000,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Revati",
+    "star_lord": "Mercury",
+    "sub_lord": "Sun"
+  },
+  {
+    "number": 245,
+    "start_arcsec": 1268000,
+    "end_arcsec": 1272000,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Revati",
+    "star_lord": "Mercury",
+    "sub_lord": "Moon"
+  },
+  {
+    "number": 246,
+    "start_arcsec": 1272000,
+    "end_arcsec": 1274800,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Revati",
+    "star_lord": "Mercury",
+    "sub_lord": "Mars"
+  },
+  {
+    "number": 247,
+    "start_arcsec": 1274800,
+    "end_arcsec": 1282000,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Revati",
+    "star_lord": "Mercury",
+    "sub_lord": "Rahu"
+  },
+  {
+    "number": 248,
+    "start_arcsec": 1282000,
+    "end_arcsec": 1288400,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Revati",
+    "star_lord": "Mercury",
+    "sub_lord": "Jupiter"
+  },
+  {
+    "number": 249,
+    "start_arcsec": 1288400,
+    "end_arcsec": 1296000,
+    "sign": "Pisces",
+    "sign_lord": "Jupiter",
+    "nakshatra": "Revati",
+    "star_lord": "Mercury",
+    "sub_lord": "Saturn"
+  }
+]

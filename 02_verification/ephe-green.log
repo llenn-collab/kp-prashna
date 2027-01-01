@@ -1,0 +1,20 @@
+test_actual_planets (test_engine.TestEngine.test_actual_planets) ... ok
+test_all_numbered_cusps (test_engine.TestEngine.test_all_numbered_cusps) ... ok
+test_invalid (test_engine.TestEngine.test_invalid) ... ok
+test_table (test_engine.TestEngine.test_table) ... ok
+test_default_official_files (test_ephemeris.TestEphemeris.test_default_official_files) ... ok
+test_empty_directory (test_ephemeris.TestEphemeris.test_empty_directory) ... ok
+test_environment_override_not_allowed (test_ephemeris.TestEphemeris.test_environment_override_not_allowed) ... ok
+test_missing_moon_file (test_ephemeris.TestEphemeris.test_missing_moon_file) ... ok
+test_reject_moshier (test_ephemeris.TestEphemeris.test_reject_moshier) ... ok
+test_true_node (test_ephemeris.TestEphemeris.test_true_node) ... ok
+test_all_nine_printed_pages (test_reader_vi.TestReaderVI.test_all_nine_printed_pages) ... ok
+test_founder_number_48 (test_reader_vi.TestReaderVI.test_founder_number_48) ... ok
+test_dasha_at_star_start (test_timing.TestTiming.test_dasha_at_star_start) ... ok
+test_dasha_halfway (test_timing.TestTiming.test_dasha_halfway) ... ok
+test_sunrise_weekday (test_timing.TestTiming.test_sunrise_weekday) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.569s
+
+OK

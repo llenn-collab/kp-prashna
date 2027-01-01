@@ -1,0 +1,66 @@
+{
+  "all_existing_fields_identical": true,
+  "table_249_identical": true,
+  "cases": [
+    {
+      "number": 1,
+      "at": "2026-12-21T04:00:00+05:30",
+      "existing_fields_identical": true,
+      "differences": []
+    },
+    {
+      "number": 23,
+      "at": "2026-03-20T12:00:00+00:00",
+      "existing_fields_identical": true,
+      "differences": []
+    },
+    {
+      "number": 48,
+      "at": "1970-06-15T14:35:00+05:30",
+      "existing_fields_identical": true,
+      "differences": []
+    },
+    {
+      "number": 74,
+      "at": "2026-12-21T16:24:00+05:30",
+      "existing_fields_identical": true,
+      "differences": []
+    },
+    {
+      "number": 100,
+      "at": "2024-04-08T14:30:00-04:00",
+      "existing_fields_identical": true,
+      "differences": []
+    },
+    {
+      "number": 126,
+      "at": "2000-01-01T12:00:00+08:00",
+      "existing_fields_identical": true,
+      "differences": []
+    },
+    {
+      "number": 137,
+      "at": "2025-06-21T10:15:00+10:00",
+      "existing_fields_identical": true,
+      "differences": []
+    },
+    {
+      "number": 170,
+      "at": "2023-09-23T06:15:00+02:00",
+      "existing_fields_identical": true,
+      "differences": []
+    },
+    {
+      "number": 196,
+      "at": "1700-01-01T12:00:00+05:30",
+      "existing_fields_identical": true,
+      "differences": []
+    },
+    {
+      "number": 249,
+      "at": "2500-06-21T12:00:00+00:00",
+      "existing_fields_identical": true,
+      "differences": []
+    }
+  ]
+}

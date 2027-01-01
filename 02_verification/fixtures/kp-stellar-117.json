@@ -1,0 +1,279 @@
+{
+  "source": "User-supplied KP Stellar screenshots and five dasha ending timestamps; displayed longitude resolution one arcsecond; display rounding policy unknown.",
+  "input": {
+    "number": 117,
+    "at": "2026-12-26T13:55:00+05:30",
+    "lat": 19.9975,
+    "lon": 73.7898,
+    "node": "mean",
+    "reference_ayanamsa": "KP New",
+    "reference_ayanamsa_dms": "24:08:36",
+    "house_system": "Placidus"
+  },
+  "planets": {
+    "Sun": {
+      "sign": "Sagittarius",
+      "dms": "10:25:04",
+      "house": 3,
+      "lords": [
+        "Jupiter",
+        "Ketu",
+        "Saturn",
+        "Venus"
+      ]
+    },
+    "Moon": {
+      "sign": "Cancer",
+      "dms": "12:51:18",
+      "house": 10,
+      "lords": [
+        "Moon",
+        "Saturn",
+        "Mars",
+        "Moon"
+      ]
+    },
+    "Mars": {
+      "sign": "Leo",
+      "dms": "14:54:26",
+      "house": 11,
+      "lords": [
+        "Sun",
+        "Venus",
+        "Venus",
+        "Saturn"
+      ]
+    },
+    "Rahu": {
+      "sign": "Capricorn",
+      "dms": "28:59:48",
+      "house": 5,
+      "lords": [
+        "Saturn",
+        "Mars",
+        "Saturn",
+        "Venus"
+      ]
+    },
+    "Jupiter": {
+      "sign": "Leo",
+      "dms": "02:35:22",
+      "house": 11,
+      "lords": [
+        "Sun",
+        "Ketu",
+        "Venus",
+        "Mercury"
+      ]
+    },
+    "Saturn": {
+      "sign": "Pisces",
+      "dms": "14:00:00",
+      "house": 6,
+      "lords": [
+        "Jupiter",
+        "Saturn",
+        "Rahu",
+        "Mercury"
+      ]
+    },
+    "Mercury": {
+      "sign": "Sagittarius",
+      "dms": "06:46:31",
+      "house": 3,
+      "lords": [
+        "Jupiter",
+        "Ketu",
+        "Rahu",
+        "Ketu"
+      ]
+    },
+    "Ketu": {
+      "sign": "Cancer",
+      "dms": "28:59:48",
+      "house": 11,
+      "lords": [
+        "Moon",
+        "Mercury",
+        "Saturn",
+        "Venus"
+      ]
+    },
+    "Venus": {
+      "sign": "Libra",
+      "dms": "23:49:24",
+      "house": 2,
+      "lords": [
+        "Venus",
+        "Jupiter",
+        "Saturn",
+        "Jupiter"
+      ]
+    }
+  },
+  "cusps": [
+    {
+      "house": 1,
+      "sign": "Virgo",
+      "dms": "17:46:40",
+      "lords": [
+        "Mercury",
+        "Moon",
+        "Mercury",
+        "Mercury"
+      ]
+    },
+    {
+      "house": 2,
+      "sign": "Libra",
+      "dms": "17:11:30",
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Venus",
+        "Mercury"
+      ]
+    },
+    {
+      "house": 3,
+      "sign": "Scorpio",
+      "dms": "17:15:00",
+      "lords": [
+        "Mars",
+        "Mercury",
+        "Mercury",
+        "Venus"
+      ]
+    },
+    {
+      "house": 4,
+      "sign": "Sagittarius",
+      "dms": "17:30:40",
+      "lords": [
+        "Jupiter",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ]
+    },
+    {
+      "house": 5,
+      "sign": "Capricorn",
+      "dms": "18:11:31",
+      "lords": [
+        "Saturn",
+        "Moon",
+        "Mercury",
+        "Venus"
+      ]
+    },
+    {
+      "house": 6,
+      "sign": "Aquarius",
+      "dms": "18:48:50",
+      "lords": [
+        "Saturn",
+        "Rahu",
+        "Moon",
+        "Mercury"
+      ]
+    },
+    {
+      "house": 7,
+      "sign": "Pisces",
+      "dms": "17:46:40",
+      "lords": [
+        "Jupiter",
+        "Mercury",
+        "Mercury",
+        "Rahu"
+      ]
+    },
+    {
+      "house": 8,
+      "sign": "Aries",
+      "dms": "17:11:30",
+      "lords": [
+        "Mars",
+        "Venus",
+        "Moon",
+        "Venus"
+      ]
+    },
+    {
+      "house": 9,
+      "sign": "Taurus",
+      "dms": "17:15:00",
+      "lords": [
+        "Venus",
+        "Moon",
+        "Saturn",
+        "Rahu"
+      ]
+    },
+    {
+      "house": 10,
+      "sign": "Gemini",
+      "dms": "17:30:40",
+      "lords": [
+        "Mercury",
+        "Rahu",
+        "Sun",
+        "Moon"
+      ]
+    },
+    {
+      "house": 11,
+      "sign": "Cancer",
+      "dms": "18:11:31",
+      "lords": [
+        "Moon",
+        "Mercury",
+        "Mercury",
+        "Jupiter"
+      ]
+    },
+    {
+      "house": 12,
+      "sign": "Leo",
+      "dms": "18:48:50",
+      "lords": [
+        "Sun",
+        "Venus",
+        "Rahu",
+        "Saturn"
+      ]
+    }
+  ],
+  "dasha": {
+    "mahadasha": {
+      "lord": "Saturn",
+      "end": "2032-06-01T09:06:37+05:30"
+    },
+    "antardasha": {
+      "lord": "Mars",
+      "end": "2027-01-13T02:48:37+05:30"
+    },
+    "pratyantardasha": {
+      "lord": "Moon",
+      "end": "2027-01-13T02:48:37+05:30"
+    },
+    "sookshma": {
+      "lord": "Saturn",
+      "end": "2026-12-30T01:27:41+05:30"
+    },
+    "prana": {
+      "lord": "Ketu",
+      "end": "2026-12-26T15:12:16+05:30"
+    }
+  },
+  "sunrise": "2026-12-26T07:11:06+05:30",
+  "sunset": "2026-12-26T17:59:27+05:30",
+  "ruling": {
+    "actual_asc_sign": "Mars",
+    "actual_asc_star": "Ketu",
+    "moon_sign": "Moon",
+    "moon_star": "Saturn",
+    "sunrise_weekday_lord": "Saturn"
+  }
+}

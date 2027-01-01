@@ -1,0 +1,33 @@
+test_explicit_civil_utc_to_tt (test_stellar_timescales.TestTimeScales.test_explicit_civil_utc_to_tt) ... ERROR
+test_time_scale_change_is_local_and_improves_this_fixture (test_stellar_timescales.TestTimeScales.test_time_scale_change_is_local_and_improves_this_fixture) ... ERROR
+test_unknown_time_scale_rejected (test_stellar_timescales.TestTimeScales.test_unknown_time_scale_rejected) ... ERROR
+
+======================================================================
+ERROR: test_explicit_civil_utc_to_tt (test_stellar_timescales.TestTimeScales.test_explicit_civil_utc_to_tt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_timescales.py", line 12, in test_explicit_civil_utc_to_tt
+    d=chart(*ARGS,mode='kp-new',cusp_latitude_model='geocentric',time_scale_model='utc-tt')
+TypeError: chart() got an unexpected keyword argument 'time_scale_model'
+
+======================================================================
+ERROR: test_time_scale_change_is_local_and_improves_this_fixture (test_stellar_timescales.TestTimeScales.test_time_scale_change_is_local_and_improves_this_fixture)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_timescales.py", line 21, in test_time_scale_change_is_local_and_improves_this_fixture
+    d=chart(*ARGS,mode='kp-new',cusp_latitude_model='geocentric',time_scale_model='utc-tt')
+TypeError: chart() got an unexpected keyword argument 'time_scale_model'
+
+======================================================================
+ERROR: test_unknown_time_scale_rejected (test_stellar_timescales.TestTimeScales.test_unknown_time_scale_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_timescales.py", line 27, in test_unknown_time_scale_rejected
+    PrashnaRequest(*ARGS,time_scale_model='guess')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: PrashnaRequest.__init__() got an unexpected keyword argument 'time_scale_model'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+FAILED (errors=3)

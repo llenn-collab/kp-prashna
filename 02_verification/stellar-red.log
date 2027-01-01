@@ -1,0 +1,628 @@
+test_geocentric_latitude_reference (test_stellar_conventions.TestConventions.test_geocentric_latitude_reference) ... ERROR
+test_invalid_geometry_choice_rejected (test_stellar_conventions.TestConventions.test_invalid_geometry_choice_rejected) ... ERROR
+test_new_profile_rejects_missing_ephemeris (test_stellar_conventions.TestConventions.test_new_profile_rejects_missing_ephemeris) ... ok
+test_override_uses_selected_mean_frame (test_stellar_conventions.TestConventions.test_override_uses_selected_mean_frame) ... ERROR
+test_published_new_kp_anchor (test_stellar_conventions.TestConventions.test_published_new_kp_anchor) ... ERROR
+test_source_based_candidate_cli (test_stellar_conventions.TestConventions.test_source_based_candidate_cli) ... FAIL
+test_switching_new_and_legacy_does_not_leak (test_stellar_conventions.TestConventions.test_switching_new_and_legacy_does_not_leak) ... ERROR
+test_all_five_at_star_start (test_stellar_conventions.TestFiveLevels.test_all_five_at_star_start) ... ERROR
+test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) ... 
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=1, moon=13.333333333333332) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=1, moon=13.333333333333334) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=2, moon=26.666666666666664) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=2, moon=26.666666666666668) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=3, moon=39.99999999999999) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=3, moon=40.0) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=4, moon=53.33333333333333) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=4, moon=53.333333333333336) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=5, moon=66.66666666666666) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=5, moon=66.66666666666667) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=6, moon=79.99999999999999) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=6, moon=80.0) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=7, moon=93.33333333333331) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=7, moon=93.33333333333333) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=8, moon=106.66666666666666) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=8, moon=106.66666666666667) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=9, moon=119.99999999999999) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=9, moon=120.0) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=10, moon=133.33333333333331) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=10, moon=133.33333333333334) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=11, moon=146.66666666666663) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=11, moon=146.66666666666666) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=12, moon=159.99999999999997) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=12, moon=160.0) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=13, moon=173.33333333333331) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=13, moon=173.33333333333334) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=14, moon=186.66666666666663) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=14, moon=186.66666666666666) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=15, moon=199.99999999999997) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=15, moon=200.0) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=16, moon=213.33333333333331) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=16, moon=213.33333333333334) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=17, moon=226.66666666666663) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=17, moon=226.66666666666666) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=18, moon=239.99999999999997) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=18, moon=240.0) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=19, moon=253.33333333333331) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=19, moon=253.33333333333334) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=20, moon=266.66666666666663) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=20, moon=266.6666666666667) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=21, moon=279.99999999999994) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=21, moon=280.0) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=22, moon=293.33333333333326) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=22, moon=293.3333333333333) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=23, moon=306.66666666666663) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=23, moon=306.6666666666667) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=24, moon=319.99999999999994) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=24, moon=320.0) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=25, moon=333.33333333333326) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=25, moon=333.3333333333333) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=26, moon=346.66666666666663) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=26, moon=346.6666666666667) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=27, moon=359.99999999999994) ... ERROR
+  test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=27, moon=360.0) ... ERROR
+test_single_chart_calibrated_lunar_phase_predicts_other_four (test_stellar_conventions.TestFiveLevels.test_single_chart_calibrated_lunar_phase_predicts_other_four) ... ERROR
+
+======================================================================
+ERROR: test_geocentric_latitude_reference (test_stellar_conventions.TestConventions.test_geocentric_latitude_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 56, in test_geocentric_latitude_reference
+    from conventions import cusp_latitude
+ModuleNotFoundError: No module named 'conventions'
+
+======================================================================
+ERROR: test_invalid_geometry_choice_rejected (test_stellar_conventions.TestConventions.test_invalid_geometry_choice_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 86, in test_invalid_geometry_choice_rejected
+    PrashnaRequest(*ARGS,cusp_latitude_model='guess')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: PrashnaRequest.__init__() got an unexpected keyword argument 'cusp_latitude_model'
+
+======================================================================
+ERROR: test_override_uses_selected_mean_frame (test_stellar_conventions.TestConventions.test_override_uses_selected_mean_frame)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 97, in test_override_uses_selected_mean_frame
+    a=chart(*ARGS,mode='kp-new',override=24.14348326322579,cusp_latitude_model='geocentric')
+TypeError: chart() got an unexpected keyword argument 'cusp_latitude_model'
+
+======================================================================
+ERROR: test_published_new_kp_anchor (test_stellar_conventions.TestConventions.test_published_new_kp_anchor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 52, in test_published_new_kp_anchor
+    from conventions import kp_new_ayanamsa
+ModuleNotFoundError: No module named 'conventions'
+
+======================================================================
+ERROR: test_switching_new_and_legacy_does_not_leak (test_stellar_conventions.TestConventions.test_switching_new_and_legacy_does_not_leak)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 91, in test_switching_new_and_legacy_does_not_leak
+    new=chart(*ARGS,mode='kp-new',cusp_latitude_model='geocentric')
+TypeError: chart() got an unexpected keyword argument 'cusp_latitude_model'
+
+======================================================================
+ERROR: test_all_five_at_star_start (test_stellar_conventions.TestFiveLevels.test_all_five_at_star_start)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 23, in test_all_five_at_star_start
+    self.assertEqual([d[k]['lord'] for k in KEYS],['Ketu']*5)
+                      ~^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=1, moon=13.333333333333332)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=1, moon=13.333333333333334)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=2, moon=26.666666666666664)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=2, moon=26.666666666666668)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=3, moon=39.99999999999999)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=3, moon=40.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=4, moon=53.33333333333333)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=4, moon=53.333333333333336)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=5, moon=66.66666666666666)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=5, moon=66.66666666666667)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=6, moon=79.99999999999999)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=6, moon=80.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=7, moon=93.33333333333331)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=7, moon=93.33333333333333)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=8, moon=106.66666666666666)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=8, moon=106.66666666666667)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=9, moon=119.99999999999999)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=9, moon=120.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=10, moon=133.33333333333331)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=10, moon=133.33333333333334)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=11, moon=146.66666666666663)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=11, moon=146.66666666666666)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=12, moon=159.99999999999997)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=12, moon=160.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=13, moon=173.33333333333331)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=13, moon=173.33333333333334)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=14, moon=186.66666666666663)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=14, moon=186.66666666666666)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=15, moon=199.99999999999997)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=15, moon=200.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=16, moon=213.33333333333331)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=16, moon=213.33333333333334)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=17, moon=226.66666666666663)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=17, moon=226.66666666666666)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=18, moon=239.99999999999997)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=18, moon=240.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=19, moon=253.33333333333331)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=19, moon=253.33333333333334)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=20, moon=266.66666666666663)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=20, moon=266.6666666666667)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=21, moon=279.99999999999994)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=21, moon=280.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=22, moon=293.33333333333326)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=22, moon=293.3333333333333)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=23, moon=306.66666666666663)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=23, moon=306.6666666666667)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=24, moon=319.99999999999994)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=24, moon=320.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=25, moon=333.33333333333326)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=25, moon=333.3333333333333)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=26, moon=346.66666666666663)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=26, moon=346.6666666666667)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=27, moon=359.99999999999994)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) (i=27, moon=360.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 34, in test_five_nested_levels_at_lunar_endpoints
+    self.assertLessEqual(d[key]['start_jd'],jd)
+                         ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+ERROR: test_single_chart_calibrated_lunar_phase_predicts_other_four (test_stellar_conventions.TestFiveLevels.test_single_chart_calibrated_lunar_phase_predicts_other_four)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 44, in test_single_chart_calibrated_lunar_phase_predicts_other_four
+    self.assertEqual(d[key]['lord'],expected['lord'])
+                     ~^^^^^
+KeyError: 'sookshma'
+
+======================================================================
+FAIL: test_source_based_candidate_cli (test_stellar_conventions.TestConventions.test_source_based_candidate_cli)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_conventions.py", line 62, in test_source_based_candidate_cli
+    self.assertEqual(p.returncode,0,p.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 0 : usage: kp.py chart [-h] --number NUMBER --at AT --lat LAT --lon LON
+                   [--ayanamsa {kp,vp291}] [--ayanamsa-deg AYANAMSA_DEG]
+                   [--node {mean,true}] [--ephemeris {swiss}]
+                   [--ephe-path EPHE_PATH] [--dasha-year-days DASHA_YEAR_DAYS]
+kp.py chart: error: argument --ayanamsa: invalid choice: 'kp-new' (choose from kp, vp291)
+
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.093s
+
+FAILED (failures=1, errors=61)

@@ -1,0 +1,10 @@
+pass
+
+# Verified architecture revision — candidates 01–04
+31/31 tests passed, including original Reader VI page hashes for 249 divisions, 996 numbered Ascendant checks, and 14 new architecture regression cases. 81 endpoint/neighbour probes plus wrap checks passed. Direct invalid configuration is rejected. Judgment Sky owns native state and verifies official file provenance; file-transition tests cover staggered planetary/lunar periods.
+102/102 official files and 51/51 native pairs verified; pinned repair found zero files needing replacement. Official upstream revision: 7311318f62f59e7b91d2021415d80cbcd86579e0. Ten prior synthetic configurations matched the backed-up engine within absolute numerical tolerance 1e-8; all existing categorical fields and structure matched. The additive ephemeris_revision field is intentional.
+Evidence: [regression log](architecture-tests.log), [native audit](ephe-audit.json), [repair log](pinned-repair.log), [compatibility replay](architecture-compatibility.json), [ICM links](links.log), [sample chart](example.json), [architecture report](../architecture-review-2026-12-26.html), [implementation decisions](architecture-plan.md).
+Tests first ran after implementation. The initial final run had two incorrect file-switch-date assertions; corrected to use real overlapping coverage and staggered transitions, then reran the complete suite. No production runtime change was required for that correction. Candidate 05 deferred. Native sunrise return status lacks internal ephemeris flags; verified file-backed Sun/Moon checkpoints are used. No actual production corpus upgrade or independent reviewer; no full historical founder-chart validation.
+
+## H01–H04 revised engine
+Engineering PASS: 60/60 tests, 102/102 official hashes, 51/51 native pairs, 14 complete legacy replays identical and all 249 table rows identical. Source strict conformance NOT MET, experimental fit matches observed planet/numbered-cusp and available dasha limits but not independently certified. H04 dasha missing. See [report](../stellar-H01-H04-report.md).

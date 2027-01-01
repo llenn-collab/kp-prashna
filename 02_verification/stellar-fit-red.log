@@ -1,0 +1,156 @@
+test_fit_is_not_new_kp_default (test_stellar_fit.StellarFit.test_fit_is_not_new_kp_default) ... ERROR
+test_fit_rejects_incompatible_clock_and_unobserved_range (test_stellar_fit.StellarFit.test_fit_rejects_incompatible_clock_and_unobserved_range) ... ok
+test_frozen_model_observed_targets (test_stellar_fit.StellarFit.test_frozen_model_observed_targets) ... 
+  test_frozen_model_observed_targets (test_stellar_fit.StellarFit.test_frozen_model_observed_targets) (chart='H01') ... ERROR
+  test_frozen_model_observed_targets (test_stellar_fit.StellarFit.test_frozen_model_observed_targets) (chart='H02') ... ERROR
+  test_frozen_model_observed_targets (test_stellar_fit.StellarFit.test_frozen_model_observed_targets) (chart='H03') ... ERROR
+  test_frozen_model_observed_targets (test_stellar_fit.StellarFit.test_frozen_model_observed_targets) (chart='H04') ... ERROR
+
+======================================================================
+ERROR: test_fit_is_not_new_kp_default (test_stellar_fit.StellarFit.test_fit_is_not_new_kp_default)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_fit.py", line 38, in test_fit_is_not_new_kp_default
+    b=chart(117,at,19.9975,73.7898,mode='stellar-fit-v1')
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/engine.py", line 82, in chart
+    return calculate_chart(PrashnaRequest(number=number,at=at,lat=lat,lon=lon,mode=mode,override=override,
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          node=node,ephemeris=ephemeris,ephe_path=ephe_path,year_days=year_days,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          cusp_latitude_model=cusp_latitude_model,cusp_obliquity_model=cusp_obliquity_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          time_scale_model=time_scale_model,house_frame_model=house_frame_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          dasha_at=dasha_at,include_auxiliary=include_auxiliary))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 33, in __post_init__
+    self.convention  # validate the entire convention at construction
+    ^^^^^^^^^^^^^^^
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 53, in convention
+    return CalculationConvention(self.mode,self.cusp_latitude_model,self.cusp_obliquity_model,self.time_scale_model,self.house_frame_model)
+  File "<string>", line 8, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/conventions.py", line 47, in __post_init__
+    raise ValueError('ayanamsa mode must be kp, vp291 or kp-new')
+ValueError: ayanamsa mode must be kp, vp291 or kp-new
+
+======================================================================
+ERROR: test_frozen_model_observed_targets (test_stellar_fit.StellarFit.test_frozen_model_observed_targets) (chart='H01')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_fit.py", line 16, in test_frozen_model_observed_targets
+    d=chart(f['number'],dt(f['at']),f['lat'],f['lon'],mode='stellar-fit-v1',
+        cusp_latitude_model='geocentric',house_frame_model='apparent-civil',dasha_at=q,include_auxiliary=True)
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/engine.py", line 82, in chart
+    return calculate_chart(PrashnaRequest(number=number,at=at,lat=lat,lon=lon,mode=mode,override=override,
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          node=node,ephemeris=ephemeris,ephe_path=ephe_path,year_days=year_days,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          cusp_latitude_model=cusp_latitude_model,cusp_obliquity_model=cusp_obliquity_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          time_scale_model=time_scale_model,house_frame_model=house_frame_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          dasha_at=dasha_at,include_auxiliary=include_auxiliary))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 33, in __post_init__
+    self.convention  # validate the entire convention at construction
+    ^^^^^^^^^^^^^^^
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 53, in convention
+    return CalculationConvention(self.mode,self.cusp_latitude_model,self.cusp_obliquity_model,self.time_scale_model,self.house_frame_model)
+  File "<string>", line 8, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/conventions.py", line 47, in __post_init__
+    raise ValueError('ayanamsa mode must be kp, vp291 or kp-new')
+ValueError: ayanamsa mode must be kp, vp291 or kp-new
+
+======================================================================
+ERROR: test_frozen_model_observed_targets (test_stellar_fit.StellarFit.test_frozen_model_observed_targets) (chart='H02')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_fit.py", line 16, in test_frozen_model_observed_targets
+    d=chart(f['number'],dt(f['at']),f['lat'],f['lon'],mode='stellar-fit-v1',
+        cusp_latitude_model='geocentric',house_frame_model='apparent-civil',dasha_at=q,include_auxiliary=True)
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/engine.py", line 82, in chart
+    return calculate_chart(PrashnaRequest(number=number,at=at,lat=lat,lon=lon,mode=mode,override=override,
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          node=node,ephemeris=ephemeris,ephe_path=ephe_path,year_days=year_days,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          cusp_latitude_model=cusp_latitude_model,cusp_obliquity_model=cusp_obliquity_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          time_scale_model=time_scale_model,house_frame_model=house_frame_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          dasha_at=dasha_at,include_auxiliary=include_auxiliary))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 33, in __post_init__
+    self.convention  # validate the entire convention at construction
+    ^^^^^^^^^^^^^^^
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 53, in convention
+    return CalculationConvention(self.mode,self.cusp_latitude_model,self.cusp_obliquity_model,self.time_scale_model,self.house_frame_model)
+  File "<string>", line 8, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/conventions.py", line 47, in __post_init__
+    raise ValueError('ayanamsa mode must be kp, vp291 or kp-new')
+ValueError: ayanamsa mode must be kp, vp291 or kp-new
+
+======================================================================
+ERROR: test_frozen_model_observed_targets (test_stellar_fit.StellarFit.test_frozen_model_observed_targets) (chart='H03')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_fit.py", line 16, in test_frozen_model_observed_targets
+    d=chart(f['number'],dt(f['at']),f['lat'],f['lon'],mode='stellar-fit-v1',
+        cusp_latitude_model='geocentric',house_frame_model='apparent-civil',dasha_at=q,include_auxiliary=True)
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/engine.py", line 82, in chart
+    return calculate_chart(PrashnaRequest(number=number,at=at,lat=lat,lon=lon,mode=mode,override=override,
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          node=node,ephemeris=ephemeris,ephe_path=ephe_path,year_days=year_days,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          cusp_latitude_model=cusp_latitude_model,cusp_obliquity_model=cusp_obliquity_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          time_scale_model=time_scale_model,house_frame_model=house_frame_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          dasha_at=dasha_at,include_auxiliary=include_auxiliary))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 33, in __post_init__
+    self.convention  # validate the entire convention at construction
+    ^^^^^^^^^^^^^^^
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 53, in convention
+    return CalculationConvention(self.mode,self.cusp_latitude_model,self.cusp_obliquity_model,self.time_scale_model,self.house_frame_model)
+  File "<string>", line 8, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/conventions.py", line 47, in __post_init__
+    raise ValueError('ayanamsa mode must be kp, vp291 or kp-new')
+ValueError: ayanamsa mode must be kp, vp291 or kp-new
+
+======================================================================
+ERROR: test_frozen_model_observed_targets (test_stellar_fit.StellarFit.test_frozen_model_observed_targets) (chart='H04')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_stellar_fit.py", line 16, in test_frozen_model_observed_targets
+    d=chart(f['number'],dt(f['at']),f['lat'],f['lon'],mode='stellar-fit-v1',
+        cusp_latitude_model='geocentric',house_frame_model='apparent-civil',dasha_at=q,include_auxiliary=True)
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/engine.py", line 82, in chart
+    return calculate_chart(PrashnaRequest(number=number,at=at,lat=lat,lon=lon,mode=mode,override=override,
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          node=node,ephemeris=ephemeris,ephe_path=ephe_path,year_days=year_days,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          cusp_latitude_model=cusp_latitude_model,cusp_obliquity_model=cusp_obliquity_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          time_scale_model=time_scale_model,house_frame_model=house_frame_model,
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          dasha_at=dasha_at,include_auxiliary=include_auxiliary))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 33, in __post_init__
+    self.convention  # validate the entire convention at construction
+    ^^^^^^^^^^^^^^^
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/request.py", line 53, in convention
+    return CalculationConvention(self.mode,self.cusp_latitude_model,self.cusp_obliquity_model,self.time_scale_model,self.house_frame_model)
+  File "<string>", line 8, in __init__
+  File "/Users/llenn/Desktop/KP-Prashna/01_calculation/conventions.py", line 47, in __post_init__
+    raise ValueError('ayanamsa mode must be kp, vp291 or kp-new')
+ValueError: ayanamsa mode must be kp, vp291 or kp-new
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.007s
+
+FAILED (errors=5)

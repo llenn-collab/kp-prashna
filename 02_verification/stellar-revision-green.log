@@ -1,0 +1,11 @@
+test_cycle_repeats_at_120_years (test_stellar_revision.RevisedEngine.test_cycle_repeats_at_120_years) ... ok
+test_london_apparent_civil_geometry (test_stellar_revision.RevisedEngine.test_london_apparent_civil_geometry) ... ok
+test_outer_planets_are_auxiliary_not_significators (test_stellar_revision.RevisedEngine.test_outer_planets_are_auxiliary_not_significators) ... ok
+test_query_before_chart_no_active_period (test_stellar_revision.RevisedEngine.test_query_before_chart_no_active_period) ... ok
+test_query_does_not_change_birth_anchor (test_stellar_revision.RevisedEngine.test_query_does_not_change_birth_anchor) ... ok
+test_query_requires_offset (test_stellar_revision.RevisedEngine.test_query_requires_offset) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.018s
+
+OK

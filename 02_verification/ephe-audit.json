@@ -1,0 +1,571 @@
+{
+  "revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+  "expected": 102,
+  "verified_files": 102,
+  "verified_bytes": 117643535,
+  "readable_pairs": 51,
+  "samples": [
+    {
+      "sample_year": 300,
+      "files": [
+        "sepl_00.se1",
+        "semo_00.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 900,
+      "files": [
+        "sepl_06.se1",
+        "semo_06.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 10500,
+      "files": [
+        "sepl_102.se1",
+        "semo_102.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 11100,
+      "files": [
+        "sepl_108.se1",
+        "semo_108.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 11700,
+      "files": [
+        "sepl_114.se1",
+        "semo_114.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 1500,
+      "files": [
+        "sepl_12.se1",
+        "semo_12.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 12300,
+      "files": [
+        "sepl_120.se1",
+        "semo_120.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 12900,
+      "files": [
+        "sepl_126.se1",
+        "semo_126.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 13500,
+      "files": [
+        "sepl_132.se1",
+        "semo_132.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 14100,
+      "files": [
+        "sepl_138.se1",
+        "semo_138.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 14700,
+      "files": [
+        "sepl_144.se1",
+        "semo_144.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 15300,
+      "files": [
+        "sepl_150.se1",
+        "semo_150.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 15900,
+      "files": [
+        "sepl_156.se1",
+        "semo_156.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 16500,
+      "files": [
+        "sepl_162.se1",
+        "semo_162.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 16900,
+      "files": [
+        "sepl_168.se1",
+        "semo_168.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 2100,
+      "files": [
+        "sepl_18.se1",
+        "semo_18.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 2700,
+      "files": [
+        "sepl_24.se1",
+        "semo_24.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 3300,
+      "files": [
+        "sepl_30.se1",
+        "semo_30.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 3900,
+      "files": [
+        "sepl_36.se1",
+        "semo_36.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 4500,
+      "files": [
+        "sepl_42.se1",
+        "semo_42.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 5100,
+      "files": [
+        "sepl_48.se1",
+        "semo_48.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 5700,
+      "files": [
+        "sepl_54.se1",
+        "semo_54.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 6300,
+      "files": [
+        "sepl_60.se1",
+        "semo_60.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 6900,
+      "files": [
+        "sepl_66.se1",
+        "semo_66.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 7500,
+      "files": [
+        "sepl_72.se1",
+        "semo_72.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 8100,
+      "files": [
+        "sepl_78.se1",
+        "semo_78.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 8700,
+      "files": [
+        "sepl_84.se1",
+        "semo_84.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 9300,
+      "files": [
+        "sepl_90.se1",
+        "semo_90.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": 9900,
+      "files": [
+        "sepl_96.se1",
+        "semo_96.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -300,
+      "files": [
+        "seplm06.se1",
+        "semom06.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -9900,
+      "files": [
+        "seplm102.se1",
+        "semom102.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -10500,
+      "files": [
+        "seplm108.se1",
+        "semom108.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -11100,
+      "files": [
+        "seplm114.se1",
+        "semom114.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -900,
+      "files": [
+        "seplm12.se1",
+        "semom12.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -11700,
+      "files": [
+        "seplm120.se1",
+        "semom120.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -12300,
+      "files": [
+        "seplm126.se1",
+        "semom126.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -12900,
+      "files": [
+        "seplm132.se1",
+        "semom132.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -1500,
+      "files": [
+        "seplm18.se1",
+        "semom18.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -2100,
+      "files": [
+        "seplm24.se1",
+        "semom24.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -2700,
+      "files": [
+        "seplm30.se1",
+        "semom30.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -3300,
+      "files": [
+        "seplm36.se1",
+        "semom36.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -3900,
+      "files": [
+        "seplm42.se1",
+        "semom42.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -4500,
+      "files": [
+        "seplm48.se1",
+        "semom48.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -5100,
+      "files": [
+        "seplm54.se1",
+        "semom54.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -5700,
+      "files": [
+        "seplm60.se1",
+        "semom60.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -6300,
+      "files": [
+        "seplm66.se1",
+        "semom66.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -6900,
+      "files": [
+        "seplm72.se1",
+        "semom72.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -7500,
+      "files": [
+        "seplm78.se1",
+        "semom78.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -8100,
+      "files": [
+        "seplm84.se1",
+        "semom84.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -8700,
+      "files": [
+        "seplm90.se1",
+        "semom90.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    },
+    {
+      "sample_year": -9300,
+      "files": [
+        "seplm96.se1",
+        "semom96.se1"
+      ],
+      "de_numbers": [
+        441,
+        441
+      ]
+    }
+  ],
+  "failures": []
+}

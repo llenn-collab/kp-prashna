@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+_shared/sources/raw/
+*.pyc
+
+
+# Official reproducible ephemeris binaries
+_shared/ephe/*.se1
+
+# Staged official data releases are maintained by the corpus tooling.
+_shared/ephe/releases/**/*.se1
+_shared/ephe/releases/.stage-*/
+_shared/ephe/.repair-*/

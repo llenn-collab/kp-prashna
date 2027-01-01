@@ -1,0 +1,42 @@
+[
+  {
+    "id": "H01",
+    "number": 117,
+    "at": "2026-12-26T08:25:00+00:00",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "note": "London \u2014 same instant, different location",
+    "settings": "KP New, mean node, Placidus",
+    "prediction": "H01.json"
+  },
+  {
+    "id": "H02",
+    "number": 74,
+    "at": "1980-04-15T05:30:00+05:30",
+    "lat": 19.9975,
+    "lon": 73.7898,
+    "note": "Nashik \u2014 historical epoch",
+    "settings": "KP New, mean node, Placidus",
+    "prediction": "H02.json"
+  },
+  {
+    "id": "H03",
+    "number": 48,
+    "at": "2025-06-21T13:55:00+05:30",
+    "lat": 19.9975,
+    "lon": 73.7898,
+    "note": "Nashik \u2014 different lunar phase and nutation",
+    "settings": "KP New, mean node, Placidus",
+    "prediction": "H03.json"
+  },
+  {
+    "id": "H04",
+    "number": 196,
+    "at": "2045-04-15T05:30:00+05:30",
+    "lat": 19.9975,
+    "lon": 73.7898,
+    "note": "Nashik \u2014 future epoch; UTC leap-second extrapolation",
+    "settings": "KP New, mean node, Placidus",
+    "prediction": "H04.json"
+  }
+]

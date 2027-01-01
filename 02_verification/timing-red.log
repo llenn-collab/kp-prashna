@@ -1,0 +1,37 @@
+test_actual_planets (test_engine.TestEngine.test_actual_planets) ... ok
+test_all_numbered_cusps (test_engine.TestEngine.test_all_numbered_cusps) ... ok
+test_invalid (test_engine.TestEngine.test_invalid) ... ok
+test_table (test_engine.TestEngine.test_table) ... ok
+test_dasha_at_star_start (test_timing.TestTiming.test_dasha_at_star_start) ... ERROR
+test_dasha_halfway (test_timing.TestTiming.test_dasha_halfway) ... ERROR
+test_sunrise_weekday (test_timing.TestTiming.test_sunrise_weekday) ... FAIL
+
+======================================================================
+ERROR: test_dasha_at_star_start (test_timing.TestTiming.test_dasha_at_star_start)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_timing.py", line 11, in test_dasha_at_star_start
+    from timing import vimshottari
+ModuleNotFoundError: No module named 'timing'
+
+======================================================================
+ERROR: test_dasha_halfway (test_timing.TestTiming.test_dasha_halfway)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_timing.py", line 19, in test_dasha_halfway
+    from timing import vimshottari
+ModuleNotFoundError: No module named 'timing'
+
+======================================================================
+FAIL: test_sunrise_weekday (test_timing.TestTiming.test_sunrise_weekday)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_timing.py", line 9, in test_sunrise_weekday
+    self.assertEqual(json.loads(p.stdout)['ruling_factors'].get('sunrise_weekday_lord'),expected)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: None != 'Sun'
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.267s
+
+FAILED (failures=1, errors=2)

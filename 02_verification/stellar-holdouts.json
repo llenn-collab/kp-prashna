@@ -1,0 +1,5216 @@
+{
+  "tolerances": {
+    "arcsec": 1,
+    "seconds": 60
+  },
+  "strict_full_pass": false,
+  "observed_acceptance_pass": false,
+  "reference_captures_known": false,
+  "reference_query_note": "KP Stellar current query is not configurable. Witness selected from intersection of inferred Prana intervals, not a claimed capture timestamp. H01 dasha timestamps interpreted as IST because they exactly repeat Nashik reference at same UTC chart epoch.",
+  "common_query_interval": [
+    "2026-12-26T08:25:00+00:00",
+    "2026-12-26T15:12:16+05:30"
+  ],
+  "common_query_witness": "2026-12-26T09:03:38+00:00",
+  "profiles": "New KP mean planets, UTC-TT, WGS84 geocentric, apparent-civil house frame; no fitted correction",
+  "cases": [
+    {
+      "id": "H01",
+      "input": {
+        "number": 117,
+        "at": "2026-12-26T08:25:00+00:00",
+        "lat": 51.50853,
+        "lon": -0.12574,
+        "place": "London, United Kingdom",
+        "chart_timezone": "Europe/London",
+        "upload_sha256": "7fc11a1dd7342b9dce8a0faef91ef954c430eb7c045a693b39caaf00284a4ed6"
+      },
+      "query_window": [
+        "2026-12-26T08:25:00+00:00",
+        "2026-12-26T15:12:16+05:30"
+      ],
+      "query_capture_time_known": false,
+      "dasha_query_witness": "2026-12-26T09:03:38+00:00",
+      "dasha_status": "active",
+      "source_ephemeris_revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+      "conventions": {
+        "ayanamsa_model": "kp-new",
+        "zodiac_equinox": "mean",
+        "cusp_latitude_model": "geocentric",
+        "cusp_latitude_deg": 51.32090951380098,
+        "cusp_obliquity_model": "true",
+        "cusp_obliquity_deg": 23.437643108341607,
+        "time_scale_model": "utc-tt",
+        "house_frame_model": "apparent-civil",
+        "cusp_ayanamsa_deg": 24.14654815860924,
+        "house_julian_day_ut": 2461400.8506944445
+      },
+      "maximum_core_planet_arcsec": 0.5478591913060882,
+      "maximum_outer_planet_arcsec": 0.31523472584922274,
+      "maximum_planet_arcsec": 0.5478591913060882,
+      "maximum_cusp_arcsec": 0.6134959238352167,
+      "maximum_planet_display_arcsec": 1,
+      "maximum_cusp_display_arcsec": 1,
+      "actual_ascendant_error_arcsec": 0.7601665021866211,
+      "fortune_error_arcsec": 1.3392016677812535,
+      "classical_lord_chain_matches": 84,
+      "all_lord_chain_matches": 104,
+      "core_occupancy_matches": 9,
+      "all_occupancy_matches": 13,
+      "significator_groups_match": 48,
+      "ruling_factors_match": 5,
+      "maximum_dasha_error_seconds": 1908.489536,
+      "dasha_lords_match": 5,
+      "phase_diagnostic": {
+        "moon_deg": 102.85519462267604,
+        "first_md_lord": "Saturn",
+        "first_md_end": "2032-06-01T09:06:37+05:30",
+        "phase_residual_arcsec": -0.15278244246701433,
+        "effective_ayanamsa_deg": 24.143549370278432
+      },
+      "planets": {
+        "Sun": {
+          "actual_deg": 250.4177691177849,
+          "reference_deg": 250.41777777777776,
+          "error_arcsec": -0.03117597428854424,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Ketu",
+            "Saturn",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Ketu",
+            "Saturn",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Moon": {
+          "actual_deg": 102.85515218310869,
+          "reference_deg": 102.85499999999999,
+          "error_arcsec": 0.5478591913060882,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Saturn",
+            "Mars",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Saturn",
+            "Mars",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        "Mars": {
+          "actual_deg": 134.9072780196431,
+          "reference_deg": 134.90722222222223,
+          "error_arcsec": 0.2008707150821465,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Rahu": {
+          "actual_deg": 298.9966569314868,
+          "reference_deg": 298.99666666666667,
+          "error_arcsec": -0.03504664744014008,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Mars",
+            "Saturn",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Mars",
+            "Saturn",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Jupiter": {
+          "actual_deg": 122.58934081413312,
+          "reference_deg": 122.58944444444444,
+          "error_arcsec": -0.37306912073518106,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Ketu",
+            "Venus",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Ketu",
+            "Venus",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Saturn": {
+          "actual_deg": 344.0000563854014,
+          "reference_deg": 344.0,
+          "error_arcsec": 0.20298744511819677,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Rahu",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Rahu",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Mercury": {
+          "actual_deg": 246.7753782692574,
+          "reference_deg": 246.7752777777778,
+          "error_arcsec": 0.36176932655962446,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Ketu",
+            "Rahu",
+            "Ketu"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Ketu",
+            "Rahu",
+            "Ketu"
+          ],
+          "house_match": true
+        },
+        "Ketu": {
+          "actual_deg": 118.99665693148683,
+          "reference_deg": 118.99666666666667,
+          "error_arcsec": -0.03504664744014008,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Mercury",
+            "Saturn",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Mercury",
+            "Saturn",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Venus": {
+          "actual_deg": 203.82327169461615,
+          "reference_deg": 203.82333333333332,
+          "error_arcsec": -0.22189938181327307,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Jupiter",
+            "Saturn",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Jupiter",
+            "Saturn",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        "Uranus": {
+          "actual_deg": 38.33701837081959,
+          "reference_deg": 38.33694444444445,
+          "error_arcsec": 0.26613495049332414,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Sun",
+            "Venus",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Sun",
+            "Venus",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        "Neptune": {
+          "actual_deg": 337.51869867631274,
+          "reference_deg": 337.5186111111111,
+          "error_arcsec": 0.31523472584922274,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Ketu",
+            "Sun"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Ketu",
+            "Sun"
+          ],
+          "house_match": true
+        },
+        "Pluto": {
+          "actual_deg": 280.04146388436885,
+          "reference_deg": 280.0413888888889,
+          "error_arcsec": 0.26998372786692926,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Moon",
+            "Moon",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Moon",
+            "Moon",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        "Fortune": {
+          "actual_deg": 106.19814977824106,
+          "reference_deg": 106.19777777777779,
+          "error_arcsec": 1.3392016677812535,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Saturn",
+            "Jupiter",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Saturn",
+            "Jupiter",
+            "Moon"
+          ],
+          "house_match": true
+        }
+      },
+      "cusps": [
+        {
+          "house": 1,
+          "actual_deg": 167.77777777777777,
+          "reference_deg": 167.7777777777778,
+          "error_arcsec": -1.0231815394945443e-10,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Moon",
+            "Mercury",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Moon",
+            "Mercury",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 2,
+          "actual_deg": 193.05766174200346,
+          "reference_deg": 193.0575,
+          "error_arcsec": 0.5822712124427198,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Rahu",
+            "Mercury",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Rahu",
+            "Mercury",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 3,
+          "actual_deg": 224.49774234904314,
+          "reference_deg": 224.49777777777777,
+          "error_arcsec": -0.12754344468248746,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Saturn",
+            "Rahu",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Saturn",
+            "Rahu",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 4,
+          "actual_deg": 261.4088285940538,
+          "reference_deg": 261.40888888888884,
+          "error_arcsec": -0.21706140623791725,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Venus",
+            "Jupiter",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Venus",
+            "Jupiter",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 5,
+          "actual_deg": 296.6493456982809,
+          "reference_deg": 296.64944444444444,
+          "error_arcsec": -0.35548618870961946,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Mars",
+            "Jupiter",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Mars",
+            "Jupiter",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 6,
+          "actual_deg": 325.3540593044233,
+          "reference_deg": 325.3538888888889,
+          "error_arcsec": 0.6134959238352167,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Jupiter",
+            "Mercury",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Jupiter",
+            "Mercury",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 7,
+          "actual_deg": 347.77777777777777,
+          "reference_deg": 347.77777777777777,
+          "error_arcsec": 0.0,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Mercury",
+            "Mercury",
+            "Rahu"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Mercury",
+            "Mercury",
+            "Rahu"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 8,
+          "actual_deg": 13.057661742003443,
+          "reference_deg": 13.057500000000001,
+          "error_arcsec": 0.5822712124427198,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Ketu",
+            "Mercury",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Ketu",
+            "Mercury",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 9,
+          "actual_deg": 44.49774234904315,
+          "reference_deg": 44.49777777777778,
+          "error_arcsec": -0.12754344468248746,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Moon",
+            "Jupiter",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Moon",
+            "Jupiter",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 10,
+          "actual_deg": 81.40882859405376,
+          "reference_deg": 81.4088888888889,
+          "error_arcsec": -0.21706140644255356,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Jupiter",
+            "Jupiter",
+            "Mars"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Jupiter",
+            "Jupiter",
+            "Mars"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 11,
+          "actual_deg": 116.6493456982809,
+          "reference_deg": 116.64944444444446,
+          "error_arcsec": -0.3554861888119376,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Mercury",
+            "Jupiter",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Mercury",
+            "Jupiter",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 12,
+          "actual_deg": 145.35405930442326,
+          "reference_deg": 145.3538888888889,
+          "error_arcsec": 0.6134959237328985,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Venus",
+            "Mercury",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Venus",
+            "Mercury",
+            "Jupiter"
+          ],
+          "house_match": true
+        }
+      ],
+      "actual_ascendant": {
+        "actual_deg": 253.76076671291727,
+        "reference_deg": 253.76055555555556,
+        "error_arcsec": 0.7601665021866211,
+        "display_error_arcsec": 1,
+        "lords_match": 4,
+        "actual_lords": [
+          "Jupiter",
+          "Venus",
+          "Venus",
+          "Sun"
+        ],
+        "reference_lords": [
+          "Jupiter",
+          "Venus",
+          "Venus",
+          "Sun"
+        ],
+        "house_match": true
+      },
+      "dashas": [
+        {
+          "level": "mahadasha",
+          "actual_lord": "Saturn",
+          "reference_lord": "Saturn",
+          "actual_end": "2032-06-01T09:38:25.489536+05:30",
+          "reference_end": "2032-06-01T09:06:37+05:30",
+          "error_seconds": 1908.489536
+        },
+        {
+          "level": "antardasha",
+          "actual_lord": "Mars",
+          "reference_lord": "Mars",
+          "actual_end": "2027-01-13T03:20:25.489520+05:30",
+          "reference_end": "2027-01-13T02:48:37+05:30",
+          "error_seconds": 1908.48952
+        },
+        {
+          "level": "pratyantardasha",
+          "actual_lord": "Moon",
+          "reference_lord": "Moon",
+          "actual_end": "2027-01-13T03:20:25.489520+05:30",
+          "reference_end": "2027-01-13T02:48:37+05:30",
+          "error_seconds": 1908.48952
+        },
+        {
+          "level": "sookshma",
+          "actual_lord": "Saturn",
+          "reference_lord": "Saturn",
+          "actual_end": "2026-12-30T01:59:29.239537+05:30",
+          "reference_end": "2026-12-30T01:27:41+05:30",
+          "error_seconds": 1908.239537
+        },
+        {
+          "level": "prana",
+          "actual_lord": "Ketu",
+          "reference_lord": "Ketu",
+          "actual_end": "2026-12-26T15:44:04.323908+05:30",
+          "reference_end": "2026-12-26T15:12:16+05:30",
+          "error_seconds": 1908.323908
+        }
+      ],
+      "angular_pass": true,
+      "display_angular_pass": true,
+      "dasha_pass": false,
+      "md_anchor_diagnostic": {
+        "fit_field": "mahadasha.end",
+        "independent_confirmation": false,
+        "maximum_heldout_dasha_error_seconds": 0.25001,
+        "dasha_lords_match": 5,
+        "dashas": [
+          {
+            "level": "mahadasha",
+            "actual_lord": "Saturn",
+            "reference_lord": "Saturn",
+            "actual_end": "2032-06-01T09:06:36.999988+05:30",
+            "reference_end": "2032-06-01T09:06:37+05:30",
+            "error_seconds": -1.2e-05
+          },
+          {
+            "level": "antardasha",
+            "actual_lord": "Mars",
+            "reference_lord": "Mars",
+            "actual_end": "2027-01-13T02:48:37.000012+05:30",
+            "reference_end": "2027-01-13T02:48:37+05:30",
+            "error_seconds": 1.2e-05
+          },
+          {
+            "level": "pratyantardasha",
+            "actual_lord": "Moon",
+            "reference_lord": "Moon",
+            "actual_end": "2027-01-13T02:48:37.000012+05:30",
+            "reference_end": "2027-01-13T02:48:37+05:30",
+            "error_seconds": 1.2e-05
+          },
+          {
+            "level": "sookshma",
+            "actual_lord": "Saturn",
+            "reference_lord": "Saturn",
+            "actual_end": "2026-12-30T01:27:40.749990+05:30",
+            "reference_end": "2026-12-30T01:27:41+05:30",
+            "error_seconds": -0.25001
+          },
+          {
+            "level": "prana",
+            "actual_lord": "Ketu",
+            "reference_lord": "Ketu",
+            "actual_end": "2026-12-26T15:12:15.834360+05:30",
+            "reference_end": "2026-12-26T15:12:16+05:30",
+            "error_seconds": -0.16564
+          }
+        ],
+        "maximum_planet_arcsec": 0.7006416337731025,
+        "maximum_cusp_arcsec": 0.593301504181909
+      }
+    },
+    {
+      "id": "H02",
+      "input": {
+        "number": 74,
+        "at": "1980-04-15T05:30:00+05:30",
+        "lat": 19.9975,
+        "lon": 73.7898,
+        "place": "Nashik, India",
+        "chart_timezone": "Asia/Kolkata",
+        "upload_sha256": "132d2260dddc23d7e5834b13073f856126ab2a0197d357cb63057663b6f36129"
+      },
+      "query_window": [
+        "2026-12-26T13:26:15.970625+05:30",
+        "2026-12-26T17:27:08+05:30"
+      ],
+      "query_capture_time_known": false,
+      "dasha_query_witness": "2026-12-26T09:03:38+00:00",
+      "dasha_status": "active",
+      "source_ephemeris_revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+      "conventions": {
+        "ayanamsa_model": "kp-new",
+        "zodiac_equinox": "mean",
+        "cusp_latitude_model": "geocentric",
+        "cusp_latitude_deg": 19.87414271649195,
+        "cusp_obliquity_model": "true",
+        "cusp_obliquity_deg": 23.439829823043816,
+        "time_scale_model": "utc-tt",
+        "house_frame_model": "apparent-civil",
+        "cusp_ayanamsa_deg": 23.488636830407636,
+        "house_julian_day_ut": 2444344.5
+      },
+      "maximum_core_planet_arcsec": 0.582728481583672,
+      "maximum_outer_planet_arcsec": 0.3571820740489784,
+      "maximum_planet_arcsec": 0.582728481583672,
+      "maximum_cusp_arcsec": 0.8976043490179109,
+      "maximum_planet_display_arcsec": 1,
+      "maximum_cusp_display_arcsec": 1,
+      "actual_ascendant_error_arcsec": 0.3963855530400906,
+      "fortune_error_arcsec": 0.5934185395744862,
+      "classical_lord_chain_matches": 84,
+      "all_lord_chain_matches": 104,
+      "core_occupancy_matches": 9,
+      "all_occupancy_matches": 13,
+      "significator_groups_match": 48,
+      "ruling_factors_match": 5,
+      "maximum_dasha_error_seconds": 1094.717171,
+      "dasha_lords_match": 5,
+      "phase_diagnostic": {
+        "moon_deg": 359.46044121250804,
+        "first_md_lord": "Mercury",
+        "first_md_end": "1980-12-22T11:57:35+05:30",
+        "phase_residual_arcsec": -0.0979468054310928,
+        "effective_ayanamsa_deg": 23.491588981863032
+      },
+      "planets": {
+        "Sun": {
+          "actual_deg": 1.6881370514548166,
+          "reference_deg": 1.6880555555555556,
+          "error_arcsec": 0.29338523730757515,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Ketu",
+            "Venus",
+            "Rahu"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Ketu",
+            "Venus",
+            "Rahu"
+          ],
+          "house_match": true
+        },
+        "Moon": {
+          "actual_deg": 359.4604140050621,
+          "reference_deg": 359.4602777777778,
+          "error_arcsec": 0.4904182235350163,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Mercury",
+            "Saturn",
+            "Rahu"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Mercury",
+            "Saturn",
+            "Rahu"
+          ],
+          "house_match": true
+        },
+        "Mars": {
+          "actual_deg": 122.82321742457822,
+          "reference_deg": 122.82305555555556,
+          "error_arcsec": 0.582728481583672,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Ketu",
+            "Venus",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Ketu",
+            "Venus",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Rahu": {
+          "actual_deg": 122.84658251547651,
+          "reference_deg": 122.84666666666666,
+          "error_arcsec": -0.30294428454453737,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Ketu",
+            "Venus",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Ketu",
+            "Venus",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Jupiter": {
+          "actual_deg": 126.95252012403961,
+          "reference_deg": 126.9525,
+          "error_arcsec": 0.07244654264013661,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Ketu",
+            "Rahu",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Ketu",
+            "Rahu",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Saturn": {
+          "actual_deg": 147.8598091292375,
+          "reference_deg": 147.85972222222222,
+          "error_arcsec": 0.3128652550344668,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Sun",
+            "Moon",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Sun",
+            "Moon",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Mercury": {
+          "actual_deg": 336.9913477402944,
+          "reference_deg": 336.9913888888889,
+          "error_arcsec": -0.1481349402183696,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Mercury",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Mercury",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        "Ketu": {
+          "actual_deg": 302.8465825154765,
+          "reference_deg": 302.84666666666664,
+          "error_arcsec": -0.30294428454453737,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Mars",
+            "Venus",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Mars",
+            "Venus",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Venus": {
+          "actual_deg": 47.12404450360056,
+          "reference_deg": 47.12388888888889,
+          "error_arcsec": 0.560212962022888,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Moon",
+            "Saturn",
+            "Mars"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Moon",
+            "Saturn",
+            "Mars"
+          ],
+          "house_match": true
+        },
+        "Uranus": {
+          "actual_deg": 211.22222221629883,
+          "reference_deg": 211.22222222222223,
+          "error_arcsec": -2.1324228782759747e-05,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Jupiter",
+            "Mars",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Jupiter",
+            "Mars",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Neptune": {
+          "actual_deg": 239.06502461835257,
+          "reference_deg": 239.065,
+          "error_arcsec": 0.08862606924822103,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Mercury",
+            "Saturn",
+            "Sun"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Mercury",
+            "Saturn",
+            "Sun"
+          ],
+          "house_match": true
+        },
+        "Pluto": {
+          "actual_deg": 176.77232143946503,
+          "reference_deg": 176.77222222222224,
+          "error_arcsec": 0.3571820740489784,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Mars",
+            "Jupiter",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Mars",
+            "Jupiter",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Fortune": {
+          "actual_deg": 343.4343315051499,
+          "reference_deg": 343.43416666666667,
+          "error_arcsec": 0.5934185395744862,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Rahu",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Rahu",
+            "Jupiter"
+          ],
+          "house_match": true
+        }
+      },
+      "cusps": [
+        {
+          "house": 1,
+          "actual_deg": 104.88888888888889,
+          "reference_deg": 104.8888888888889,
+          "error_arcsec": 0.0,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Saturn",
+            "Jupiter",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Saturn",
+            "Jupiter",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 2,
+          "actual_deg": 131.0336065206165,
+          "reference_deg": 131.0336111111111,
+          "error_arcsec": -0.01652578055200138,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Ketu",
+            "Saturn",
+            "Rahu"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Ketu",
+            "Saturn",
+            "Rahu"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 3,
+          "actual_deg": 160.63974117800612,
+          "reference_deg": 160.63972222222222,
+          "error_arcsec": 0.06824082204275328,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Moon",
+            "Moon",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Moon",
+            "Moon",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 4,
+          "actual_deg": 192.8199438408156,
+          "reference_deg": 192.82,
+          "error_arcsec": -0.20217306382619427,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Rahu",
+            "Mercury",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Rahu",
+            "Mercury",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 5,
+          "actual_deg": 224.99445335065394,
+          "reference_deg": 224.99444444444444,
+          "error_arcsec": 0.032062354205208976,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Saturn",
+            "Jupiter",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Saturn",
+            "Jupiter",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 6,
+          "actual_deg": 255.61552711231917,
+          "reference_deg": 255.61527777777778,
+          "error_arcsec": 0.8976043490179109,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Venus",
+            "Sun",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Venus",
+            "Sun",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 7,
+          "actual_deg": 284.8888888888889,
+          "reference_deg": 284.88888888888886,
+          "error_arcsec": 2.0463630789890885e-10,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Moon",
+            "Jupiter",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Moon",
+            "Jupiter",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 8,
+          "actual_deg": 311.0336065206165,
+          "reference_deg": 311.03361111111116,
+          "error_arcsec": -0.016525780756637687,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Rahu",
+            "Saturn",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Rahu",
+            "Saturn",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 9,
+          "actual_deg": 340.6397411780061,
+          "reference_deg": 340.6397222222222,
+          "error_arcsec": 0.06824082204275328,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Sun",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Sun",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 10,
+          "actual_deg": 12.819943840815611,
+          "reference_deg": 12.82,
+          "error_arcsec": -0.20217306382619427,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Ketu",
+            "Mercury",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Ketu",
+            "Mercury",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 11,
+          "actual_deg": 44.994453350653934,
+          "reference_deg": 44.99444444444445,
+          "error_arcsec": 0.03206235410289082,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Moon",
+            "Jupiter",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Moon",
+            "Jupiter",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 12,
+          "actual_deg": 75.61552711231917,
+          "reference_deg": 75.61527777777778,
+          "error_arcsec": 0.8976043490179109,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Rahu",
+            "Venus",
+            "Sun"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Rahu",
+            "Venus",
+            "Sun"
+          ],
+          "house_match": true
+        }
+      ],
+      "actual_ascendant": {
+        "actual_deg": 345.6620545515425,
+        "reference_deg": 345.66194444444443,
+        "error_arcsec": 0.3963855530400906,
+        "display_error_arcsec": 0,
+        "lords_match": 4,
+        "actual_lords": [
+          "Jupiter",
+          "Saturn",
+          "Jupiter",
+          "Ketu"
+        ],
+        "reference_lords": [
+          "Jupiter",
+          "Saturn",
+          "Jupiter",
+          "Ketu"
+        ],
+        "house_match": true
+      },
+      "dashas": [
+        {
+          "level": "mahadasha",
+          "actual_lord": "Mars",
+          "reference_lord": "Mars",
+          "actual_end": "2030-12-23T00:15:49.717171+05:30",
+          "reference_end": "2030-12-22T23:57:35+05:30",
+          "error_seconds": 1094.717171
+        },
+        {
+          "level": "antardasha",
+          "actual_lord": "Saturn",
+          "reference_lord": "Saturn",
+          "actual_end": "2027-06-23T15:15:49.717171+05:30",
+          "reference_end": "2027-06-23T14:57:35+05:30",
+          "error_seconds": 1094.717171
+        },
+        {
+          "level": "pratyantardasha",
+          "actual_lord": "Sun",
+          "reference_lord": "Sun",
+          "actual_end": "2027-01-02T14:06:45.217181+05:30",
+          "reference_end": "2027-01-02T13:48:31+05:30",
+          "error_seconds": 1094.217181
+        },
+        {
+          "level": "sookshma",
+          "actual_lord": "Mercury",
+          "reference_lord": "Mercury",
+          "actual_end": "2026-12-29T00:48:41.392174+05:30",
+          "reference_end": "2026-12-29T00:30:27+05:30",
+          "error_seconds": 1094.392174
+        },
+        {
+          "level": "prana",
+          "actual_lord": "Ketu",
+          "reference_lord": "Ketu",
+          "actual_end": "2026-12-26T17:45:22.132154+05:30",
+          "reference_end": "2026-12-26T17:27:08+05:30",
+          "error_seconds": 1094.132154
+        }
+      ],
+      "angular_pass": true,
+      "display_angular_pass": true,
+      "dasha_pass": false,
+      "md_anchor_diagnostic": {
+        "fit_field": "mahadasha.end",
+        "independent_confirmation": false,
+        "maximum_heldout_dasha_error_seconds": 0.584982,
+        "dasha_lords_match": 5,
+        "dashas": [
+          {
+            "level": "mahadasha",
+            "actual_lord": "Mars",
+            "reference_lord": "Mars",
+            "actual_end": "2030-12-22T23:57:34.999995+05:30",
+            "reference_end": "2030-12-22T23:57:35+05:30",
+            "error_seconds": -5e-06
+          },
+          {
+            "level": "antardasha",
+            "actual_lord": "Saturn",
+            "reference_lord": "Saturn",
+            "actual_end": "2027-06-23T14:57:34.999995+05:30",
+            "reference_end": "2027-06-23T14:57:35+05:30",
+            "error_seconds": -5e-06
+          },
+          {
+            "level": "pratyantardasha",
+            "actual_lord": "Sun",
+            "reference_lord": "Sun",
+            "actual_end": "2027-01-02T13:48:30.500005+05:30",
+            "reference_end": "2027-01-02T13:48:31+05:30",
+            "error_seconds": -0.499995
+          },
+          {
+            "level": "sookshma",
+            "actual_lord": "Mercury",
+            "reference_lord": "Mercury",
+            "actual_end": "2026-12-29T00:30:26.674998+05:30",
+            "reference_end": "2026-12-29T00:30:27+05:30",
+            "error_seconds": -0.325002
+          },
+          {
+            "level": "prana",
+            "actual_lord": "Ketu",
+            "reference_lord": "Ketu",
+            "actual_end": "2026-12-26T17:27:07.415018+05:30",
+            "reference_end": "2026-12-26T17:27:08+05:30",
+            "error_seconds": -0.584982
+          }
+        ],
+        "maximum_planet_arcsec": 0.6806752870147648,
+        "maximum_cusp_arcsec": 0.896136845676665
+      }
+    },
+    {
+      "id": "H03",
+      "input": {
+        "number": 48,
+        "at": "2025-06-21T13:55:00+05:30",
+        "lat": 19.9975,
+        "lon": 73.7898,
+        "place": "Nashik, India",
+        "chart_timezone": "Asia/Kolkata",
+        "upload_sha256": "3e0d452449421b37baff85bc4fdb8e6bd4f20a7e47695c5cf13d980c5e35eef9"
+      },
+      "query_window": [
+        "2026-12-26T09:06:26.462500+05:30",
+        "2026-12-27T19:31:01+05:30"
+      ],
+      "query_capture_time_known": false,
+      "dasha_query_witness": "2026-12-26T09:03:38+00:00",
+      "dasha_status": "active",
+      "source_ephemeris_revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+      "conventions": {
+        "ayanamsa_model": "kp-new",
+        "zodiac_equinox": "mean",
+        "cusp_latitude_model": "geocentric",
+        "cusp_latitude_deg": 19.87414271649195,
+        "cusp_obliquity_model": "true",
+        "cusp_obliquity_deg": 23.43833210595264,
+        "time_scale_model": "utc-tt",
+        "house_frame_model": "apparent-civil",
+        "cusp_ayanamsa_deg": 24.12299800603212,
+        "house_julian_day_ut": 2460847.8506944445
+      },
+      "maximum_core_planet_arcsec": 0.514330588384837,
+      "maximum_outer_planet_arcsec": 0.5286473259275226,
+      "maximum_planet_arcsec": 0.5286473259275226,
+      "maximum_cusp_arcsec": 0.5210235124877727,
+      "maximum_planet_display_arcsec": 1,
+      "maximum_cusp_display_arcsec": 1,
+      "actual_ascendant_error_arcsec": -0.5137661113053582,
+      "fortune_error_arcsec": 0.20248295553528806,
+      "classical_lord_chain_matches": 84,
+      "all_lord_chain_matches": 104,
+      "core_occupancy_matches": 9,
+      "all_occupancy_matches": 13,
+      "significator_groups_match": 48,
+      "ruling_factors_match": 5,
+      "maximum_dasha_error_seconds": 1059.435055,
+      "dasha_lords_match": 5,
+      "phase_diagnostic": {
+        "moon_deg": 9.82835607029082,
+        "first_md_lord": "Ketu",
+        "first_md_end": "2027-04-24T16:20:52+05:30",
+        "phase_residual_arcsec": -0.23016634987698126,
+        "effective_ayanamsa_deg": 24.12238745045237
+      },
+      "planets": {
+        "Sun": {
+          "actual_deg": 66.10420428823062,
+          "reference_deg": 66.10416666666666,
+          "error_arcsec": 0.13543763026291344,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Mars",
+            "Moon",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Mars",
+            "Moon",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Moon": {
+          "actual_deg": 9.828292135193632,
+          "reference_deg": 9.828333333333333,
+          "error_arcsec": -0.1483133029637429,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Ketu",
+            "Saturn",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Ketu",
+            "Saturn",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Mars": {
+          "actual_deg": 128.1226428696079,
+          "reference_deg": 128.1225,
+          "error_arcsec": 0.514330588384837,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Ketu",
+            "Jupiter",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Ketu",
+            "Jupiter",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Rahu": {
+          "actual_deg": 328.30121368565796,
+          "reference_deg": 328.30111111111114,
+          "error_arcsec": 0.36926836853581335,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Jupiter": {
+          "actual_deg": 68.49020126809756,
+          "reference_deg": 68.49027777777778,
+          "error_arcsec": -0.27543484876559887,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Rahu",
+            "Rahu",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Rahu",
+            "Rahu",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        "Saturn": {
+          "actual_deg": 337.4136616874593,
+          "reference_deg": 337.4136111111111,
+          "error_arcsec": 0.18207485352377262,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Ketu",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Ketu",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Mercury": {
+          "actual_deg": 88.09703325442197,
+          "reference_deg": 88.09694444444445,
+          "error_arcsec": 0.31971591904493835,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Ketu": {
+          "actual_deg": 148.30121368565796,
+          "reference_deg": 148.3011111111111,
+          "error_arcsec": 0.3692683686381315,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Sun",
+            "Moon",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Sun",
+            "Moon",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Venus": {
+          "actual_deg": 21.47777440109679,
+          "reference_deg": 21.477777777777778,
+          "error_arcsec": -0.012156051525380462,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Venus",
+            "Jupiter",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Venus",
+            "Jupiter",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        "Uranus": {
+          "actual_deg": 35.102746972806386,
+          "reference_deg": 35.10277777777778,
+          "error_arcsec": -0.1108978970478347,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Sun",
+            "Saturn",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Sun",
+            "Saturn",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        "Neptune": {
+          "actual_deg": 338.00226958129616,
+          "reference_deg": 338.0022222222222,
+          "error_arcsec": 0.17049266625690507,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Ketu",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Ketu",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Pluto": {
+          "actual_deg": 279.210702402035,
+          "reference_deg": 279.2105555555556,
+          "error_arcsec": 0.5286473259275226,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Sun",
+            "Venus",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Sun",
+            "Venus",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Fortune": {
+          "actual_deg": 118.22172291193209,
+          "reference_deg": 118.22166666666666,
+          "error_arcsec": 0.20248295553528806,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Mercury",
+            "Saturn",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Mercury",
+            "Saturn",
+            "Saturn"
+          ],
+          "house_match": true
+        }
+      },
+      "cusps": [
+        {
+          "house": 1,
+          "actual_deg": 68.66666666666667,
+          "reference_deg": 68.66666666666667,
+          "error_arcsec": 0.0,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Rahu",
+            "Jupiter",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Rahu",
+            "Jupiter",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 2,
+          "actual_deg": 93.09536117201172,
+          "reference_deg": 93.09527777777777,
+          "error_arcsec": 0.30021924228549324,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Jupiter",
+            "Rahu",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Jupiter",
+            "Rahu",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 3,
+          "actual_deg": 119.27124416013542,
+          "reference_deg": 119.2713888888889,
+          "error_arcsec": -0.5210235124877727,
+          "display_error_arcsec": -1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Mercury",
+            "Saturn",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Mercury",
+            "Saturn",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 4,
+          "actual_deg": 149.38167820731036,
+          "reference_deg": 149.38166666666666,
+          "error_arcsec": 0.04154631731125846,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Sun",
+            "Rahu",
+            "Rahu"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Sun",
+            "Rahu",
+            "Rahu"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 5,
+          "actual_deg": 183.15330872262956,
+          "reference_deg": 183.15333333333334,
+          "error_arcsec": -0.08859853359126646,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Mars",
+            "Venus",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Mars",
+            "Venus",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 6,
+          "actual_deg": 217.1952762346403,
+          "reference_deg": 217.1952777777778,
+          "error_arcsec": -0.005555295001613558,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Saturn",
+            "Mercury",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Saturn",
+            "Mercury",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 7,
+          "actual_deg": 248.66666666666669,
+          "reference_deg": 248.66666666666666,
+          "error_arcsec": 1.0231815394945443e-10,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Ketu",
+            "Jupiter",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Ketu",
+            "Jupiter",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 8,
+          "actual_deg": 273.09536117201174,
+          "reference_deg": 273.09527777777777,
+          "error_arcsec": 0.30021924228549324,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Sun",
+            "Saturn",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Sun",
+            "Saturn",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 9,
+          "actual_deg": 299.27124416013544,
+          "reference_deg": 299.27138888888885,
+          "error_arcsec": -0.5210235122831364,
+          "display_error_arcsec": -1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Mars",
+            "Saturn",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Mars",
+            "Saturn",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 10,
+          "actual_deg": 329.3816782073104,
+          "reference_deg": 329.38166666666666,
+          "error_arcsec": 0.04154631751589477,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Jupiter",
+            "Sun",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Jupiter",
+            "Sun",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 11,
+          "actual_deg": 3.1533087226295677,
+          "reference_deg": 3.1533333333333333,
+          "error_arcsec": -0.08859853359126646,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Ketu",
+            "Sun",
+            "Rahu"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Ketu",
+            "Sun",
+            "Rahu"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 12,
+          "actual_deg": 37.195276234640275,
+          "reference_deg": 37.195277777777775,
+          "error_arcsec": -0.005555295001613558,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Sun",
+            "Ketu",
+            "Sun"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Sun",
+            "Ketu",
+            "Sun"
+          ],
+          "house_match": true
+        }
+      ],
+      "actual_ascendant": {
+        "actual_deg": 174.49763506496907,
+        "reference_deg": 174.49777777777777,
+        "error_arcsec": -0.5137661113053582,
+        "display_error_arcsec": -1,
+        "lords_match": 4,
+        "actual_lords": [
+          "Mercury",
+          "Mars",
+          "Rahu",
+          "Jupiter"
+        ],
+        "reference_lords": [
+          "Mercury",
+          "Mars",
+          "Rahu",
+          "Jupiter"
+        ],
+        "house_match": true
+      },
+      "dashas": [
+        {
+          "level": "mahadasha",
+          "actual_lord": "Ketu",
+          "reference_lord": "Ketu",
+          "actual_end": "2027-04-24T16:38:31.260080+05:30",
+          "reference_end": "2027-04-24T16:20:52+05:30",
+          "error_seconds": 1059.26008
+        },
+        {
+          "level": "antardasha",
+          "actual_lord": "Mercury",
+          "reference_lord": "Mercury",
+          "actual_end": "2027-04-24T16:38:31.260080+05:30",
+          "reference_end": "2027-04-24T16:20:52+05:30",
+          "error_seconds": 1059.26008
+        },
+        {
+          "level": "pratyantardasha",
+          "actual_lord": "Rahu",
+          "reference_lord": "Rahu",
+          "actual_end": "2027-01-09T01:11:53.760075+05:30",
+          "reference_end": "2027-01-09T00:54:15+05:30",
+          "error_seconds": 1058.760075
+        },
+        {
+          "level": "sookshma",
+          "actual_lord": "Venus",
+          "reference_lord": "Venus",
+          "actual_end": "2026-12-29T15:16:33.435055+05:30",
+          "reference_end": "2026-12-29T14:58:54+05:30",
+          "error_seconds": 1059.435055
+        },
+        {
+          "level": "prana",
+          "actual_lord": "Saturn",
+          "reference_lord": "Saturn",
+          "actual_end": "2026-12-27T19:48:40.335071+05:30",
+          "reference_end": "2026-12-27T19:31:01+05:30",
+          "error_seconds": 1059.335071
+        }
+      ],
+      "angular_pass": true,
+      "display_angular_pass": true,
+      "dasha_pass": false,
+      "md_anchor_diagnostic": {
+        "fit_field": "mahadasha.end",
+        "independent_confirmation": false,
+        "maximum_heldout_dasha_error_seconds": 0.500001,
+        "dasha_lords_match": 5,
+        "dashas": [
+          {
+            "level": "mahadasha",
+            "actual_lord": "Ketu",
+            "reference_lord": "Ketu",
+            "actual_end": "2027-04-24T16:20:52.000004+05:30",
+            "reference_end": "2027-04-24T16:20:52+05:30",
+            "error_seconds": 4e-06
+          },
+          {
+            "level": "antardasha",
+            "actual_lord": "Mercury",
+            "reference_lord": "Mercury",
+            "actual_end": "2027-04-24T16:20:52.000004+05:30",
+            "reference_end": "2027-04-24T16:20:52+05:30",
+            "error_seconds": 4e-06
+          },
+          {
+            "level": "pratyantardasha",
+            "actual_lord": "Rahu",
+            "reference_lord": "Rahu",
+            "actual_end": "2027-01-09T00:54:14.499999+05:30",
+            "reference_end": "2027-01-09T00:54:15+05:30",
+            "error_seconds": -0.500001
+          },
+          {
+            "level": "sookshma",
+            "actual_lord": "Venus",
+            "reference_lord": "Venus",
+            "actual_end": "2026-12-29T14:58:54.175019+05:30",
+            "reference_end": "2026-12-29T14:58:54+05:30",
+            "error_seconds": 0.175019
+          },
+          {
+            "level": "prana",
+            "actual_lord": "Saturn",
+            "reference_lord": "Saturn",
+            "actual_end": "2026-12-27T19:31:01.074995+05:30",
+            "reference_end": "2026-12-27T19:31:01+05:30",
+            "error_seconds": 0.074995
+          }
+        ],
+        "maximum_planet_arcsec": 0.7588136757021857,
+        "maximum_cusp_arcsec": 0.5401532758355643
+      }
+    },
+    {
+      "id": "H04",
+      "input": {
+        "number": 196,
+        "at": "2045-04-15T05:30:00+05:30",
+        "lat": 19.9975,
+        "lon": 73.7898,
+        "place": "Nashik, India",
+        "chart_timezone": "Asia/Kolkata",
+        "upload_sha256": "eb1da8ff7054346a51460ebfc4d16590cd0a8689c484145c1d45e4a9f3bbbc97"
+      },
+      "query_window": null,
+      "query_capture_time_known": false,
+      "dasha_query_witness": "2026-12-26T09:03:38+00:00",
+      "dasha_status": "before_chart",
+      "source_ephemeris_revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+      "conventions": {
+        "ayanamsa_model": "kp-new",
+        "zodiac_equinox": "mean",
+        "cusp_latitude_model": "geocentric",
+        "cusp_latitude_deg": 19.87414271649195,
+        "cusp_obliquity_model": "true",
+        "cusp_obliquity_deg": 23.435703809026588,
+        "time_scale_model": "utc-tt",
+        "house_frame_model": "apparent-civil",
+        "cusp_ayanamsa_deg": 24.401294882419133,
+        "house_julian_day_ut": 2468085.5
+      },
+      "maximum_core_planet_arcsec": 0.4543508236906746,
+      "maximum_outer_planet_arcsec": 0.4271806650876897,
+      "maximum_planet_arcsec": 0.4543508236906746,
+      "maximum_cusp_arcsec": 1.0042278590390197,
+      "maximum_planet_display_arcsec": 0,
+      "maximum_cusp_display_arcsec": 1,
+      "actual_ascendant_error_arcsec": 0.5233607468426271,
+      "fortune_error_arcsec": 0.05138722763149417,
+      "classical_lord_chain_matches": 84,
+      "all_lord_chain_matches": 104,
+      "core_occupancy_matches": 9,
+      "all_occupancy_matches": 13,
+      "significator_groups_match": 48,
+      "ruling_factors_match": 5,
+      "maximum_dasha_error_seconds": null,
+      "dasha_lords_match": 0,
+      "phase_diagnostic": null,
+      "planets": {
+        "Sun": {
+          "actual_deg": 1.0375949576052932,
+          "reference_deg": 1.0375,
+          "error_arcsec": 0.34184737902478446,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Ketu",
+            "Venus",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Ketu",
+            "Venus",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Moon": {
+          "actual_deg": 333.5699638538499,
+          "reference_deg": 333.57,
+          "error_arcsec": -0.13012614028866665,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Saturn",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Saturn",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Mars": {
+          "actual_deg": 5.08466777937932,
+          "reference_deg": 5.084722222222222,
+          "error_arcsec": -0.19599423442286934,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Ketu",
+            "Mars",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Ketu",
+            "Mars",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Rahu": {
+          "actual_deg": 304.764015097451,
+          "reference_deg": 304.7638888888889,
+          "error_arcsec": 0.45435082358835643,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Mars",
+            "Venus",
+            "Ketu"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Mars",
+            "Venus",
+            "Ketu"
+          ],
+          "house_match": true
+        },
+        "Jupiter": {
+          "actual_deg": 309.633528803832,
+          "reference_deg": 309.6336111111111,
+          "error_arcsec": -0.2963062048138454,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Rahu",
+            "Jupiter",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Rahu",
+            "Jupiter",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Saturn": {
+          "actual_deg": 226.86671258308937,
+          "reference_deg": 226.86666666666667,
+          "error_arcsec": 0.16529912169289673,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Mercury",
+            "Mercury",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Mercury",
+            "Mercury",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Mercury": {
+          "actual_deg": 333.63143094427045,
+          "reference_deg": 333.6313888888889,
+          "error_arcsec": 0.15139937349886168,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Saturn",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Saturn",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Ketu": {
+          "actual_deg": 124.76401509745102,
+          "reference_deg": 124.76388888888889,
+          "error_arcsec": 0.4543508236906746,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Ketu",
+            "Moon",
+            "Sun"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Ketu",
+            "Moon",
+            "Sun"
+          ],
+          "house_match": true
+        },
+        "Venus": {
+          "actual_deg": 7.925541242196303,
+          "reference_deg": 7.9255555555555555,
+          "error_arcsec": -0.05152809333139885,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Ketu",
+            "Jupiter",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Ketu",
+            "Jupiter",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Uranus": {
+          "actual_deg": 118.44055339375825,
+          "reference_deg": 118.44055555555556,
+          "error_arcsec": -0.007782470322581503,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Mercury",
+            "Saturn",
+            "Mercury"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Mercury",
+            "Saturn",
+            "Mercury"
+          ],
+          "house_match": true
+        },
+        "Neptune": {
+          "actual_deg": 19.40524854891528,
+          "reference_deg": 19.405277777777776,
+          "error_arcsec": -0.10522390500682377,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Venus",
+            "Rahu",
+            "Venus"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Venus",
+            "Rahu",
+            "Venus"
+          ],
+          "house_match": true
+        },
+        "Pluto": {
+          "actual_deg": 309.178729772407,
+          "reference_deg": 309.17861111111114,
+          "error_arcsec": 0.4271806650876897,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Rahu",
+            "Jupiter",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Rahu",
+            "Jupiter",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        "Fortune": {
+          "actual_deg": 317.61362538534104,
+          "reference_deg": 317.61361111111114,
+          "error_arcsec": 0.05138722763149417,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Rahu",
+            "Sun",
+            "Rahu"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Rahu",
+            "Sun",
+            "Rahu"
+          ],
+          "house_match": true
+        }
+      },
+      "cusps": [
+        {
+          "house": 1,
+          "actual_deg": 281.1111111111111,
+          "reference_deg": 281.11111111111114,
+          "error_arcsec": -2.0463630789890885e-10,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Moon",
+            "Mars",
+            "Mars"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Moon",
+            "Mars",
+            "Mars"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 2,
+          "actual_deg": 317.4433345077386,
+          "reference_deg": 317.44305555555553,
+          "error_arcsec": 1.0042278590390197,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Saturn",
+            "Rahu",
+            "Venus",
+            "Ketu"
+          ],
+          "reference_lords": [
+            "Saturn",
+            "Rahu",
+            "Venus",
+            "Ketu"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 3,
+          "actual_deg": 352.73373824451346,
+          "reference_deg": 352.73361111111114,
+          "error_arcsec": 0.4576802483370557,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Mercury",
+            "Moon",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Mercury",
+            "Moon",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 4,
+          "actual_deg": 23.042287753305718,
+          "reference_deg": 23.042222222222225,
+          "error_arcsec": 0.23591190057459244,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Venus",
+            "Saturn",
+            "Sun"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Venus",
+            "Saturn",
+            "Sun"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 5,
+          "actual_deg": 49.111523457277855,
+          "reference_deg": 49.11138888888889,
+          "error_arcsec": 0.4844462003006811,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Moon",
+            "Mercury",
+            "Rahu"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Moon",
+            "Mercury",
+            "Rahu"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 6,
+          "actual_deg": 73.90875439160831,
+          "reference_deg": 73.90861111111111,
+          "error_arcsec": 0.5158097898629421,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Rahu",
+            "Mercury",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Rahu",
+            "Mercury",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 7,
+          "actual_deg": 101.11111111111109,
+          "reference_deg": 101.1111111111111,
+          "error_arcsec": 0.0,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Moon",
+            "Saturn",
+            "Moon",
+            "Mars"
+          ],
+          "reference_lords": [
+            "Moon",
+            "Saturn",
+            "Moon",
+            "Mars"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 8,
+          "actual_deg": 137.44333450773857,
+          "reference_deg": 137.44305555555556,
+          "error_arcsec": 1.0042278588343834,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Sun",
+            "Venus",
+            "Mars",
+            "Rahu"
+          ],
+          "reference_lords": [
+            "Sun",
+            "Venus",
+            "Mars",
+            "Rahu"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 9,
+          "actual_deg": 172.73373824451346,
+          "reference_deg": 172.7336111111111,
+          "error_arcsec": 0.457680248541692,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Moon",
+            "Sun",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Moon",
+            "Sun",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 10,
+          "actual_deg": 203.04228775330574,
+          "reference_deg": 203.04222222222222,
+          "error_arcsec": 0.2359119006769106,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Venus",
+            "Jupiter",
+            "Saturn",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Venus",
+            "Jupiter",
+            "Saturn",
+            "Moon"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 11,
+          "actual_deg": 229.11152345727785,
+          "reference_deg": 229.11138888888888,
+          "error_arcsec": 0.4844462003006811,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mars",
+            "Mercury",
+            "Ketu",
+            "Saturn"
+          ],
+          "reference_lords": [
+            "Mars",
+            "Mercury",
+            "Ketu",
+            "Saturn"
+          ],
+          "house_match": true
+        },
+        {
+          "house": 12,
+          "actual_deg": 253.9087543916083,
+          "reference_deg": 253.90861111111113,
+          "error_arcsec": 0.5158097898629421,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Venus",
+            "Venus",
+            "Moon"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Venus",
+            "Venus",
+            "Moon"
+          ],
+          "house_match": true
+        }
+      ],
+      "actual_ascendant": {
+        "actual_deg": 345.08125648909635,
+        "reference_deg": 345.0811111111111,
+        "error_arcsec": 0.5233607468426271,
+        "display_error_arcsec": 1,
+        "lords_match": 4,
+        "actual_lords": [
+          "Jupiter",
+          "Saturn",
+          "Jupiter",
+          "Jupiter"
+        ],
+        "reference_lords": [
+          "Jupiter",
+          "Saturn",
+          "Jupiter",
+          "Jupiter"
+        ],
+        "house_match": true
+      },
+      "dashas": [],
+      "angular_pass": false,
+      "display_angular_pass": true,
+      "dasha_pass": null,
+      "md_anchor_diagnostic": null
+    }
+  ],
+  "experimental_linear_fit": {
+    "training": [
+      "H01",
+      "H02"
+    ],
+    "independent_conformance": false,
+    "note": "H03 was already examined; retrospective, not blind. H04 no dasha reference. Fit not default.",
+    "observed_planets_numbered_cusps_and_available_dasha_pass": true,
+    "cases": [
+      {
+        "id": "H01",
+        "input": {
+          "number": 117,
+          "at": "2026-12-26T08:25:00+00:00",
+          "lat": 51.50853,
+          "lon": -0.12574,
+          "place": "London, United Kingdom",
+          "chart_timezone": "Europe/London",
+          "upload_sha256": "7fc11a1dd7342b9dce8a0faef91ef954c430eb7c045a693b39caaf00284a4ed6"
+        },
+        "query_window": [
+          "2026-12-26T08:25:00+00:00",
+          "2026-12-26T15:12:16+05:30"
+        ],
+        "query_capture_time_known": false,
+        "dasha_query_witness": "2026-12-26T09:03:38+00:00",
+        "dasha_status": "active",
+        "source_ephemeris_revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+        "conventions": {
+          "ayanamsa_model": "stellar-fit-v1",
+          "zodiac_equinox": "mean",
+          "cusp_latitude_model": "geocentric",
+          "cusp_latitude_deg": 51.32090951380098,
+          "cusp_obliquity_model": "true",
+          "cusp_obliquity_deg": 23.437643108341607,
+          "time_scale_model": "legacy-ut",
+          "calibration_status": "experimental-two-epoch-fit",
+          "calibration_training": [
+            "H01",
+            "H02"
+          ],
+          "independent_conformance": false,
+          "calibration_epoch_span_utc": [
+            "1980-04-15T00:00:00+00:00",
+            "2045-04-15T00:00:00+00:00"
+          ],
+          "calibration_warning": "H03 retrospective only; H04 has no reference dasha dates; not a confirmed Stellar algorithm",
+          "house_frame_model": "apparent-civil",
+          "cusp_ayanamsa_deg": 24.14643961198923,
+          "house_julian_day_ut": 2461400.8506944445
+        },
+        "maximum_core_planet_arcsec": 0.7273691072555266,
+        "maximum_outer_planet_arcsec": 0.7058787632104213,
+        "maximum_planet_arcsec": 0.7273691072555266,
+        "maximum_cusp_arcsec": 0.5618451750819986,
+        "maximum_planet_display_arcsec": 1,
+        "maximum_cusp_display_arcsec": 1,
+        "actual_ascendant_error_arcsec": 1.150934334282283,
+        "fortune_error_arcsec": 1.508239975100878,
+        "classical_lord_chain_matches": 84,
+        "all_lord_chain_matches": 104,
+        "core_occupancy_matches": 9,
+        "all_occupancy_matches": 13,
+        "significator_groups_match": 48,
+        "ruling_factors_match": 5,
+        "maximum_dasha_error_seconds": 0.25001,
+        "dasha_lords_match": 5,
+        "phase_diagnostic": {
+          "moon_deg": 102.85519462267604,
+          "first_md_lord": "Saturn",
+          "first_md_end": "2032-06-01T09:06:37+05:30",
+          "phase_residual_arcsec": 0.0,
+          "effective_ayanamsa_deg": 24.143483263225775
+        },
+        "planets": {
+          "Sun": {
+            "actual_deg": 250.41787314888694,
+            "reference_deg": 250.41777777777776,
+            "error_arcsec": 0.34333599305682583,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Ketu",
+              "Saturn",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Ketu",
+              "Saturn",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Moon": {
+            "actual_deg": 102.85519462267605,
+            "reference_deg": 102.85499999999999,
+            "error_arcsec": 0.7006416338754207,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Saturn",
+              "Mars",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Saturn",
+              "Mars",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          "Mars": {
+            "actual_deg": 134.90738579579477,
+            "reference_deg": 134.90722222222223,
+            "error_arcsec": 0.5888648611289682,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Venus",
+              "Venus",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Venus",
+              "Venus",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Rahu": {
+            "actual_deg": 298.9967657128662,
+            "reference_deg": 298.99666666666667,
+            "error_arcsec": 0.3565663182826029,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Mars",
+              "Saturn",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Mars",
+              "Saturn",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Jupiter": {
+            "actual_deg": 122.58944955196684,
+            "reference_deg": 122.58944444444444,
+            "error_arcsec": 0.01838708058130578,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Ketu",
+              "Venus",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Ketu",
+              "Venus",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Saturn": {
+            "actual_deg": 344.00016480850616,
+            "reference_deg": 344.0,
+            "error_arcsec": 0.59331062216188,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Saturn",
+              "Rahu",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Saturn",
+              "Rahu",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Mercury": {
+            "actual_deg": 246.77547982475204,
+            "reference_deg": 246.7752777777778,
+            "error_arcsec": 0.7273691072555266,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Ketu",
+              "Rahu",
+              "Ketu"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Ketu",
+              "Rahu",
+              "Ketu"
+            ],
+            "house_match": true
+          },
+          "Ketu": {
+            "actual_deg": 118.99676571286619,
+            "reference_deg": 118.99666666666667,
+            "error_arcsec": 0.3565663182826029,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Mercury",
+              "Saturn",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Mercury",
+              "Saturn",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Venus": {
+            "actual_deg": 203.8233760174149,
+            "reference_deg": 203.82333333333332,
+            "error_arcsec": 0.15366269362857565,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Jupiter",
+              "Saturn",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Jupiter",
+              "Saturn",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          "Uranus": {
+            "actual_deg": 38.337127066688545,
+            "reference_deg": 38.33694444444445,
+            "error_arcsec": 0.6574400787485501,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Sun",
+              "Venus",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Sun",
+              "Venus",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          "Neptune": {
+            "actual_deg": 337.51880718854534,
+            "reference_deg": 337.5186111111111,
+            "error_arcsec": 0.7058787632104213,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Saturn",
+              "Ketu",
+              "Sun"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Saturn",
+              "Ketu",
+              "Sun"
+            ],
+            "house_match": true
+          },
+          "Pluto": {
+            "actual_deg": 280.041572305253,
+            "reference_deg": 280.0413888888889,
+            "error_arcsec": 0.6602989107932444,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Moon",
+              "Moon",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Moon",
+              "Moon",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          "Fortune": {
+            "actual_deg": 106.19819673332643,
+            "reference_deg": 106.19777777777779,
+            "error_arcsec": 1.508239975100878,
+            "display_error_arcsec": 2,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Saturn",
+              "Jupiter",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Saturn",
+              "Jupiter",
+              "Moon"
+            ],
+            "house_match": true
+          }
+        },
+        "cusps": [
+          {
+            "house": 1,
+            "actual_deg": 167.77777777777777,
+            "reference_deg": 167.7777777777778,
+            "error_arcsec": -1.0231815394945443e-10,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Moon",
+              "Mercury",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Moon",
+              "Mercury",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 2,
+            "actual_deg": 193.05764982264506,
+            "reference_deg": 193.0575,
+            "error_arcsec": 0.5393615222033077,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Rahu",
+              "Mercury",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Rahu",
+              "Mercury",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 3,
+            "actual_deg": 224.49771712999737,
+            "reference_deg": 224.49777777777777,
+            "error_arcsec": -0.2183320094445662,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Saturn",
+              "Rahu",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Saturn",
+              "Rahu",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 4,
+            "actual_deg": 261.40879406776844,
+            "reference_deg": 261.40888888888884,
+            "error_arcsec": -0.3413560334365684,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Venus",
+              "Jupiter",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Venus",
+              "Jupiter",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 5,
+            "actual_deg": 296.64931796989794,
+            "reference_deg": 296.64944444444444,
+            "error_arcsec": -0.4553083674181835,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Mars",
+              "Jupiter",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Mars",
+              "Jupiter",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 6,
+            "actual_deg": 325.35404495699305,
+            "reference_deg": 325.3538888888889,
+            "error_arcsec": 0.5618451749796805,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Jupiter",
+              "Mercury",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Jupiter",
+              "Mercury",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 7,
+            "actual_deg": 347.77777777777777,
+            "reference_deg": 347.77777777777777,
+            "error_arcsec": 0.0,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Mercury",
+              "Mercury",
+              "Rahu"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Mercury",
+              "Mercury",
+              "Rahu"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 8,
+            "actual_deg": 13.057649822645054,
+            "reference_deg": 13.057500000000001,
+            "error_arcsec": 0.5393615222033077,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Ketu",
+              "Mercury",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Ketu",
+              "Mercury",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 9,
+            "actual_deg": 44.49771712999736,
+            "reference_deg": 44.49777777777778,
+            "error_arcsec": -0.2183320094445662,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Moon",
+              "Jupiter",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Moon",
+              "Jupiter",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 10,
+            "actual_deg": 81.40879406776847,
+            "reference_deg": 81.4088888888889,
+            "error_arcsec": -0.34135603353888655,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Jupiter",
+              "Jupiter",
+              "Mars"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Jupiter",
+              "Jupiter",
+              "Mars"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 11,
+            "actual_deg": 116.649317969898,
+            "reference_deg": 116.64944444444446,
+            "error_arcsec": -0.45530836721354717,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Mercury",
+              "Jupiter",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Mercury",
+              "Jupiter",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 12,
+            "actual_deg": 145.35404495699308,
+            "reference_deg": 145.3538888888889,
+            "error_arcsec": 0.5618451750819986,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Venus",
+              "Mercury",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Venus",
+              "Mercury",
+              "Jupiter"
+            ],
+            "house_match": true
+          }
+        ],
+        "actual_ascendant": {
+          "actual_deg": 253.7608752595373,
+          "reference_deg": 253.76055555555556,
+          "error_arcsec": 1.150934334282283,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Venus",
+            "Venus",
+            "Sun"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Venus",
+            "Venus",
+            "Sun"
+          ],
+          "house_match": true
+        },
+        "dashas": [
+          {
+            "level": "mahadasha",
+            "actual_lord": "Saturn",
+            "reference_lord": "Saturn",
+            "actual_end": "2032-06-01T09:06:36.999988+05:30",
+            "reference_end": "2032-06-01T09:06:37+05:30",
+            "error_seconds": -1.2e-05
+          },
+          {
+            "level": "antardasha",
+            "actual_lord": "Mars",
+            "reference_lord": "Mars",
+            "actual_end": "2027-01-13T02:48:37.000012+05:30",
+            "reference_end": "2027-01-13T02:48:37+05:30",
+            "error_seconds": 1.2e-05
+          },
+          {
+            "level": "pratyantardasha",
+            "actual_lord": "Moon",
+            "reference_lord": "Moon",
+            "actual_end": "2027-01-13T02:48:37.000012+05:30",
+            "reference_end": "2027-01-13T02:48:37+05:30",
+            "error_seconds": 1.2e-05
+          },
+          {
+            "level": "sookshma",
+            "actual_lord": "Saturn",
+            "reference_lord": "Saturn",
+            "actual_end": "2026-12-30T01:27:40.749990+05:30",
+            "reference_end": "2026-12-30T01:27:41+05:30",
+            "error_seconds": -0.25001
+          },
+          {
+            "level": "prana",
+            "actual_lord": "Ketu",
+            "reference_lord": "Ketu",
+            "actual_end": "2026-12-26T15:12:15.834360+05:30",
+            "reference_end": "2026-12-26T15:12:16+05:30",
+            "error_seconds": -0.16564
+          }
+        ],
+        "angular_pass": false,
+        "display_angular_pass": true,
+        "dasha_pass": true,
+        "planets_numbered_cusps_pass": true
+      },
+      {
+        "id": "H02",
+        "input": {
+          "number": 74,
+          "at": "1980-04-15T05:30:00+05:30",
+          "lat": 19.9975,
+          "lon": 73.7898,
+          "place": "Nashik, India",
+          "chart_timezone": "Asia/Kolkata",
+          "upload_sha256": "132d2260dddc23d7e5834b13073f856126ab2a0197d357cb63057663b6f36129"
+        },
+        "query_window": [
+          "2026-12-26T13:26:15.970625+05:30",
+          "2026-12-26T17:27:08+05:30"
+        ],
+        "query_capture_time_known": false,
+        "dasha_query_witness": "2026-12-26T09:03:38+00:00",
+        "dasha_status": "active",
+        "source_ephemeris_revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+        "conventions": {
+          "ayanamsa_model": "stellar-fit-v1",
+          "zodiac_equinox": "mean",
+          "cusp_latitude_model": "geocentric",
+          "cusp_latitude_deg": 19.87414271649195,
+          "cusp_obliquity_model": "true",
+          "cusp_obliquity_deg": 23.439829823043816,
+          "time_scale_model": "legacy-ut",
+          "calibration_status": "experimental-two-epoch-fit",
+          "calibration_training": [
+            "H01",
+            "H02"
+          ],
+          "independent_conformance": false,
+          "calibration_epoch_span_utc": [
+            "1980-04-15T00:00:00+00:00",
+            "2045-04-15T00:00:00+00:00"
+          ],
+          "calibration_warning": "H03 retrospective only; H04 has no reference dasha dates; not a confirmed Stellar algorithm",
+          "house_frame_model": "apparent-civil",
+          "cusp_ayanamsa_deg": 23.488540525145105,
+          "house_julian_day_ut": 2444344.5
+        },
+        "maximum_core_planet_arcsec": 0.9277834977979182,
+        "maximum_outer_planet_arcsec": 0.7043409560424152,
+        "maximum_planet_arcsec": 0.9277834977979182,
+        "maximum_cusp_arcsec": 0.8924098533043434,
+        "maximum_planet_display_arcsec": 1,
+        "maximum_cusp_display_arcsec": 1,
+        "actual_ascendant_error_arcsec": 0.7430844980490292,
+        "fortune_error_arcsec": 0.7074272170939366,
+        "classical_lord_chain_matches": 84,
+        "all_lord_chain_matches": 104,
+        "core_occupancy_matches": 9,
+        "all_occupancy_matches": 13,
+        "significator_groups_match": 48,
+        "ruling_factors_match": 5,
+        "maximum_dasha_error_seconds": 0.584982,
+        "dasha_lords_match": 5,
+        "phase_diagnostic": {
+          "moon_deg": 359.46044121250804,
+          "first_md_lord": "Mercury",
+          "first_md_end": "1980-12-22T11:57:35+05:30",
+          "phase_residual_arcsec": 0.0,
+          "effective_ayanamsa_deg": 23.491519884046454
+        },
+        "planets": {
+          "Sun": {
+            "actual_deg": 1.6882288950859916,
+            "reference_deg": 1.6880555555555556,
+            "error_arcsec": 0.6240223096142472,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Ketu",
+              "Venus",
+              "Rahu"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Ketu",
+              "Venus",
+              "Rahu"
+            ],
+            "house_match": true
+          },
+          "Moon": {
+            "actual_deg": 359.46044121250804,
+            "reference_deg": 359.4602777777778,
+            "error_arcsec": 0.5883650289661091,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Mercury",
+              "Saturn",
+              "Rahu"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Mercury",
+              "Saturn",
+              "Rahu"
+            ],
+            "house_match": true
+          },
+          "Mars": {
+            "actual_deg": 122.82331327319383,
+            "reference_deg": 122.82305555555556,
+            "error_arcsec": 0.9277834977979182,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Ketu",
+              "Venus",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Ketu",
+              "Venus",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Rahu": {
+            "actual_deg": 122.84667906200548,
+            "reference_deg": 122.84666666666666,
+            "error_arcsec": 0.044623219730510755,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Ketu",
+              "Venus",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Ketu",
+              "Venus",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Jupiter": {
+            "actual_deg": 126.95261658982275,
+            "reference_deg": 126.9525,
+            "error_arcsec": 0.4197233619606777,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Ketu",
+              "Rahu",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Ketu",
+              "Rahu",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Saturn": {
+            "actual_deg": 147.8599057009437,
+            "reference_deg": 147.85972222222222,
+            "error_arcsec": 0.6605233973346003,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Sun",
+              "Moon",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Sun",
+              "Moon",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Mercury": {
+            "actual_deg": 336.9914374877076,
+            "reference_deg": 336.9913888888889,
+            "error_arcsec": 0.17495574750228116,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Saturn",
+              "Mercury",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Saturn",
+              "Mercury",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          "Ketu": {
+            "actual_deg": 302.8466790620055,
+            "reference_deg": 302.84666666666664,
+            "error_arcsec": 0.04462321983282891,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Mars",
+              "Venus",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Mars",
+              "Venus",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Venus": {
+            "actual_deg": 47.12413670800946,
+            "reference_deg": 47.12388888888889,
+            "error_arcsec": 0.8921488340661199,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Moon",
+              "Saturn",
+              "Mars"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Moon",
+              "Saturn",
+              "Mars"
+            ],
+            "house_match": true
+          },
+          "Uranus": {
+            "actual_deg": 211.22231867850306,
+            "reference_deg": 211.22222222222223,
+            "error_arcsec": 0.3472426109851767,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Jupiter",
+              "Mars",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Jupiter",
+              "Mars",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Neptune": {
+            "actual_deg": 239.06512097484932,
+            "reference_deg": 239.065,
+            "error_arcsec": 0.43550945756578585,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Mercury",
+              "Saturn",
+              "Sun"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Mercury",
+              "Saturn",
+              "Sun"
+            ],
+            "house_match": true
+          },
+          "Pluto": {
+            "actual_deg": 176.7724178724878,
+            "reference_deg": 176.77222222222224,
+            "error_arcsec": 0.7043409560424152,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Mars",
+              "Jupiter",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Mars",
+              "Jupiter",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Fortune": {
+            "actual_deg": 343.434363174227,
+            "reference_deg": 343.43416666666667,
+            "error_arcsec": 0.7074272170939366,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Saturn",
+              "Rahu",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Saturn",
+              "Rahu",
+              "Jupiter"
+            ],
+            "house_match": true
+          }
+        },
+        "cusps": [
+          {
+            "house": 1,
+            "actual_deg": 104.88888888888889,
+            "reference_deg": 104.8888888888889,
+            "error_arcsec": 0.0,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Saturn",
+              "Jupiter",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Saturn",
+              "Jupiter",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 2,
+            "actual_deg": 131.0335985887201,
+            "reference_deg": 131.0336111111111,
+            "error_arcsec": -0.04508060756052146,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Ketu",
+              "Saturn",
+              "Rahu"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Ketu",
+              "Saturn",
+              "Rahu"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 3,
+            "actual_deg": 160.63972572414585,
+            "reference_deg": 160.63972222222222,
+            "error_arcsec": 0.012606925065483665,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Moon",
+              "Moon",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Moon",
+              "Moon",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 4,
+            "actual_deg": 192.81992899333977,
+            "reference_deg": 192.82,
+            "error_arcsec": -0.25562397679550486,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Rahu",
+              "Mercury",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Rahu",
+              "Mercury",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 5,
+            "actual_deg": 224.9944459283966,
+            "reference_deg": 224.99444444444444,
+            "error_arcsec": 0.005342227780147368,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Saturn",
+              "Jupiter",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Saturn",
+              "Jupiter",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 6,
+            "actual_deg": 255.6155256694037,
+            "reference_deg": 255.61527777777778,
+            "error_arcsec": 0.8924098533043434,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Venus",
+              "Sun",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Venus",
+              "Sun",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 7,
+            "actual_deg": 284.8888888888889,
+            "reference_deg": 284.88888888888886,
+            "error_arcsec": 2.0463630789890885e-10,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Moon",
+              "Jupiter",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Moon",
+              "Jupiter",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 8,
+            "actual_deg": 311.03359858872017,
+            "reference_deg": 311.03361111111116,
+            "error_arcsec": -0.04508060756052146,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Rahu",
+              "Saturn",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Rahu",
+              "Saturn",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 9,
+            "actual_deg": 340.6397257241459,
+            "reference_deg": 340.6397222222222,
+            "error_arcsec": 0.012606925270119973,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Saturn",
+              "Sun",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Saturn",
+              "Sun",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 10,
+            "actual_deg": 12.819928993339772,
+            "reference_deg": 12.82,
+            "error_arcsec": -0.25562397679550486,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Ketu",
+              "Mercury",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Ketu",
+              "Mercury",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 11,
+            "actual_deg": 44.99444592839661,
+            "reference_deg": 44.99444444444445,
+            "error_arcsec": 0.005342227780147368,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Moon",
+              "Jupiter",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Moon",
+              "Jupiter",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 12,
+            "actual_deg": 75.6155256694037,
+            "reference_deg": 75.61527777777778,
+            "error_arcsec": 0.8924098533043434,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Rahu",
+              "Venus",
+              "Sun"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Rahu",
+              "Venus",
+              "Sun"
+            ],
+            "house_match": true
+          }
+        ],
+        "actual_ascendant": {
+          "actual_deg": 345.662150856805,
+          "reference_deg": 345.66194444444443,
+          "error_arcsec": 0.7430844980490292,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Jupiter",
+            "Ketu"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Jupiter",
+            "Ketu"
+          ],
+          "house_match": true
+        },
+        "dashas": [
+          {
+            "level": "mahadasha",
+            "actual_lord": "Mars",
+            "reference_lord": "Mars",
+            "actual_end": "2030-12-22T23:57:34.999995+05:30",
+            "reference_end": "2030-12-22T23:57:35+05:30",
+            "error_seconds": -5e-06
+          },
+          {
+            "level": "antardasha",
+            "actual_lord": "Saturn",
+            "reference_lord": "Saturn",
+            "actual_end": "2027-06-23T14:57:34.999995+05:30",
+            "reference_end": "2027-06-23T14:57:35+05:30",
+            "error_seconds": -5e-06
+          },
+          {
+            "level": "pratyantardasha",
+            "actual_lord": "Sun",
+            "reference_lord": "Sun",
+            "actual_end": "2027-01-02T13:48:30.500005+05:30",
+            "reference_end": "2027-01-02T13:48:31+05:30",
+            "error_seconds": -0.499995
+          },
+          {
+            "level": "sookshma",
+            "actual_lord": "Mercury",
+            "reference_lord": "Mercury",
+            "actual_end": "2026-12-29T00:30:26.674998+05:30",
+            "reference_end": "2026-12-29T00:30:27+05:30",
+            "error_seconds": -0.325002
+          },
+          {
+            "level": "prana",
+            "actual_lord": "Ketu",
+            "reference_lord": "Ketu",
+            "actual_end": "2026-12-26T17:27:07.415018+05:30",
+            "reference_end": "2026-12-26T17:27:08+05:30",
+            "error_seconds": -0.584982
+          }
+        ],
+        "angular_pass": true,
+        "display_angular_pass": true,
+        "dasha_pass": true,
+        "planets_numbered_cusps_pass": true
+      },
+      {
+        "id": "H03",
+        "input": {
+          "number": 48,
+          "at": "2025-06-21T13:55:00+05:30",
+          "lat": 19.9975,
+          "lon": 73.7898,
+          "place": "Nashik, India",
+          "chart_timezone": "Asia/Kolkata",
+          "upload_sha256": "3e0d452449421b37baff85bc4fdb8e6bd4f20a7e47695c5cf13d980c5e35eef9"
+        },
+        "query_window": [
+          "2026-12-26T09:06:26.462500+05:30",
+          "2026-12-27T19:31:01+05:30"
+        ],
+        "query_capture_time_known": false,
+        "dasha_query_witness": "2026-12-26T09:03:38+00:00",
+        "dasha_status": "active",
+        "source_ephemeris_revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+        "conventions": {
+          "ayanamsa_model": "stellar-fit-v1",
+          "zodiac_equinox": "mean",
+          "cusp_latitude_model": "geocentric",
+          "cusp_latitude_deg": 19.87414271649195,
+          "cusp_obliquity_model": "true",
+          "cusp_obliquity_deg": 23.43833210595264,
+          "time_scale_model": "legacy-ut",
+          "calibration_status": "experimental-two-epoch-fit",
+          "calibration_training": [
+            "H01",
+            "H02"
+          ],
+          "independent_conformance": false,
+          "calibration_epoch_span_utc": [
+            "1980-04-15T00:00:00+00:00",
+            "2045-04-15T00:00:00+00:00"
+          ],
+          "calibration_warning": "H03 retrospective only; H04 has no reference dasha dates; not a confirmed Stellar algorithm",
+          "house_frame_model": "apparent-civil",
+          "cusp_ayanamsa_deg": 24.122891965663324,
+          "house_julian_day_ut": 2460847.8506944445
+        },
+        "maximum_core_planet_arcsec": 0.8906530377089439,
+        "maximum_outer_planet_arcsec": 0.9105727560381638,
+        "maximum_planet_arcsec": 0.9105727560381638,
+        "maximum_cusp_arcsec": 0.5527513799506778,
+        "maximum_planet_display_arcsec": 1,
+        "maximum_cusp_display_arcsec": 1,
+        "actual_ascendant_error_arcsec": -0.13202078365566194,
+        "fortune_error_arcsec": 0.4539492109188359,
+        "classical_lord_chain_matches": 84,
+        "all_lord_chain_matches": 104,
+        "core_occupancy_matches": 9,
+        "all_occupancy_matches": 13,
+        "significator_groups_match": 48,
+        "ruling_factors_match": 5,
+        "maximum_dasha_error_seconds": 56.393241,
+        "dasha_lords_match": 5,
+        "phase_diagnostic": {
+          "moon_deg": 9.82835607029082,
+          "first_md_lord": "Ketu",
+          "first_md_end": "2027-04-24T16:20:52+05:30",
+          "phase_residual_arcsec": 0.012145031757881952,
+          "effective_ayanamsa_deg": 24.122348718800694
+        },
+        "planets": {
+          "Sun": {
+            "actual_deg": 66.10430778557894,
+            "reference_deg": 66.10416666666666,
+            "error_arcsec": 0.5080280841639251,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Mars",
+              "Moon",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Mars",
+              "Moon",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Moon": {
+            "actual_deg": 9.828359443910749,
+            "reference_deg": 9.828333333333333,
+            "error_arcsec": 0.09399807867112031,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Ketu",
+              "Saturn",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Ketu",
+              "Saturn",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Mars": {
+            "actual_deg": 128.1227474036216,
+            "reference_deg": 128.1225,
+            "error_arcsec": 0.8906530377089439,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Ketu",
+              "Jupiter",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Ketu",
+              "Jupiter",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Rahu": {
+            "actual_deg": 328.3013198670744,
+            "reference_deg": 328.30111111111114,
+            "error_arcsec": 0.7515214678278426,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Jupiter": {
+            "actual_deg": 68.49030669996998,
+            "reference_deg": 68.49027777777778,
+            "error_arcsec": 0.10411989192107285,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Rahu",
+              "Rahu",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Rahu",
+              "Rahu",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          "Saturn": {
+            "actual_deg": 337.4137676314778,
+            "reference_deg": 337.4136111111111,
+            "error_arcsec": 0.5634733201759445,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Saturn",
+              "Ketu",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Saturn",
+              "Ketu",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Mercury": {
+            "actual_deg": 88.09713518381085,
+            "reference_deg": 88.09694444444445,
+            "error_arcsec": 0.6866617191008118,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Ketu": {
+            "actual_deg": 148.30131986707443,
+            "reference_deg": 148.3011111111111,
+            "error_arcsec": 0.7515214679301607,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Sun",
+              "Moon",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Sun",
+              "Moon",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Venus": {
+            "actual_deg": 21.47787761268612,
+            "reference_deg": 21.477777777777778,
+            "error_arcsec": 0.3594056700762849,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Venus",
+              "Jupiter",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Venus",
+              "Jupiter",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          "Uranus": {
+            "actual_deg": 35.10285287506856,
+            "reference_deg": 35.10277777777778,
+            "error_arcsec": 0.2703502468420993,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Sun",
+              "Saturn",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Sun",
+              "Saturn",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          "Neptune": {
+            "actual_deg": 338.0023756019703,
+            "reference_deg": 338.0022222222222,
+            "error_arcsec": 0.552167093155731,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Saturn",
+              "Ketu",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Saturn",
+              "Ketu",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Pluto": {
+            "actual_deg": 279.21080849243225,
+            "reference_deg": 279.2105555555556,
+            "error_arcsec": 0.9105727560381638,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Sun",
+              "Venus",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Sun",
+              "Venus",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Fortune": {
+            "actual_deg": 118.22179276366968,
+            "reference_deg": 118.22166666666666,
+            "error_arcsec": 0.4539492109188359,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Mercury",
+              "Saturn",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Mercury",
+              "Saturn",
+              "Saturn"
+            ],
+            "house_match": true
+          }
+        },
+        "cusps": [
+          {
+            "house": 1,
+            "actual_deg": 68.66666666666667,
+            "reference_deg": 68.66666666666667,
+            "error_arcsec": 0.0,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Rahu",
+              "Jupiter",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Rahu",
+              "Jupiter",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 2,
+            "actual_deg": 93.09536157279153,
+            "reference_deg": 93.09527777777777,
+            "error_arcsec": 0.30166204960551113,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Jupiter",
+              "Rahu",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Jupiter",
+              "Rahu",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 3,
+            "actual_deg": 119.2712353468389,
+            "reference_deg": 119.2713888888889,
+            "error_arcsec": -0.5527513799506778,
+            "display_error_arcsec": -1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Mercury",
+              "Saturn",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Mercury",
+              "Saturn",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 4,
+            "actual_deg": 149.38165753049083,
+            "reference_deg": 149.38166666666666,
+            "error_arcsec": -0.032890233001126035,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Sun",
+              "Rahu",
+              "Rahu"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Sun",
+              "Rahu",
+              "Rahu"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 5,
+            "actual_deg": 183.15328590957125,
+            "reference_deg": 183.15333333333334,
+            "error_arcsec": -0.17072554350079372,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Mars",
+              "Venus",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Mars",
+              "Venus",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 6,
+            "actual_deg": 217.19526439725894,
+            "reference_deg": 217.1952777777778,
+            "error_arcsec": -0.04816986786408961,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Saturn",
+              "Mercury",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Saturn",
+              "Mercury",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 7,
+            "actual_deg": 248.66666666666669,
+            "reference_deg": 248.66666666666666,
+            "error_arcsec": 1.0231815394945443e-10,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Ketu",
+              "Jupiter",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Ketu",
+              "Jupiter",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 8,
+            "actual_deg": 273.09536157279155,
+            "reference_deg": 273.09527777777777,
+            "error_arcsec": 0.30166204960551113,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Sun",
+              "Saturn",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Sun",
+              "Saturn",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 9,
+            "actual_deg": 299.2712353468389,
+            "reference_deg": 299.27138888888885,
+            "error_arcsec": -0.5527513797460415,
+            "display_error_arcsec": -1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Mars",
+              "Saturn",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Mars",
+              "Saturn",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 10,
+            "actual_deg": 329.3816575304908,
+            "reference_deg": 329.38166666666666,
+            "error_arcsec": -0.032890233001126035,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Jupiter",
+              "Sun",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Jupiter",
+              "Sun",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 11,
+            "actual_deg": 3.1532859095712276,
+            "reference_deg": 3.1533333333333333,
+            "error_arcsec": -0.17072554360311187,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Ketu",
+              "Sun",
+              "Rahu"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Ketu",
+              "Sun",
+              "Rahu"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 12,
+            "actual_deg": 37.195264397258924,
+            "reference_deg": 37.195277777777775,
+            "error_arcsec": -0.04816986786408961,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Sun",
+              "Ketu",
+              "Sun"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Sun",
+              "Ketu",
+              "Sun"
+            ],
+            "house_match": true
+          }
+        ],
+        "actual_ascendant": {
+          "actual_deg": 174.49774110533787,
+          "reference_deg": 174.49777777777777,
+          "error_arcsec": -0.13202078365566194,
+          "display_error_arcsec": 0,
+          "lords_match": 4,
+          "actual_lords": [
+            "Mercury",
+            "Mars",
+            "Rahu",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Mercury",
+            "Mars",
+            "Rahu",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        "dashas": [
+          {
+            "level": "mahadasha",
+            "actual_lord": "Ketu",
+            "reference_lord": "Ketu",
+            "actual_end": "2027-04-24T16:19:56.106724+05:30",
+            "reference_end": "2027-04-24T16:20:52+05:30",
+            "error_seconds": -55.893276
+          },
+          {
+            "level": "antardasha",
+            "actual_lord": "Mercury",
+            "reference_lord": "Mercury",
+            "actual_end": "2027-04-24T16:19:56.106724+05:30",
+            "reference_end": "2027-04-24T16:20:52+05:30",
+            "error_seconds": -55.893276
+          },
+          {
+            "level": "pratyantardasha",
+            "actual_lord": "Rahu",
+            "reference_lord": "Rahu",
+            "actual_end": "2027-01-09T00:53:18.606759+05:30",
+            "reference_end": "2027-01-09T00:54:15+05:30",
+            "error_seconds": -56.393241
+          },
+          {
+            "level": "sookshma",
+            "actual_lord": "Venus",
+            "reference_lord": "Venus",
+            "actual_end": "2026-12-29T14:57:58.281739+05:30",
+            "reference_end": "2026-12-29T14:58:54+05:30",
+            "error_seconds": -55.718261
+          },
+          {
+            "level": "prana",
+            "actual_lord": "Saturn",
+            "reference_lord": "Saturn",
+            "actual_end": "2026-12-27T19:30:05.181755+05:30",
+            "reference_end": "2026-12-27T19:31:01+05:30",
+            "error_seconds": -55.818245
+          }
+        ],
+        "angular_pass": true,
+        "display_angular_pass": true,
+        "dasha_pass": true,
+        "planets_numbered_cusps_pass": true
+      },
+      {
+        "id": "H04",
+        "input": {
+          "number": 196,
+          "at": "2045-04-15T05:30:00+05:30",
+          "lat": 19.9975,
+          "lon": 73.7898,
+          "place": "Nashik, India",
+          "chart_timezone": "Asia/Kolkata",
+          "upload_sha256": "eb1da8ff7054346a51460ebfc4d16590cd0a8689c484145c1d45e4a9f3bbbc97"
+        },
+        "query_window": null,
+        "query_capture_time_known": false,
+        "dasha_query_witness": "2026-12-26T09:03:38+00:00",
+        "dasha_status": "before_chart",
+        "source_ephemeris_revision": "7311318f62f59e7b91d2021415d80cbcd86579e0",
+        "conventions": {
+          "ayanamsa_model": "stellar-fit-v1",
+          "zodiac_equinox": "mean",
+          "cusp_latitude_model": "geocentric",
+          "cusp_latitude_deg": 19.87414271649195,
+          "cusp_obliquity_model": "true",
+          "cusp_obliquity_deg": 23.435703809026588,
+          "time_scale_model": "legacy-ut",
+          "calibration_status": "experimental-two-epoch-fit",
+          "calibration_training": [
+            "H01",
+            "H02"
+          ],
+          "independent_conformance": false,
+          "calibration_epoch_span_utc": [
+            "1980-04-15T00:00:00+00:00",
+            "2045-04-15T00:00:00+00:00"
+          ],
+          "calibration_warning": "H03 retrospective only; H04 has no reference dasha dates; not a confirmed Stellar algorithm",
+          "house_frame_model": "apparent-civil",
+          "cusp_ayanamsa_deg": 24.401144859372575,
+          "house_julian_day_ut": 2468085.5
+        },
+        "maximum_core_planet_arcsec": 0.994433791299798,
+        "maximum_outer_planet_arcsec": 0.9672636326968131,
+        "maximum_planet_arcsec": 0.994433791299798,
+        "maximum_cusp_arcsec": 0.9481558291781766,
+        "maximum_planet_display_arcsec": 1,
+        "maximum_cusp_display_arcsec": 1,
+        "actual_ascendant_error_arcsec": 1.0634437144517506,
+        "fortune_error_arcsec": 0.5914701952406176,
+        "classical_lord_chain_matches": 84,
+        "all_lord_chain_matches": 104,
+        "core_occupancy_matches": 9,
+        "all_occupancy_matches": 13,
+        "significator_groups_match": 48,
+        "ruling_factors_match": 5,
+        "maximum_dasha_error_seconds": null,
+        "dasha_lords_match": 0,
+        "phase_diagnostic": null,
+        "planets": {
+          "Sun": {
+            "actual_deg": 1.0377449806518513,
+            "reference_deg": 1.0375,
+            "error_arcsec": 0.8819303466339079,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Ketu",
+              "Venus",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Ketu",
+              "Venus",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Moon": {
+            "actual_deg": 333.57011387689647,
+            "reference_deg": 333.57,
+            "error_arcsec": 0.4099568273204568,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Saturn",
+              "Saturn",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Saturn",
+              "Saturn",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Mars": {
+            "actual_deg": 5.084817802425878,
+            "reference_deg": 5.084722222222222,
+            "error_arcsec": 0.3440887331862541,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Ketu",
+              "Mars",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Ketu",
+              "Mars",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Rahu": {
+            "actual_deg": 304.7641651204976,
+            "reference_deg": 304.7638888888889,
+            "error_arcsec": 0.9944337911974799,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Mars",
+              "Venus",
+              "Ketu"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Mars",
+              "Venus",
+              "Ketu"
+            ],
+            "house_match": true
+          },
+          "Jupiter": {
+            "actual_deg": 309.63367882687857,
+            "reference_deg": 309.6336111111111,
+            "error_arcsec": 0.24377676279527805,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Rahu",
+              "Jupiter",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Rahu",
+              "Jupiter",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Saturn": {
+            "actual_deg": 226.86686260613592,
+            "reference_deg": 226.86666666666667,
+            "error_arcsec": 0.7053820893020202,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Mercury",
+              "Mercury",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Mercury",
+              "Mercury",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Mercury": {
+            "actual_deg": 333.631580967317,
+            "reference_deg": 333.6313888888889,
+            "error_arcsec": 0.6914823411079851,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Saturn",
+              "Saturn",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Saturn",
+              "Saturn",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Ketu": {
+            "actual_deg": 124.76416512049758,
+            "reference_deg": 124.76388888888889,
+            "error_arcsec": 0.994433791299798,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Ketu",
+              "Moon",
+              "Sun"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Ketu",
+              "Moon",
+              "Sun"
+            ],
+            "house_match": true
+          },
+          "Venus": {
+            "actual_deg": 7.925691265242861,
+            "reference_deg": 7.9255555555555555,
+            "error_arcsec": 0.4885548742777246,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Ketu",
+              "Jupiter",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Ketu",
+              "Jupiter",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Uranus": {
+            "actual_deg": 118.44070341680481,
+            "reference_deg": 118.44055555555556,
+            "error_arcsec": 0.5323004972865419,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Mercury",
+              "Saturn",
+              "Mercury"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Mercury",
+              "Saturn",
+              "Mercury"
+            ],
+            "house_match": true
+          },
+          "Neptune": {
+            "actual_deg": 19.40539857196184,
+            "reference_deg": 19.405277777777776,
+            "error_arcsec": 0.4348590626022997,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Venus",
+              "Rahu",
+              "Venus"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Venus",
+              "Rahu",
+              "Venus"
+            ],
+            "house_match": true
+          },
+          "Pluto": {
+            "actual_deg": 309.17887979545355,
+            "reference_deg": 309.17861111111114,
+            "error_arcsec": 0.9672636326968131,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Rahu",
+              "Jupiter",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Rahu",
+              "Jupiter",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          "Fortune": {
+            "actual_deg": 317.6137754083876,
+            "reference_deg": 317.61361111111114,
+            "error_arcsec": 0.5914701952406176,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Rahu",
+              "Sun",
+              "Rahu"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Rahu",
+              "Sun",
+              "Rahu"
+            ],
+            "house_match": true
+          }
+        },
+        "cusps": [
+          {
+            "house": 1,
+            "actual_deg": 281.1111111111111,
+            "reference_deg": 281.11111111111114,
+            "error_arcsec": -2.0463630789890885e-10,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Moon",
+              "Mars",
+              "Mars"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Moon",
+              "Mars",
+              "Mars"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 2,
+            "actual_deg": 317.44331893217475,
+            "reference_deg": 317.44305555555553,
+            "error_arcsec": 0.9481558291781766,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Saturn",
+              "Rahu",
+              "Venus",
+              "Ketu"
+            ],
+            "reference_lords": [
+              "Saturn",
+              "Rahu",
+              "Venus",
+              "Ketu"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 3,
+            "actual_deg": 352.73373109860205,
+            "reference_deg": 352.73361111111114,
+            "error_arcsec": 0.43195496725729754,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Mercury",
+              "Moon",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Mercury",
+              "Moon",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 4,
+            "actual_deg": 23.04229942517512,
+            "reference_deg": 23.042222222222225,
+            "error_arcsec": 0.277930630420542,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Venus",
+              "Saturn",
+              "Sun"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Venus",
+              "Saturn",
+              "Sun"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 5,
+            "actual_deg": 49.111546214723404,
+            "reference_deg": 49.11138888888889,
+            "error_arcsec": 0.5663730042783754,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Moon",
+              "Mercury",
+              "Rahu"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Moon",
+              "Mercury",
+              "Rahu"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 6,
+            "actual_deg": 73.90877435119492,
+            "reference_deg": 73.90861111111111,
+            "error_arcsec": 0.5876643016563321,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Rahu",
+              "Mercury",
+              "Jupiter"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Rahu",
+              "Mercury",
+              "Jupiter"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 7,
+            "actual_deg": 101.11111111111109,
+            "reference_deg": 101.1111111111111,
+            "error_arcsec": 0.0,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Moon",
+              "Saturn",
+              "Moon",
+              "Mars"
+            ],
+            "reference_lords": [
+              "Moon",
+              "Saturn",
+              "Moon",
+              "Mars"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 8,
+            "actual_deg": 137.44331893217466,
+            "reference_deg": 137.44305555555556,
+            "error_arcsec": 0.948155828768904,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Sun",
+              "Venus",
+              "Mars",
+              "Rahu"
+            ],
+            "reference_lords": [
+              "Sun",
+              "Venus",
+              "Mars",
+              "Rahu"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 9,
+            "actual_deg": 172.73373109860202,
+            "reference_deg": 172.7336111111111,
+            "error_arcsec": 0.4319549673596157,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mercury",
+              "Moon",
+              "Sun",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Mercury",
+              "Moon",
+              "Sun",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 10,
+            "actual_deg": 203.04229942517512,
+            "reference_deg": 203.04222222222222,
+            "error_arcsec": 0.277930630420542,
+            "display_error_arcsec": 0,
+            "lords_match": 4,
+            "actual_lords": [
+              "Venus",
+              "Jupiter",
+              "Saturn",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Venus",
+              "Jupiter",
+              "Saturn",
+              "Moon"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 11,
+            "actual_deg": 229.11154621472338,
+            "reference_deg": 229.11138888888888,
+            "error_arcsec": 0.5663730041760573,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Mars",
+              "Mercury",
+              "Ketu",
+              "Saturn"
+            ],
+            "reference_lords": [
+              "Mars",
+              "Mercury",
+              "Ketu",
+              "Saturn"
+            ],
+            "house_match": true
+          },
+          {
+            "house": 12,
+            "actual_deg": 253.90877435119492,
+            "reference_deg": 253.90861111111113,
+            "error_arcsec": 0.5876643016563321,
+            "display_error_arcsec": 1,
+            "lords_match": 4,
+            "actual_lords": [
+              "Jupiter",
+              "Venus",
+              "Venus",
+              "Moon"
+            ],
+            "reference_lords": [
+              "Jupiter",
+              "Venus",
+              "Venus",
+              "Moon"
+            ],
+            "house_match": true
+          }
+        ],
+        "actual_ascendant": {
+          "actual_deg": 345.0814065121429,
+          "reference_deg": 345.0811111111111,
+          "error_arcsec": 1.0634437144517506,
+          "display_error_arcsec": 1,
+          "lords_match": 4,
+          "actual_lords": [
+            "Jupiter",
+            "Saturn",
+            "Jupiter",
+            "Jupiter"
+          ],
+          "reference_lords": [
+            "Jupiter",
+            "Saturn",
+            "Jupiter",
+            "Jupiter"
+          ],
+          "house_match": true
+        },
+        "dashas": [],
+        "angular_pass": false,
+        "display_angular_pass": true,
+        "dasha_pass": null,
+        "planets_numbered_cusps_pass": true
+      }
+    ]
+  }
+}

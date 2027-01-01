@@ -1,0 +1,15 @@
+test_geocentric_latitude_reference (test_stellar_conventions.TestConventions.test_geocentric_latitude_reference) ... ok
+test_invalid_geometry_choice_rejected (test_stellar_conventions.TestConventions.test_invalid_geometry_choice_rejected) ... ok
+test_new_profile_rejects_missing_ephemeris (test_stellar_conventions.TestConventions.test_new_profile_rejects_missing_ephemeris) ... ok
+test_override_uses_selected_mean_frame (test_stellar_conventions.TestConventions.test_override_uses_selected_mean_frame) ... ok
+test_published_new_kp_anchor (test_stellar_conventions.TestConventions.test_published_new_kp_anchor) ... ok
+test_source_based_candidate_cli (test_stellar_conventions.TestConventions.test_source_based_candidate_cli) ... ok
+test_switching_new_and_legacy_does_not_leak (test_stellar_conventions.TestConventions.test_switching_new_and_legacy_does_not_leak) ... ok
+test_all_five_at_star_start (test_stellar_conventions.TestFiveLevels.test_all_five_at_star_start) ... ok
+test_five_nested_levels_at_lunar_endpoints (test_stellar_conventions.TestFiveLevels.test_five_nested_levels_at_lunar_endpoints) ... ok
+test_single_chart_calibrated_lunar_phase_predicts_other_four (test_stellar_conventions.TestFiveLevels.test_single_chart_calibrated_lunar_phase_predicts_other_four) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.108s
+
+OK

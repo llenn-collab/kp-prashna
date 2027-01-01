@@ -1,0 +1,8 @@
+test_calibrated_diagnostic_keeps_mahadasha_fit_separate (test_stellar_comparison.TestComparison.test_calibrated_diagnostic_keeps_mahadasha_fit_separate) ... ok
+test_incomplete_fixture_rejected (test_stellar_comparison.TestComparison.test_incomplete_fixture_rejected) ... ok
+test_strict_gate_does_not_accept_a_near_miss (test_stellar_comparison.TestComparison.test_strict_gate_does_not_accept_a_near_miss) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.144s
+
+OK

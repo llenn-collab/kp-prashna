@@ -1,0 +1,37 @@
+test_actual_planets (test_engine.TestEngine.test_actual_planets) ... FAIL
+test_all_numbered_cusps (test_engine.TestEngine.test_all_numbered_cusps) ... ERROR
+test_invalid (test_engine.TestEngine.test_invalid) ... ok
+test_table (test_engine.TestEngine.test_table) ... FAIL
+
+======================================================================
+ERROR: test_all_numbered_cusps (test_engine.TestEngine.test_all_numbered_cusps)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_engine.py", line 25, in test_all_numbered_cusps
+    from divisions import table, chain
+ModuleNotFoundError: No module named 'divisions'
+
+======================================================================
+FAIL: test_actual_planets (test_engine.TestEngine.test_actual_planets)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_engine.py", line 36, in test_actual_planets
+    self.assertEqual(p.returncode,0,p.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 0 : /Library/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/llenn/Desktop/KP-Prashna/kp.py': [Errno 2] No such file or directory
+
+
+======================================================================
+FAIL: test_table (test_engine.TestEngine.test_table)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/llenn/Desktop/KP-Prashna/02_verification/test_engine.py", line 11, in test_table
+    self.assertEqual(p.returncode,0,p.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 0 : /Library/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/llenn/Desktop/KP-Prashna/kp.py': [Errno 2] No such file or directory
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.091s
+
+FAILED (failures=2, errors=1)
