@@ -1,0 +1,207 @@
+# Every disagreement found, inside the base witness or between witnesses. Nothing is blended:
+# selected says which reading the playbook follows and why. None of these is waived.
+schema_version: "1.0"
+entries:
+  - id: APP-001
+    locus: "sub lengths, list on one page"
+    base_witness: {source_id: SRC-KR6, locus: "p.76", reading: "Saturn 2.13.20; Venus not listed"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.92-97 (the printed rows); also SRC-KR3 pp.10-12", reading: "Saturn 2.06.40, Venus 2.13.20"}
+    rule_impact: "sub_lord of every row, if the list were followed"
+    selected: "the rows; the nine subs must add up to 13.20.00, and only they do"
+    selected_profile: ksk_reader_vi
+  - id: APP-002
+    locus: "249-row table, second printing"
+    base_witness: {source_id: SRC-KR6, locus: "pp.92, 94 (rows 82, 94, 139, 152, 154)", reading: "as in tables/horary_249.yaml"}
+    variant_witness: {source_id: SRC-KAB, locus: "pp.643-649", reading: "row 82 start unclear digit; row 94 sub Moon; rows 128 end and 129 start 5.53.20; row 139 end 21.40.00; rows 152 and 154 end smudged; row 196 start 11.6.00"}
+    rule_impact: "one field of eight rows"
+    selected: "rows 82, 94, 139, 152, 154: the base witness. Rows 128, 129, 196, whose base page is missing from the scan: the value that continues the row before and after (5.33.20, 11.6.40)"
+    selected_profile: ksk_reader_vi
+  - id: APP-003
+    locus: "star or sub written beside a planet or cusp"
+    base_witness: {source_id: SRC-KR6, locus: "p.132 Jupiter 17-17 Vir; p.208 Saturn 15-11 Ari and Rahu 27-45 Aq; p.124 cusp III 16-55 Sag", reading: "Mercury/Mercury; sub Mercury; sub Mercury; star Ketu"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.92-97 (the table for those degrees)", reading: "Moon/Saturn; sub Venus; sub Venus; star Venus"}
+    rule_impact: "star_lord or sub_lord of that body"
+    selected: "the table; the other entries on the same pages agree with it"
+    selected_profile: ksk_reader_vi
+  - id: APP-004
+    locus: "ayanamsa written in single charts"
+    base_witness: {source_id: SRC-KR1, locus: "p.58", reading: "1969: 23 deg 20 min"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.295 (October 1969); p.168; p.270", reading: "23 deg 21 min; 23 deg 30 min; 25 deg 20 min"}
+    rule_impact: "one minute of arc on p.295; the other two are misprints, because the subtractions on those pages use 23 deg 20 min"
+    selected: "the table"
+    selected_profile: ksk_reader_vi
+  - id: APP-005
+    locus: "astronomical models used by later KP writers"
+    base_witness: {source_id: SRC-KR6, locus: "pp.98-101, with SRC-KR1 p.58", reading: "yearly table, mean node, geographic latitude"}
+    variant_witness: {source_id: SRC-ENGINE, locus: "01_calculation/conventions.py", reading: "continuous KP ayanamsa, New KP, VP291, true node, geocentric latitude, 365.25-day year"}
+    rule_impact: "every longitude, hence signs, stars, subs and houses near an edge; every dasha date"
+    selected: "the founder's own; ADR-0002 and ADR-0004"
+    selected_profile: ksk_reader_vi
+  - id: APP-006
+    locus: "printed cusps against exact Placidus"
+    base_witness: {source_id: SRC-KR6, locus: "pp.98-101", reading: "cusps from Raphael's tables, whole degrees for II, III, XI, XII"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.101, 244 (No. 74); p.168 (No. 63); p.230 (No. 237)", reading: "No. 74: four cusps 7 to 8 degrees from Placidus for Delhi, a wrong table line; No. 63: XII is 23-10 Gemini before the subtraction and 0-00 Gemini after it, which should be 29-50 Taurus; No. 237: IV printed 14-47 in the chart, 9-47 by its own subtraction"}
+    rule_impact: "none on the rules; the vectors pin the printed cusps"
+    selected: "B2.4 for an engine; printed cusps inside the vectors"
+    selected_profile: ksk_reader_vi
+  - id: APP-007
+    locus: "printed longitudes of nodes and Saturn"
+    base_witness: {source_id: SRC-KR6, locus: "p.176 (No. 114), p.230 (No. 237), p.168 (No. 63), p.246 (9-6-1966)", reading: "Ketu 4-38 Vir with Rahu 0-18 Pis; Ketu 8-43 with Rahu 8-55; Saturn 23-40 Ari; Rahu one degree off"}
+    variant_witness: {source_id: SRC-KR6, locus: "the same charts, and neighboring dates", reading: "Ketu opposite Rahu; Saturn 13-40 Ari"}
+    rule_impact: "position of one graha in one chart"
+    selected: "Ketu = Rahu + 180 degrees (B3.1); Saturn 13-40"
+    selected_profile: ksk_reader_vi
+  - id: APP-008
+    locus: "date of No. 109"
+    base_witness: {source_id: SRC-KR6, locus: "p.275", reading: "27-7-1969 in the heading"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.275-277", reading: "22-7-1969 in the text; Tuesday, the Moon and eight dasha dates fit only this"}
+    rule_impact: "every date of the chart"
+    selected: "22-7-1969"
+    selected_profile: ksk_reader_vi
+  - id: APP-009
+    locus: "aspect of Rahu"
+    base_witness: {source_id: SRC-KR6, locus: "p.v", reading: "aspects are given for the planets, none for the nodes"}
+    variant_witness: {source_id: SRC-KR6, locus: "older verses quoted in the topic chapters", reading: "speak of Rahu aspecting"}
+    rule_impact: "tier_e"
+    selected: "no aspect by nodes (K4.3); none of his worked charts uses one"
+    selected_profile: ksk_reader_vi
+  - id: APP-010
+    locus: "printed dasha balances"
+    base_witness: {source_id: SRC-KR6, locus: "19 charts, see D1.2", reading: "equal to the rule"}
+    variant_witness: {source_id: SRC-KR6, locus: "Nos. 17 (p.300), 19 (p.309), 47 (p.273), 63 (p.169), 114 (p.175), 139 (p.216), 144 (p.297), 184 (p.293), 237 (p.231), 248 (p.290); No. 108 (p.219)", reading: "1 to 4 days from the rule; No. 108 15 days"}
+    rule_impact: "the balance in days"
+    selected: "the rule. Ten cases are inside the minute of arc the Moon is printed to; No. 108 is a slip of calculation"
+    selected_profile: ksk_reader_vi
+  - id: APP-011
+    locus: "two printed antara ends"
+    base_witness: {source_id: SRC-KR6, locus: "60 printed dates, see D1.3", reading: "equal to the rule"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.268 (No. 127, Mercury antara ends 22-12-1969); p.275 (No. 47, Rahu antara ends 1-5-1971)", reading: "2 days after and 1 day before the rule (20-12-1969, 2-5-1971)"}
+    rule_impact: "one date each"
+    selected: "the rule; the same pages' other dates follow it"
+    selected_profile: ksk_reader_vi
+  - id: APP-012
+    locus: "house tables of Nos. 217 and 29"
+    base_witness: {source_id: SRC-KR6, locus: "p.184, houses I and XII; p.166, houses II, III, IV", reading: "the Moon is missing from I and XII; Venus and Rahu stand in III and IV, not in II"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.79, 288 and the other 19 houses of the two tables", reading: "S2.1 and S2.2"}
+    rule_impact: "five of 36 printed house lists"
+    selected: "the rule. Ketu, in whose star the Moon is, is aspected by Saturn, owner of I and XII. Mercury, in whose star Venus is, owns II (Gemini), not III or IV"
+    selected_profile: ksk_reader_vi
+  - id: APP-013
+    locus: "group lists that leave a planet out"
+    base_witness: {source_id: SRC-KR6, locus: "p.215 (No. 3), p.296 (No. 144), p.317 (No. 90), pp.176, 245, 251 (Nos. 114, 74, 1)", reading: "No. 3 without Venus; No. 144 without the Sun as a planet in the star of Mars, and Venus under c where a belongs; No. 90 without Mercury among the common ones; the last three name only the strong ones"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.79", reading: "the four tiers as stated"}
+    rule_impact: "one planet in a group"
+    selected: "the rule; the vectors assert only what both agree on, and the rule's fuller list as hand derivation"
+    selected_profile: ksk_reader_vi
+  - id: APP-014
+    locus: "nodes left out of a ruling planet list"
+    base_witness: {source_id: SRC-KR6, locus: "11 lists, see R3.1", reading: "nodes added"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.208 (No. 245), p.283 (No. 125), p.203 (No. 100), p.315 (No. 90)", reading: "one or both nodes not mentioned"}
+    rule_impact: "members and fruitful"
+    selected: "nodes added, as in the other lists"
+    selected_profile: ksk_reader_vi
+  - id: APP-015
+    locus: "order of a node's links; table without tier c"
+    base_witness: {source_id: SRC-KR6, locus: "pp.187, 212, 214, 274, 276, 315-316", reading: "conjoined, star lord, aspecting, sign lord"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.207, 232, 312 (other orders); p.193 (No. 175: no planet in the star of an owner, and the links through Mercury, which the chart omits)", reading: "the order varies"}
+    rule_impact: "strength_rank; the lists of No. 175"
+    selected: "the order used most; No. 175 is asserted only where it agrees and for the one cell that settles S2.1"
+    selected_profile: ksk_reader_vi
+  - id: APP-016
+    locus: "how many ruling planets, and what rejects one"
+    base_witness: {source_id: SRC-KR6, locus: "pp.123, 138", reading: "five; rejected by a retrograde star lord"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.166-289", reading: "four in twelve lists; rejected by a retrograde star lord or sub lord"}
+    rule_impact: "members, rejected"
+    selected: "boundary parameter with default five; star or sub for rejection (ADR-0007)"
+    selected_profile: ksk_reader_vi
+  - id: APP-017
+    locus: "No. 247 of 31-8-1969, children"
+    base_witness: {source_id: SRC-KR6, locus: "p.192; pp.192-194 (No. 175)", reading: "the sub lord must signify 2, 5 or 11 (5, 8 or 11 for the partner)"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.200", reading: "no child, because the sub lord stands in the twelfth house; the cusp he reads as the fifth, 14-38 Leo, is the sixth of the printed chart"}
+    rule_impact: "outcome of children_querent and children_partner"
+    selected: "the stated rule, which gives a yes here. Two test answers differ"
+    selected_profile: ksk_reader_vi
+  - id: APP-018
+    locus: "No. 237, return of a loan"
+    base_witness: {source_id: SRC-KR6, locus: "p.229", reading: "no return when the star lord is retrograde"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.232", reading: "the star lord, Jupiter, is retrograde, and he promises the money in parts after delay"}
+    rule_impact: "outcome of recover_loan"
+    selected: "the stated rule. One test answer differs"
+    selected_profile: ksk_reader_vi
+  - id: APP-019
+    locus: "No. 109, a post"
+    base_witness: {source_id: SRC-KR6, locus: "p.307", reading: "the sub lord of the sixth cusp decides"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.276-277", reading: "dates the appointment without looking at the sub lord"}
+    rule_impact: "outcome of reappointment, UNDECIDED by the rule"
+    selected: "the stated rule. One test answer differs"
+    selected_profile: ksk_reader_vi
+  - id: APP-020
+    locus: "periods under a dasha lord that is not a selected planet"
+    base_witness: {source_id: SRC-KR6, locus: "pp.166-167, 185, 187, 215, 274-277, 289-290", reading: "dasha, bhukti and antara lords are all taken from the selected planets"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.261 (No. 139 of 24-7-1969), p.263 (No. 57), p.284 (No. 125, journey)", reading: "the running dasha, or one of its lords, is used though it is not among them"}
+    rule_impact: "joint_periods"
+    selected: "all three lords (E3.1). Three test periods differ"
+    selected_profile: ksk_reader_vi
+  - id: APP-021
+    locus: "other periods he names"
+    base_witness: {source_id: SRC-KR6, locus: "pp.274, 276, 289", reading: "significators that are also ruling planets"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.265 (No. 87); p.299 (No. 144); p.293 (No. 184); p.300 (No. 49)", reading: "No. 87 uses the ruling planets alone; No. 144 uses the Sun, who signifies none of 3, 5 and 9; in Nos. 184 and 49 the period he names had ended by his own balance"}
+    rule_impact: "joint_periods"
+    selected: "E1.2 and E3.1. One settling period and three test periods differ"
+    selected_profile: ksk_reader_vi
+  - id: APP-022
+    locus: "transit arcs with a lord that is not selected"
+    base_witness: {source_id: SRC-KR6, locus: "pp.167, 185, 195, 203, 212, 216, 224, 226, 269, 275, 318", reading: "sign lord, star lord and sub lord all selected (13 arcs)"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.224, 246, 277, 303; p.265 (No. 87), p.299 (No. 144), p.209 (No. 245)", reading: "six arcs by star and sub lord only; three arcs with a star or sub lord that is not selected either"}
+    rule_impact: "transit_rows, transit_rows_without_sign"
+    selected: "the two lists are kept apart (E3.2); the last three differ"
+    selected_profile: ksk_reader_vi
+  - id: APP-023
+    locus: "days on which the Sun is in an arc"
+    base_witness: {source_id: SRC-KR6, locus: "the arcs of APP-022", reading: "the arc, as sign, star and sub"}
+    variant_witness: {source_id: SRC-KR6, locus: "the dates beside them", reading: "of 20 dates that can be checked, 4 have the Sun in the arc; most of the others are 2 to 5 days off"}
+    rule_impact: "none: the date comes from the port"
+    selected: "the arc"
+    selected_profile: ksk_reader_vi
+  - id: APP-024
+    locus: "No. 90, planets chosen for the date"
+    base_witness: {source_id: SRC-KR6, locus: "pp.274, 276, 289", reading: "every common planet"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.317", reading: "Sun, Moon and Ketu; Mercury and Rahu, common by the same rule, are not mentioned"}
+    rule_impact: "selected"
+    selected: "the rule"
+    selected_profile: ksk_reader_vi
+  - id: APP-025
+    locus: "which cusp decides a journey abroad, and the fixed signs"
+    base_witness: {source_id: SRC-KR6, locus: "pp.262, 264, 301", reading: "the sub lord of the twelfth cusp; a sub lord in a fixed sign means he does not leave (p.303)"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.321; pp.262, 268 (Nos. 57 and 127)", reading: "the eleventh cusp; in Nos. 57 and 127 the sub lord is in a fixed sign and he promises the journey"}
+    rule_impact: "overseas: decider, label DOES_NOT_LEAVE"
+    selected: "the twelfth cusp, used in his worked charts. The fixed sign gives a label and does not turn the answer"
+    selected_profile: ksk_reader_vi
+  - id: APP-026
+    locus: "affliction on the way home"
+    base_witness: {source_id: SRC-KR6, locus: "p.135", reading: "Saturn, Mars or Rahu afflicting the sub lord"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.136 (No. 9)", reading: "looks at the star lord"}
+    rule_impact: "labels UNDUE_DELAY and REPAIRS"
+    selected: "the sub lord, as stated"
+    selected_profile: ksk_reader_vi
+  - id: APP-027
+    locus: "houses for the highest office"
+    base_witness: {source_id: SRC-KR6, locus: "p.321", reading: "9, 10 and 11; the digit 10 is hard to read on the page image"}
+    variant_witness: null
+    rule_impact: "high_office"
+    selected: "9, 10, 11"
+    selected_profile: ksk_reader_vi
+  - id: APP-028
+    locus: "the dual signs"
+    base_witness: {source_id: SRC-KR6, locus: "p.165", reading: "Gemini, Virgo, Sagittarius, Pisces"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.204 (twins)", reading: "Gemini, Sagittarius, Pisces"}
+    rule_impact: "twins"
+    selected: "each row follows its own page"
+    selected_profile: ksk_reader_vi
+  - id: APP-029
+    locus: "No. 156 of 19-2-1969, balance"
+    base_witness: {source_id: SRC-KR6, locus: "p.79 and D1.2", reading: "2 years 11 months 23 days from the printed Moon"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.251", reading: "3 years 2 months 5 days"}
+    rule_impact: "the balance in days"
+    selected: "the rule. A slip of calculation, far outside the minute the Moon is printed to"
+    selected_profile: ksk_reader_vi

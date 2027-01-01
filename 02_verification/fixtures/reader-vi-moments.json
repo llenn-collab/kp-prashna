@@ -1,0 +1,20 @@
+{
+ "note": "When and where Krishnamurti judged charts that the playbook's vectors also hold. Facts read in the scanned text of Reader VI (SRC-KR6), page given. The book gives the clock time and the latitude or town; the longitude is the town's, added here, and bears only on sunrise and the actual ascendant.",
+ "charts": [
+  {"number": 72,  "at": "1968-05-20T07:30:00+05:30", "place": "Delhi",    "lat": 28.667, "lon": 77.217, "locus": "p.161"},
+  {"number": 5,   "at": "1968-09-21T12:30:00+05:30", "place": "Delhi",    "lat": 28.667, "lon": 77.217, "locus": "pp.284-285"},
+  {"number": 217, "at": "1968-12-01T17:30:00+05:30", "place": "Bombay",   "lat": 18.917, "lon": 72.833, "locus": "p.181"},
+  {"number": 37,  "at": "1969-04-19T19:30:00+05:30", "place": "Bombay",   "lat": 18.917, "lon": 72.833, "locus": "pp.185-186"},
+  {"number": 29,  "at": "1969-05-06T17:30:00+05:30", "place": "Bombay",   "lat": 18.917, "lon": 72.833, "locus": "p.165"},
+  {"number": 71,  "at": "1969-05-11T08:30:00+05:30", "place": "28 deg 31 min N, 76 deg 12 min E", "lat": 28.517, "lon": 76.2, "locus": "p.278"},
+  {"number": 247, "at": "1969-07-01T17:30:00+05:30", "place": "Bombay",   "lat": 18.917, "lon": 72.833, "locus": "p.287"},
+  {"number": 63,  "at": "1969-07-06T06:30:00+05:30", "place": "Calcutta", "lat": 22.55,  "lon": 88.367, "locus": "pp.168-169"},
+  {"number": 125, "at": "1969-07-10T11:00:00+05:30", "place": "Calcutta", "lat": 22.55,  "lon": 88.367, "locus": "p.283"},
+  {"number": 114, "at": "1969-07-27T13:40:00+05:30", "place": "Bombay",   "lat": 18.917, "lon": 72.833, "locus": "pp.174-175"},
+  {"number": 21,  "at": "1969-07-30T15:32:00+05:30", "place": "Delhi",    "lat": 28.667, "lon": 77.217, "locus": "p.172",
+   "slip": "The page prints 3-32 P.M. (and the years 1919 and 1963). Every moving body fits 5-32 P.M. within 2 minutes of arc. Cast for the printed time."},
+  {"number": 171, "at": "1969-08-13T19:30:00+05:30", "place": "Bombay",   "lat": 18.917, "lon": 72.833, "locus": "p.188"},
+  {"number": 248, "at": "1969-10-06T06:30:00+05:30", "place": "Delhi",    "lat": 28.667, "lon": 77.217, "locus": "p.290",
+   "slip": "The chart prints Mars 10-06 Sagittarius; the text on p.291 puts Mars in the star of Venus and the sub of the Sun, which is 16-06, and so does the sky. The vectors pin 10-06; no expected value changes if it is corrected."}
+ ]
+}

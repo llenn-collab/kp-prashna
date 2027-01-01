@@ -1,7 +1,7 @@
 """KP subdivision geometry, exact arcseconds until conversion to degrees."""
 from bisect import bisect_right
 from math import isfinite, nextafter
-from vimshottari import LORDS, segments, dasha_balance, STAR_STARTS
+from vimshottari import LORDS, segments
 
 SIGNS=('Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces')
 OWNERS=('Mars','Venus','Mercury','Moon','Sun','Mercury','Venus','Mars','Jupiter','Saturn','Saturn','Jupiter')

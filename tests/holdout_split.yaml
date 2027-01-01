@@ -1,0 +1,112 @@
+# Which printed charts were used to settle a rule of topic_judgment or event_timing, and which only tested it.
+# Written and committed before any chart was scored against the new rules. Whoever wrote it had already read every page, so the
+# test charts were not unseen; what the split promises is that no rule was changed to fit them. Any later move from test to settle
+# is listed under moves, with its reason. outcome is what the founder answers, not whether it came true.
+schema_version: "1.0"
+source_id: SRC-KR6
+verdicts:
+  - {chart: "188", topic: sell_property, base_house: 1, outcome: PROMISED, labels: [], locus: "p.178", role: settle, note: "the three conditions are written out with the houses found"}
+  - {chart: "175", topic: children_querent, base_house: 1, outcome: DENIED, labels: [], locus: "pp.192-193", role: settle, note: "full table of houses per planet; shows what \"a significator of\" means"}
+  - {chart: "175", topic: children_partner, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.193-194", role: settle, note: "same chart"}
+  - {chart: "156b", topic: partnership_continues, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.252-253", role: settle, note: "shows what \"in the constellation of a planet in house X\" means"}
+  - {chart: "43", topic: donation, base_house: 1, outcome: PROMISED, labels: [], locus: "p.257", role: settle, note: "same, for an owner"}
+  - {chart: "3", topic: lottery, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.213-214", role: settle, note: "same, for a node"}
+  - {chart: "29", topic: second_marriage, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.165-166", role: settle, note: "conditions written out"}
+  - {chart: "208", topic: imprisonment, base_house: 1, outcome: DENIED, labels: [], locus: "pp.313-314", role: settle, note: "conditions written out"}
+  - {chart: "1", topic: spouse_returns, base_house: 1, outcome: PROMISED, labels: ["SEPARATION_FIRST"], locus: "p.251", role: settle, note: "shows what follows when both groups of houses are signified"}
+  - {chart: "249", topic: cure, base_house: 1, outcome: DENIED, labels: [], locus: "p.308", role: settle, note: "the row itself comes from this chart"}
+  - {chart: "147", topic: medical_examination, base_house: 1, outcome: PROMISED, labels: [], locus: "p.267", role: settle, note: "the row itself comes from this chart"}
+  - {chart: "1b", topic: politician, base_house: 1, outcome: PROMISED, labels: [], locus: "p.282", role: settle, note: "the row itself comes from this chart"}
+  - {chart: "132", topic: recover_stolen, base_house: 1, outcome: PROMISED, labels: [], locus: "p.226", role: settle, note: "the row itself comes from this chart"}
+  - {chart: "184", topic: seniority, base_house: 1, outcome: PROMISED, labels: [], locus: "p.293", role: settle, note: "the row itself comes from this chart"}
+  - {chart: "246", topic: short_life, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.156-157", role: test, note: "death is predicted; the sub lord of the ascendant is not discussed"}
+  - {chart: "9", topic: reach_home, base_house: 1, outcome: PROMISED, labels: [], locus: "p.136", role: test, note: ""}
+  - {chart: "78", topic: sale_profit, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.163-164", role: test, note: ""}
+  - {chart: "63", topic: negotiation_business, base_house: 1, outcome: PROMISED, labels: [], locus: "p.169", role: test, note: ""}
+  - {chart: "21", topic: report_true, base_house: 1, outcome: DENIED, labels: [], locus: "p.172", role: test, note: ""}
+  - {chart: "114", topic: build_house, base_house: 9, outcome: PROMISED, labels: [], locus: "p.175", role: test, note: "third child"}
+  - {chart: "217", topic: buy_vehicle, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.182-185", role: test, note: ""}
+  - {chart: "171", topic: competitive_examination, base_house: 1, outcome: DENIED, labels: [], locus: "p.190", role: test, note: "September 1969"}
+  - {chart: "247a", topic: children_partner, base_house: 1, outcome: DENIED, labels: [], locus: "p.200", role: test, note: ""}
+  - {chart: "247a", topic: children_querent, base_house: 1, outcome: DENIED, labels: [], locus: "p.200", role: test, note: ""}
+  - {chart: "247b", topic: children_querent, base_house: 1, outcome: DENIED, labels: [], locus: "p.210", role: test, note: ""}
+  - {chart: "247b", topic: children_partner, base_house: 1, outcome: DENIED, labels: [], locus: "p.210", role: test, note: ""}
+  - {chart: "247b", topic: adopted_child_moves, base_house: 3, outcome: PROMISED, labels: [], locus: "p.211", role: test, note: "the friend's first child"}
+  - {chart: "139a", topic: lottery, base_house: 1, outcome: DENIED, labels: [], locus: "p.217", role: test, note: "the querent does not win"}
+  - {chart: "139a", topic: lottery, base_house: 4, outcome: PROMISED, labels: [], locus: "p.218", role: test, note: "the mother wins"}
+  - {chart: "108", topic: overdraft, base_house: 1, outcome: PROMISED, labels: [], locus: "p.219", role: test, note: ""}
+  - {chart: "156", topic: borrow, base_house: 1, outcome: PROMISED, labels: ["PART_ONLY"], locus: "pp.220-221", role: test, note: ""}
+  - {chart: "20", topic: repay, base_house: 1, outcome: PROMISED, labels: [], locus: "p.223", role: test, note: ""}
+  - {chart: "237", topic: recover_loan, base_house: 1, outcome: PROMISED, labels: ["PART_ONLY"], locus: "p.232", role: test, note: ""}
+  - {chart: "74", topic: marriage, base_house: 1, outcome: PROMISED, labels: [], locus: "p.244", role: test, note: ""}
+  - {chart: "57", topic: overseas, base_house: 1, outcome: PROMISED, labels: [], locus: "p.262", role: test, note: ""}
+  - {chart: "87", topic: overseas, base_house: 1, outcome: PROMISED, labels: ["FOR_STUDY"], locus: "p.264", role: test, note: ""}
+  - {chart: "87", topic: higher_studies, base_house: 1, outcome: PROMISED, labels: [], locus: "p.266", role: settle, note: "moved; see moves"}
+  - {chart: "127", topic: overseas, base_house: 1, outcome: PROMISED, labels: [], locus: "p.268", role: test, note: ""}
+  - {chart: "203", topic: research, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.271-273", role: test, note: ""}
+  - {chart: "109", topic: reappointment, base_house: 1, outcome: PROMISED, labels: [], locus: "p.277", role: test, note: "getting a job; the rule is stated thirty pages later, on p.307"}
+  - {chart: "71", topic: own_earnings, base_house: 1, outcome: PROMISED, labels: [], locus: "p.278", role: test, note: ""}
+  - {chart: "125", topic: promotion, base_house: 1, outcome: PROMISED, labels: [], locus: "p.284", role: test, note: "a date is given; the sub lord is not discussed"}
+  - {chart: "125", topic: overseas, base_house: 1, outcome: PROMISED, labels: [], locus: "p.284", role: test, note: "a date is given; the sub lord is not discussed"}
+  - {chart: "247", topic: promotion, base_house: 1, outcome: PROMISED, labels: [], locus: "p.288", role: test, note: ""}
+  - {chart: "248", topic: promotion, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.290-291", role: test, note: ""}
+  - {chart: "49", topic: reinstatement, base_house: 1, outcome: PROMISED, labels: [], locus: "p.300", role: test, note: "a date is given; the sub lord is not discussed"}
+  - {chart: "17", topic: overseas, base_house: 1, outcome: PROMISED, labels: ["SETTLES_THERE", "FOR_SERVICE"], locus: "pp.301-303", role: test, note: ""}
+  - {chart: "69", topic: move_gains, base_house: 1, outcome: PROMISED, labels: [], locus: "p.305", role: test, note: ""}
+  - {chart: "90", topic: raid, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.316-318", role: test, note: ""}
+periods:                                # dasha, bhukti, antara he names
+  - {chart: "47", topic: transfer, base_house: 1, periods: [["ketu", "mercury", "rahu"]], locus: "p.275", role: settle}
+  - {chart: "109", topic: reappointment, base_house: 1, periods: [["rahu", "rahu", "rahu"], ["rahu", "rahu", "ketu"], ["rahu", "rahu", "venus"], ["rahu", "rahu", "mars"]], locus: "p.277", role: settle}
+  - {chart: "87", topic: overseas, base_house: 1, periods: [["ketu", "rahu", "saturn"]], locus: "p.265", role: settle}
+  - {chart: "247", topic: promotion, base_house: 1, periods: [["mars", "saturn", "sun"]], locus: "p.290", role: settle}
+  - {chart: "175", topic: children_partner, base_house: 1, periods: [["ketu", "venus", "jupiter"]], locus: "p.195", role: settle}
+  - {chart: "217", topic: buy_vehicle, base_house: 1, periods: [["venus", "venus", "ketu"]], locus: "p.185", role: settle}
+  - {chart: "3", topic: lottery, base_house: 1, periods: [["mercury", "jupiter", "ketu"]], locus: "pp.215-216", role: settle}
+  - {chart: "246", topic: short_life, base_house: 1, periods: [["rahu", "ketu", "rahu"]], locus: "p.157", role: test}
+  - {chart: "72", topic: buy_article, base_house: 1, periods: [["rahu", "venus", "saturn"]], locus: "p.162", role: test}
+  - {chart: "29", topic: second_marriage, base_house: 1, periods: [["venus", "jupiter", "rahu"]], locus: "p.167", role: test}
+  - {chart: "63", topic: negotiation_business, base_house: 1, periods: [["saturn", "rahu", "sun"]], locus: "p.169", role: test}
+  - {chart: "114", topic: build_house, base_house: 9, periods: [["venus", "rahu", "jupiter"]], locus: "p.177", role: test}
+  - {chart: "188", topic: sell_property, base_house: 1, periods: [["sun", "saturn", "mercury"]], locus: "p.179", role: test}
+  - {chart: "37", topic: sell_vehicle, base_house: 1, periods: [["sun", "venus", "rahu"]], locus: "p.187", role: test}
+  - {chart: "247b", topic: adopted_child_moves, base_house: 3, periods: [["rahu", "moon", "ketu"]], locus: "p.212", role: test}
+  - {chart: "108", topic: overdraft, base_house: 1, periods: [["mercury", "mercury", "jupiter"]], locus: "p.219", role: test}
+  - {chart: "20", topic: repay, base_house: 1, periods: [["mercury", "moon", "saturn"], ["mercury", "moon", "mercury"], ["mercury", "moon", "ketu"]], locus: "p.224", role: settle}
+  - {chart: "237", topic: recover_loan, base_house: 1, periods: [["moon", "rahu", "saturn"], ["moon", "rahu", "ketu"]], locus: "p.233", role: test}
+  - {chart: "74", topic: marriage, base_house: 1, periods: [["mercury", "rahu", "moon"]], locus: "p.245", role: test}
+  - {chart: "1", topic: spouse_returns, base_house: 1, periods: [["ketu", "mercury", "moon"]], locus: "p.251", role: test}
+  - {chart: "139b", topic: absent_person_returns, base_house: 9, periods: [["jupiter", "sun", "venus"]], locus: "p.261", role: test}
+  - {chart: "57", topic: overseas, base_house: 1, periods: [["moon", "mercury", "venus"]], locus: "p.263", role: test}
+  - {chart: "127", topic: overseas, base_house: 1, periods: [["moon", "moon", "ketu"]], locus: "p.268", role: test}
+  - {chart: "203", topic: research, base_house: 1, periods: [["rahu", "venus", "sun"]], locus: "p.272", role: test}
+  - {chart: "125", topic: promotion, base_house: 1, periods: [["sun", "ketu", "jupiter"], ["sun", "venus", "jupiter"]], locus: "p.284", role: test}
+  - {chart: "125", topic: overseas, base_house: 1, periods: [["moon", "jupiter", "moon"]], locus: "p.284", role: test}
+  - {chart: "248", topic: promotion, base_house: 1, periods: [["mercury", "mercury", "mars"]], locus: "p.291", role: test}
+  - {chart: "184", topic: seniority, base_house: 1, periods: [["mars", "rahu", "venus"]], locus: "p.293", role: test}
+  - {chart: "144", topic: change_of_job, base_house: 1, periods: [["moon", "sun", "jupiter"]], locus: "p.299", role: test}
+  - {chart: "49", topic: reinstatement, base_house: 1, periods: [["mars", "rahu", "ketu"]], locus: "p.300", role: test}
+  - {chart: "17", topic: overseas, base_house: 1, periods: [["ketu", "rahu", "saturn"]], locus: "p.303", role: test}
+  - {chart: "90", topic: raid, base_house: 1, periods: [["ketu", "ketu", "sun"], ["ketu", "ketu", "moon"]], locus: "p.317", role: test}
+first_scoring:                          # once, on the rules as committed before it, and before any change
+  verdicts_test: {charts: 35, agree: 30, of_which_he_says_no: {charts: 7, agree: 5}, of_which_he_says_yes: {charts: 28, agree: 25}}
+  periods_test: {charts: 24, named_period_listed: 18, among_the_first_five_listed: 12}
+after_corrections:                      # with the rows as they stand now; the corrected chart 87 no longer counts as a test
+  verdicts: {settle: {charts: 15, agree: 15}, test: {charts: 34, agree: 30}}
+  periods: {settle: {charts: 8, named_period_listed: 7}, test: {charts: 24, named_period_listed: 18}}
+  transit_arcs: {settle: {arcs: 11, full: 6, without_sign: 4, none: 1}, test: {arcs: 11, full: 7, without_sign: 2, none: 2}}
+changes_after_first_scoring:            # none of them changes the score of a test chart
+  - {rows: [higher_studies], what: "see moves"}
+  - {rows: [scholarship], what: "the two ways of getting one, with and without paying back, are judged apart (p.256)"}
+  - {rows: [pregnant], what: "the denial by barren signs was added from p.204"}
+  - {rows: [illness, accident, sale_profit, actor, borrow, repay, recover_loan, overseas, spouse_returns, reach_home, scholarship], what: "labels that only make sense with a yes are held back without one"}
+not_testable:
+  - {chart: "9-6-1966", locus: "pp.246-250", reason: "no house cusps are printed"}
+  - {chart: "No. 19", locus: "pp.309-310", reason: "no house cusps are printed; he counts houses by sign"}
+  - {chart: "23-4-1965", locus: "pp.195-199", reason: "number within 108, no cusps"}
+  - {chart: "No. 80 within 108", locus: "pp.236-240", reason: "number within 108, which he says he has given up"}
+  - {chart: "No. 75", locus: "p.293", reason: "no chart is printed"}
+  - {chart: "Nos. 137 and 7", locus: "pp.253-254", reason: "invented numbers; only two cusps are printed"}
+  - {chart: "21-9-1969 (telephone)", locus: "pp.123-127", reason: "cast for the moment, without a number; the contract takes the ascendant from the number"}
+moves:
+  - {chart: "87", list: verdicts, topic: higher_studies, from: test, to: settle, before_scoring: false, reason: "the row had been written down wrongly: p.263 asks that houses 9 and 11 be linked in any manner, not that the sub lord signify 9. It failed in the first scoring, was corrected from the text of p.263, and no longer counts as a test"}
+  - {chart: "20", list: periods, from: test, to: settle, before_scoring: true, reason: "the rule that the periods come from the ruling planets alone is stated on this chart's own pages (pp.223-224)"}

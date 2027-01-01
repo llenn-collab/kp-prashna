@@ -1,13 +1,13 @@
-"""The verified Judgment Sky: all native astronomical work and provenance."""
+"""The astronomical port: all native Swiss Ephemeris work, in tropical longitudes, with its provenance. No KP rule is here."""
+from bisect import bisect_right
 from contextlib import contextmanager
 from dataclasses import dataclass
-from datetime import timedelta
+from datetime import datetime, timedelta
 import os
 from pathlib import Path
 from threading import RLock
 import swisseph as swe
 from corpus import Corpus
-from conventions import kp_new_ayanamsa, kp_new_rate, stellar_fit_ayanamsa, stellar_fit_rate
 
 _LOCK = RLock()
 _FLAGS = swe.FLG_SWIEPH
@@ -15,15 +15,13 @@ _MASK = swe.FLG_JPLEPH | swe.FLG_SWIEPH | swe.FLG_MOSEPH
 _GRAHAS = {'Sun':swe.SUN,'Moon':swe.MOON,'Mars':swe.MARS,'Mercury':swe.MERCURY,
            'Jupiter':swe.JUPITER,'Venus':swe.VENUS,'Saturn':swe.SATURN}
 _OUTER = {'Uranus':swe.URANUS,'Neptune':swe.NEPTUNE,'Pluto':swe.PLUTO}
-_MODES = {'kp':swe.SIDM_KRISHNAMURTI, 'vp291':swe.SIDM_KRISHNAMURTI_VP291}
-_WEEKDAY = ('Moon','Mars','Mercury','Jupiter','Venus','Saturn','Sun')
 
 def _require_swiss(used, label):
     if used & _MASK != _FLAGS:
         raise RuntimeError(f'{label}: Swiss Ephemeris files unavailable; refusing fallback (flags={used})')
 
 @contextmanager
-def _native(corpus, mode='kp'):
+def _native(corpus):
     """Serialize our own native calls and own configuration for the whole operation."""
     if not corpus.path.is_dir():
         raise ValueError(f'ephemeris directory missing: {corpus.path}')
@@ -33,7 +31,6 @@ def _native(corpus, mode='kp'):
             swe.close()
             os.environ['SE_EPHE_PATH'] = str(corpus.path)
             swe.set_ephe_path(str(corpus.path))
-            swe.set_sid_mode(_MODES[mode])
             yield _Session(corpus)
         finally:
             try:
@@ -89,18 +86,6 @@ class _Session:
         for t in (jd-3, jd+4, jd):
             self.check_epoch(t)
 
-    def ayanamsa(self, jd):
-        used, aya = swe.get_ayanamsa_ex_ut(jd, _FLAGS)
-        _require_swiss(used, 'ayanamsa')
-        self._record_files(jd)
-        return aya
-
-    def ayanamsa_tt(self, jd_tt):
-        used, aya = swe.get_ayanamsa_ex(jd_tt,_FLAGS)
-        _require_swiss(used,'ayanamsa (TT)')
-        self._record_files(jd_tt)
-        return aya
-
     def sunrise(self, jd, at, lat, lon):
         cursor, latest = jd - 1.5, None
         for _ in range(4):
@@ -121,49 +106,39 @@ class _Session:
         if latest is None:
             raise ValueError('preceding sunrise not found')
         local = at + timedelta(days=latest-jd)
-        return dict(sunrise_weekday_lord=_WEEKDAY[local.weekday()],
-                    preceding_sunrise_jd=latest, preceding_sunrise_local=local.isoformat())
+        return dict(julian_day_ut=latest, local=local)
 
 @dataclass(frozen=True)
 class GrahaPosition:
     name: str
-    longitude: float
+    tropical_longitude: float
     speed_deg_per_day: float
     source: str
 
 @dataclass(frozen=True)
 class JudgmentSky:
     julian_day_ut: float
-    ayanamsa_deg: float
+    julian_day_utc: float
+    julian_day_tt: float
     true_obliquity: float
+    cusp_obliquity_deg: float
     actual_ascendant: float
     grahas: tuple
-    civil_weekday_lord: str
+    auxiliary: tuple
     sunrise: dict
     files: tuple
     revision: str
     library_version: str
-    cusp_latitude_deg: float
-    cusp_obliquity_deg: float
-    julian_day_utc: float
-    julian_day_tt: float
-    cusp_ayanamsa_deg: float
-    house_julian_day_ut: float
-    auxiliary: tuple
 
 def judgment_sky(request):
-    """Return one coherent verified sky at the actual judgment epoch."""
+    """One coherent verified sky at the moment of judgment: apparent geocentric tropical longitudes of date."""
     corpus = Corpus.active(data_path=request.ephe_path)
     utc = request.utc
     hour = utc.hour + utc.minute/60 + (utc.second + utc.microsecond/1e6)/3600
-    convention = request.convention
-    # The New KP polynomial is applied explicitly to the tropical mean
-    # equinox. No Swiss sidereal-mode substitution or hidden correction.
-    native_mode = 'kp' if convention.zodiac_equinox == 'mean' else request.mode
-    with _native(corpus, native_mode) as native:
+    with _native(corpus) as native:
         civil_jd = swe.julday(utc.year, utc.month, utc.day, hour, swe.GREG_CAL)
         native.cover(civil_jd)
-        precise = convention.time_scale_model == 'utc-tt'
+        precise = request.time_scale_model == 'utc-tt'
         if precise:
             jd_tt,jd = swe.utc_to_jd(utc.year,utc.month,utc.day,utc.hour,utc.minute,
                                      utc.second+utc.microsecond/1e6,swe.GREG_CAL)
@@ -171,58 +146,105 @@ def judgment_sky(request):
         else:
             jd = civil_jd
             jd_tt = jd + swe.deltat_ex(jd,_FLAGS)
-        mean = convention.zodiac_equinox == 'mean'
         # TT is the physical integration epoch; UT1 remains the house/rise epoch.
         def position(body, flags=0):
             return native.calc_tt(jd_tt,body,flags) if precise else native.calc(jd,body,flags)
-        if request.override is not None:
-            aya = request.override
-        elif request.mode == 'stellar-fit-v1':
-            aya = stellar_fit_ayanamsa(jd_tt)
-        elif mean:
-            aya = kp_new_ayanamsa(jd_tt)
-        else:
-            aya = native.ayanamsa_tt(jd_tt) if precise else native.ayanamsa(jd)
-        nut = position(swe.ECL_NUT)
-        eps = nut[0]
-        cusp_eps = nut[1] if convention.cusp_obliquity_model == 'mean' else eps
-        house_lat = convention.latitude(request.lat)
-        house_jd = jd
-        cusp_aya = aya
-        house_flags = swe.FLG_NONUT if mean else 0
-        if convention.house_frame_model == 'apparent-civil':
-            # Observed Stellar house frame: civil UT, apparent equinox.
-            # An apparent rotation is used consistently for numbered and actual houses.
-            house_jd = civil_jd
-            house_nut = native.calc(house_jd,swe.ECL_NUT)
-            cusp_eps = house_nut[1] if convention.cusp_obliquity_model == 'mean' else house_nut[0]
-            cusp_aya = (aya + house_nut[2]) % 360 if mean else aya
-            house_flags = 0
-        actual_asc = (swe.houses_ex(house_jd,house_lat,request.lon,b'P',house_flags)[1][0] - cusp_aya) % 360
-        explicit = mean or request.override is not None
-        flags = swe.FLG_SPEED | (swe.FLG_NONUT if mean else 0) | (0 if explicit else swe.FLG_SIDEREAL)
-        # The explicit polynomial is time-dependent; a numerical override is fixed.
-        aya_rate = stellar_fit_rate() if request.mode == 'stellar-fit-v1' else (kp_new_rate(jd_tt) if mean and request.override is None else 0.0)
-        grahas = []
-        for name, body in {**_GRAHAS,'Rahu':swe.MEAN_NODE if request.node=='mean' else swe.TRUE_NODE}.items():
-            xx = position(body, flags)
-            x = (xx[0] - aya) % 360 if explicit else xx[0]
-            source = 'mean_node_model' if name=='Rahu' and request.node=='mean' else 'swiss'
-            grahas.append(GrahaPosition(name,x,xx[3]-aya_rate,source))
-        rahu = grahas[-1]
-        grahas.append(GrahaPosition('Ketu',(rahu.longitude+180)%360,rahu.speed_deg_per_day,'opposite_rahu'))
-        auxiliary = []
-        if request.include_auxiliary:
-            for name,body in _OUTER.items():
-                xx = position(body,flags)
-                x = (xx[0]-aya)%360 if explicit else xx[0]
-                auxiliary.append(GrahaPosition(name,x,xx[3]-aya_rate,'swiss'))
+        def graha(name, body, source='swiss'):
+            x = position(body, swe.FLG_SPEED)
+            return GrahaPosition(name,x[0]%360,x[3],source)
+        nutation = position(swe.ECL_NUT)
+        eps = nutation[0]
+        cusp_eps = nutation[1] if request.cusp_obliquity_model == 'mean' else eps
+        actual_asc = swe.houses_ex(jd,request.lat,request.lon,b'P',0)[1][0] % 360
+        grahas = [graha(name,body) for name,body in _GRAHAS.items()]
+        grahas.append(graha('Rahu',swe.MEAN_NODE,'mean_node_model'))
+        auxiliary = [graha(name,body) for name,body in _OUTER.items()] if request.include_auxiliary else []
         sunrise = native.sunrise(jd, request.at, request.lat, request.lon)
-        return JudgmentSky(jd,aya,eps,actual_asc,tuple(grahas),_WEEKDAY[request.at.weekday()],
-                           sunrise,tuple(native.files.values()),corpus.revision,swe.version,house_lat,cusp_eps,civil_jd,jd_tt,cusp_aya,house_jd,tuple(auxiliary))
+        return JudgmentSky(jd,civil_jd,jd_tt,eps,cusp_eps,actual_asc,tuple(grahas),tuple(auxiliary),
+                           sunrise,tuple(native.files.values()),corpus.revision,swe.version)
+
+# Transits (E3.3). Days between samples, and days to look back and ahead for the true entry and exit of a row.
+_STEP = {'ascendant':2/1440, 'moon':1/12, 'sun':1.0, 'jupiter':2.0}
+_MARGIN = {'ascendant':3/24, 'moon':1.0, 'sun':4.0, 'jupiter':300.0}
+
+@dataclass(frozen=True)
+class Transit:
+    body: str
+    number: int
+    start: datetime
+    end: datetime
+
+def transits(request, body, wanted, rows, ayanamsa, until):
+    """Every passage of the body through a wanted numbered row that touches the time from judgment to `until`.
+
+    rows are the 249 rows in order; ayanamsa(year) is in arcseconds and is that of the civil year at the place of judgment
+    in which the body stands there. Entry and exit are the real ones, also when the body is already inside at judgment.
+    """
+    if not wanted or until <= request.at:
+        return []
+    corpus = Corpus.active(data_path=request.ephe_path)
+    starts = [r['start_arcsec'] for r in rows]
+    utc = request.utc
+    jd0 = swe.julday(utc.year,utc.month,utc.day,utc.hour+utc.minute/60+(utc.second+utc.microsecond/1e6)/3600,swe.GREG_CAL)
+    at = lambda jd: request.at + timedelta(days=jd-jd0)
+    jd_of = lambda moment: jd0 + (moment-request.at).total_seconds()/86400
+    step, margin = _STEP[body], _MARGIN[body]
+    first, last = jd0-margin, jd_of(until)+margin
+    with _native(corpus) as native:
+        native.cover(first); native.cover(last)
+        target = {'moon':swe.MOON,'sun':swe.SUN,'jupiter':swe.JUPITER}.get(body)
+        def tropical(jd):
+            """Arcseconds. The files behind the whole span are recorded once a year, not at every sample."""
+            if target is None:
+                return swe.houses_ex(jd,request.lat,request.lon,b'P',0)[1][0]*3600
+            x, used = swe.calc_ut(jd,target,_FLAGS)
+            _require_swiss(used, body)
+            return x[0]*3600
+        found, inside = [], None                # inside: (row index, entered)
+        def move(row, jd):
+            nonlocal inside
+            if inside and inside[0] != row:
+                if rows[inside[0]]['number'] in wanted and inside[1] is not None:
+                    found.append((rows[inside[0]]['number'],inside[1],jd))
+                inside = (row,jd)
+            elif not inside:
+                inside = (row,None)
+        year = at(first).year
+        begin = first
+        while begin < last:
+            turn = datetime(year+1,1,1,tzinfo=request.at.tzinfo) if year < 9999 else None
+            finish = min(last,jd_of(turn)) if turn else last
+            aya = ayanamsa(year)
+            native.check_epoch((begin+finish)/2)
+            side = lambda jd: (tropical(jd)-aya) % 1296000
+            t0, x0 = begin, side(begin)
+            move(bisect_right(starts,x0)-1,t0)
+            while t0 < finish:
+                t1 = min(t0+step,finish)
+                x1 = side(t1)
+                travel = (x1-x0+648000) % 1296000 - 648000
+                # every row edge passed between the two samples, in the order it is passed
+                row = bisect_right(starts,x0)-1
+                target_row = bisect_right(starts,x1)-1
+                way = 1 if travel >= 0 else -1
+                lo = t0
+                while row != target_row:
+                    edge = starts[(row+1)%249] if way > 0 else starts[row]
+                    a, b = lo, t1
+                    while b-a > 1e-6:               # a tenth of a second
+                        m = (a+b)/2
+                        gone = ((side(m)-edge+648000) % 1296000 - 648000)
+                        if (gone >= 0) == (way > 0): b = m
+                        else: a = m
+                    row = (row+way) % 249
+                    move(row,b)
+                    lo = b
+                t0, x0 = t1, x1
+            begin, year = finish, year+1
+        return [Transit(body,n,at(a),at(b)) for n,a,b in found if b >= jd0 and a <= jd_of(until)]
 
 def placidus_armc(armc, lat, eps):
-    """Geometrical house calculation; no ephemeris or sidereal mode is required."""
+    """Geometrical house calculation; no ephemeris is required."""
     with _LOCK:
         return swe.houses_armc(armc,lat,eps,b'P')[0]
 

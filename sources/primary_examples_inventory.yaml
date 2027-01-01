@@ -1,0 +1,122 @@
+# Worked examples of the founder that were read, and how many of their printed results the rules reproduce.
+# conforms counts printed results that are in tests/golden_vectors.json as primary_text. differs counts printed results that do not
+# follow the rules; they are listed in tables/apparatus_criticus.yaml and are not vectors.
+schema_version: "1.0"
+source_id: SRC-KR6
+examples:
+  - {example: "48", horary_number: 48, date: "not given", locus: "pp.97-99", conforms: 14, differs: 0}
+  - {example: "74", horary_number: 74, date: "13-8-1969", locus: "pp.101, 244-245", conforms: 21, differs: 0}
+  - {example: "M21", horary_number: null, date: "21-9-1969", locus: "pp.123-125", conforms: 23, differs: 0}
+  - {example: "M13", horary_number: null, date: "13-9-1969", locus: "pp.131-132", conforms: 16, differs: 2}
+  - {example: "246", horary_number: 246, date: "24-10-1967", locus: "p.156", conforms: 5, differs: 0}
+  - {example: "29", horary_number: 29, date: "6-5-1969", locus: "pp.165-167", conforms: 29, differs: 3}
+  - {example: "63", horary_number: 63, date: "6-7-1969", locus: "pp.63, 168-169", conforms: 9, differs: 1}
+  - {example: "21", horary_number: 21, date: "30-7-1969", locus: "p.172", conforms: 3, differs: 0}
+  - {example: "114", horary_number: 114, date: "27-7-1969", locus: "pp.174-177", conforms: 8, differs: 1}
+  - {example: "114d", horary_number: 114, date: "27-7-1969", locus: "pp.174-177", conforms: 4, differs: 0}
+  - {example: "188", horary_number: 188, date: "9-7-1969", locus: "pp.177-178", conforms: 8, differs: 0}
+  - {example: "217", horary_number: 217, date: "1-12-1968", locus: "pp.181-185", conforms: 28, differs: 2}
+  - {example: "37", horary_number: 37, date: "19-4-1969", locus: "pp.185-188", conforms: 13, differs: 0}
+  - {example: "171", horary_number: 171, date: "13-8-1969", locus: "pp.188-189", conforms: 7, differs: 0}
+  - {example: "175", horary_number: 175, date: "3-8-1969", locus: "pp.192-194", conforms: 24, differs: 0}
+  - {example: "100", horary_number: 100, date: "2-7-1969", locus: "pp.202-203", conforms: 4, differs: 1}
+  - {example: "245", horary_number: 245, date: "9-9-1969", locus: "pp.207-208", conforms: 27, differs: 2}
+  - {example: "247b", horary_number: 247, date: "26-3-1969", locus: "pp.210-212", conforms: 15, differs: 0}
+  - {example: "3", horary_number: 3, date: "28-6-1969", locus: "pp.213-216", conforms: 11, differs: 1}
+  - {example: "156", horary_number: 156, date: "13-7-1969", locus: "pp.220-221", conforms: 11, differs: 0}
+  - {example: "20", horary_number: 20, date: "16-7-1969", locus: "pp.222-224", conforms: 22, differs: 0}
+  - {example: "132", horary_number: 132, date: "14-8-1969", locus: "p.225", conforms: 2, differs: 0}
+  - {example: "237", horary_number: 237, date: "15-2-1969", locus: "pp.230-233", conforms: 20, differs: 1}
+  - {example: "B1927", horary_number: null, date: "6-9-1927", locus: "p.233", conforms: 5, differs: 0}
+  - {example: "1", horary_number: 1, date: "4-8-1969", locus: "pp.250-251", conforms: 4, differs: 0}
+  - {example: "139b", horary_number: 139, date: "24-7-1969", locus: "p.260", conforms: 4, differs: 0}
+  - {example: "57", horary_number: 57, date: "7-8-1969", locus: "pp.262-263", conforms: 11, differs: 0}
+  - {example: "87", horary_number: 87, date: "17-7-1969", locus: "pp.263-265", conforms: 10, differs: 0}
+  - {example: "127", horary_number: 127, date: "10-10-1969", locus: "p.268", conforms: 5, differs: 1}
+  - {example: "203", horary_number: 203, date: "17-2-1969", locus: "pp.270-271", conforms: 18, differs: 0}
+  - {example: "47", horary_number: 47, date: "14-5-1969", locus: "pp.273-275", conforms: 11, differs: 1}
+  - {example: "109", horary_number: 109, date: "22-7-1969", locus: "pp.275-277", conforms: 23, differs: 0}
+  - {example: "71", horary_number: 71, date: "11-5-1969", locus: "p.278", conforms: 13, differs: 0}
+  - {example: "1b", horary_number: 1, date: "10-5-1969", locus: "p.282", conforms: 6, differs: 0}
+  - {example: "125", horary_number: 125, date: "10-7-1969", locus: "p.283", conforms: 8, differs: 0}
+  - {example: "5", horary_number: 5, date: "21-9-1968", locus: "p.285", conforms: 14, differs: 0}
+  - {example: "247", horary_number: 247, date: "1-7-1969", locus: "pp.287-290", conforms: 33, differs: 0}
+  - {example: "184", horary_number: 184, date: "8-8-1969", locus: "pp.292-293", conforms: 6, differs: 0}
+  - {example: "144", horary_number: 144, date: "11-10-1969", locus: "pp.294-297", conforms: 13, differs: 4}
+  - {example: "49", horary_number: 49, date: "18-2-1968", locus: "p.299", conforms: 5, differs: 0}
+  - {example: "249", horary_number: 249, date: "9-4-1969", locus: "p.308", conforms: 10, differs: 0}
+  - {example: "90", horary_number: 90, date: "12-8-1969", locus: "pp.314-317", conforms: 19, differs: 1}
+  - {example: "M09", horary_number: null, date: "9-2-1969", locus: "p.127", conforms: 5, differs: 0}
+  - {example: "047d", horary_number: 47, date: "14-5-1969", locus: "pp.273-275", conforms: 1, differs: 1}
+# 114d and 047d are Nos. 114 and 47 again, dated from the balance the page prints.
+# Read, and used only for the balance comparison of APP-010:
+not_vectors:
+  - {example: "No. 17", locus: "p.300", result: "balance 1 day from the rule"}
+  - {example: "No. 19", locus: "p.309", result: "balance 1 day from the rule"}
+  - {example: "No. 108", locus: "p.219", result: "balance 15 days from the rule"}
+  - {example: "No. 139 (31-12-1967)", locus: "p.216", result: "balance 2 days from the rule"}
+  - {example: "No. 144", locus: "p.297", result: "balance 4 days from the rule"}
+  - {example: "No. 184", locus: "p.293", result: "balance 2 days from the rule"}
+  - {example: "No. 248", locus: "p.290", result: "balance 2 days from the rule"}
+  - {example: "No. 156 (19-2-1969)", locus: "p.251", result: "balance printed 3y 2m 5d, by the rule 2y 11m 23d", note: "found in RUN-0004"}
+# Printed results of the question modules: answers, labels, lists, periods and transit arcs. role: see tests/holdout_split.yaml.
+question_results:
+  - {example: "188", horary_number: 188, topic: sell_property, base_house: 1, locus: "pp.177-178", conforms: 3, differs: 0}
+  - {example: "175", horary_number: 175, topic: children_querent, base_house: 1, locus: "pp.192-194", conforms: 1, differs: 0}
+  - {example: "175", horary_number: 175, topic: children_partner, base_house: 1, locus: "pp.192-194", conforms: 3, differs: 0}
+  - {example: "156b", horary_number: 156, topic: partnership_continues, base_house: 1, locus: "pp.251-254", conforms: 1, differs: 0}
+  - {example: "43", horary_number: 43, topic: donation, base_house: 1, locus: "p.257", conforms: 1, differs: 0}
+  - {example: "3", horary_number: 3, topic: lottery, base_house: 1, locus: "pp.213-216", conforms: 5, differs: 0}
+  - {example: "29", horary_number: 29, topic: second_marriage, base_house: 1, locus: "pp.165-167", conforms: 4, differs: 0}
+  - {example: "208", horary_number: 208, topic: imprisonment, base_house: 1, locus: "pp.311-314", conforms: 1, differs: 0}
+  - {example: "1", horary_number: 1, topic: spouse_returns, base_house: 1, locus: "pp.250-251", conforms: 3, differs: 0}
+  - {example: "249", horary_number: 249, topic: cure, base_house: 1, locus: "p.308", conforms: 1, differs: 0}
+  - {example: "147", horary_number: 147, topic: medical_examination, base_house: 1, locus: "pp.266-267", conforms: 1, differs: 0}
+  - {example: "1b", horary_number: 1, topic: politician, base_house: 1, locus: "p.282", conforms: 1, differs: 0}
+  - {example: "132", horary_number: 132, topic: recover_stolen, base_house: 1, locus: "p.225", conforms: 2, differs: 0}
+  - {example: "184", horary_number: 184, topic: seniority, base_house: 1, locus: "pp.292-293", conforms: 1, differs: 1}
+  - {example: "246", horary_number: 246, topic: short_life, base_house: 1, locus: "p.156", conforms: 2, differs: 0}
+  - {example: "9", horary_number: 9, topic: reach_home, base_house: 1, locus: "pp.135-137", conforms: 1, differs: 0}
+  - {example: "78", horary_number: 78, topic: sale_profit, base_house: 1, locus: "pp.162-164", conforms: 1, differs: 0}
+  - {example: "63", horary_number: 63, topic: negotiation_business, base_house: 1, locus: "pp.63, 168-169", conforms: 2, differs: 0}
+  - {example: "21", horary_number: 21, topic: report_true, base_house: 1, locus: "p.172", conforms: 1, differs: 0}
+  - {example: "114", horary_number: 114, topic: build_house, base_house: 9, locus: "pp.174-177", conforms: 2, differs: 0}
+  - {example: "217", horary_number: 217, topic: buy_vehicle, base_house: 1, locus: "pp.181-185", conforms: 5, differs: 0}
+  - {example: "171", horary_number: 171, topic: competitive_examination, base_house: 1, locus: "pp.188-189", conforms: 3, differs: 0}
+  - {example: "247a", horary_number: 247, topic: children_partner, base_house: 1, locus: "pp.200-201", conforms: 0, differs: 1}
+  - {example: "247a", horary_number: 247, topic: children_querent, base_house: 1, locus: "pp.200-201", conforms: 0, differs: 1}
+  - {example: "247b", horary_number: 247, topic: children_querent, base_house: 1, locus: "pp.210-212", conforms: 1, differs: 0}
+  - {example: "247b", horary_number: 247, topic: children_partner, base_house: 1, locus: "pp.210-212", conforms: 1, differs: 0}
+  - {example: "247b", horary_number: 247, topic: adopted_child_moves, base_house: 3, locus: "pp.210-212", conforms: 3, differs: 0}
+  - {example: "139a", horary_number: 139, topic: lottery, base_house: 1, locus: "pp.216-218", conforms: 1, differs: 0}
+  - {example: "139a", horary_number: 139, topic: lottery, base_house: 4, locus: "pp.216-218", conforms: 1, differs: 0}
+  - {example: "108", horary_number: 108, topic: overdraft, base_house: 1, locus: "pp.218-220", conforms: 2, differs: 0}
+  - {example: "156", horary_number: 156, topic: borrow, base_house: 1, locus: "pp.220-221", conforms: 3, differs: 0}
+  - {example: "20", horary_number: 20, topic: repay, base_house: 1, locus: "pp.222-224", conforms: 11, differs: 0}
+  - {example: "237", horary_number: 237, topic: recover_loan, base_house: 1, locus: "pp.230-233", conforms: 2, differs: 2}
+  - {example: "74", horary_number: 74, topic: marriage, base_house: 1, locus: "pp.101, 244-245", conforms: 3, differs: 0}
+  - {example: "57", horary_number: 57, topic: overseas, base_house: 1, locus: "pp.262-263", conforms: 1, differs: 1}
+  - {example: "87", horary_number: 87, topic: overseas, base_house: 1, locus: "pp.263-265", conforms: 2, differs: 2}
+  - {example: "87", horary_number: 87, topic: higher_studies, base_house: 1, locus: "pp.263-265", conforms: 1, differs: 0}
+  - {example: "127", horary_number: 127, topic: overseas, base_house: 1, locus: "p.268", conforms: 3, differs: 0}
+  - {example: "203", horary_number: 203, topic: research, base_house: 1, locus: "pp.270-271", conforms: 2, differs: 0}
+  - {example: "109", horary_number: 109, topic: reappointment, base_house: 1, locus: "pp.275-277", conforms: 8, differs: 1}
+  - {example: "71", horary_number: 71, topic: own_earnings, base_house: 1, locus: "p.278", conforms: 1, differs: 0}
+  - {example: "125", horary_number: 125, topic: promotion, base_house: 1, locus: "p.283", conforms: 3, differs: 0}
+  - {example: "125", horary_number: 125, topic: overseas, base_house: 1, locus: "p.283", conforms: 1, differs: 1}
+  - {example: "247", horary_number: 247, topic: promotion, base_house: 1, locus: "pp.287-290", conforms: 5, differs: 0}
+  - {example: "248", horary_number: 248, topic: promotion, base_house: 1, locus: "pp.290-291", conforms: 2, differs: 0}
+  - {example: "49", horary_number: 49, topic: reinstatement, base_house: 1, locus: "p.299", conforms: 1, differs: 1}
+  - {example: "17", horary_number: 17, topic: overseas, base_house: 1, locus: "pp.300-303", conforms: 6, differs: 0}
+  - {example: "69", horary_number: 69, topic: move_gains, base_house: 1, locus: "pp.303-306", conforms: 1, differs: 0}
+  - {example: "90", horary_number: 90, topic: raid, base_house: 1, locus: "pp.314-317", conforms: 4, differs: 1}
+  - {example: "47", horary_number: 47, topic: transfer, base_house: 1, locus: "pp.273-275", conforms: 5, differs: 0}
+  - {example: "72", horary_number: 72, topic: buy_article, base_house: 1, locus: "pp.161-162", conforms: 1, differs: 0}
+  - {example: "37", horary_number: 37, topic: sell_vehicle, base_house: 1, locus: "pp.185-188", conforms: 3, differs: 0}
+  - {example: "139b", horary_number: 139, topic: absent_person_returns, base_house: 9, locus: "p.260", conforms: 0, differs: 1}
+  - {example: "144", horary_number: 144, topic: change_of_job, base_house: 1, locus: "pp.294-297", conforms: 0, differs: 2}
+  - {example: "245", horary_number: 245, topic: birth_date, base_house: 1, locus: "pp.207-208", conforms: 0, differs: 1}
+  - {example: "100", horary_number: 100, topic: birth_date, base_house: 1, locus: "pp.202-203", conforms: 1, differs: 0}
+question_summary: {questions: 56, printed_results_checked: 140, conform: 124, differ: 16}
+# The balances under not_vectors are not in this count.
+summary: {worked_examples: 42, printed_results_checked: 570, conform: 548, differ: 22}

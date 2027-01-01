@@ -1,0 +1,56 @@
+manifest_version: "1.0"
+system_id: "kp-prashna"
+system_name: "Krishnamurti Paddhati numbered horary (KP Prashna)"
+primary_language: "en"                 # the founder wrote the Readers in English, with Sanskrit terms (sa-Deva in glossary.yaml)
+
+scope:
+  included_modules: ["sub_lord_tables", "rasi_bhava_core", "vimshottari_dasha", "ruling_planets", "significators", "badhaka_maraka", "topic_judgment", "event_timing"]
+  excluded: ["natal_kp", "birth_time_rectification", "sub_sub_lords", "four_step_theory", "cuspal_interlinks", "fortuna", "remedies", "prose_interpretation", "ui", "production_runtime_code"]
+
+metamodel:
+  primitive_units: "12 signs + 27 stars + 243 subs = 249 numbered rows"
+  placements: "sidereal longitudes of 9 grahas and 12 Placidus cusps"
+  cycle_engines: "Vimshottari balance, dasha, bhukti, antara"
+  computed_indices: "significator tiers a to e, node agency, ruling planets, badhaka and maraka houses, outcome of a question, joint periods"
+  relational_flags: "conjunction, aspect, retrograde, rejected, delayed, unobstructed"
+
+active_ports:
+  astronomical: true
+  calendrical: true
+  cast: true
+
+boundary_toggles:                      # only the first value is supported in this version (core_kernel.md K0.4)
+  - "ayanamsa_model: kp_reader1_year_table"
+  - "house_system: placidus_geographic"
+  - "node_model: mean"
+  - "ascendant_point: sub_commencement"
+  - "day_rollover: sunrise"
+  - "dasha_year_basis: civil_30_day_month"
+  - "rounding: half_up"
+  - "ruling_planet_roles: five | four"  # both supported; default five
+
+quantization_policy:
+  angular_unit: "arcsec"
+  rounding_mode: "half_up"
+  max_epsilon_boundary: "1 arcsec at the port; none inside the kernel"
+
+canon_candidates:
+  - "K. S. Krishnamurti, Krishnamurti Padhdhati, Reader VI: Horary Astrology"
+  - "K. S. Krishnamurti, Reader I: Casting the Horoscope"
+  - "K. S. Krishnamurti, Reader III: Predictive Stellar Astrology"
+  - "K. S. Krishnamurti (ed.), Astrology for Beginners, vols. 1 to 6"
+max_lineage_profiles: 2                # one used: ksk_reader_vi
+
+ocr_confusion_watchlist:
+  - "digits on page images: 3/5/8, 1/7, 0/6"
+  - "minutes and seconds run together: 5.33.20 / 5.53.20"
+  - "abbreviations: Mar/Mer, Sat/Sun"
+
+test_span:
+  modern_range: "1900-01-01 to 2100-12-31"
+  historical_bridge_needed: false       # the founder's table starts in 1840; earlier years are refused (K6.1)
+
+serialization:
+  canonical_scheme: "RFC8785-JCS"
+  chart_id_formula: "sha256(JCS({boundary_params, inputs, lineage_profile}))"
+  chart_id_format: "sha256:<64-lowercase-hex>"

@@ -19,3 +19,4 @@ class TestReaderVI(unittest.TestCase):
         self.assertEqual((r['sign'],r['sign_lord'],r['star_lord'],r['sub_lord']),('Gemini','Mercury','Rahu','Jupiter'))
         self.assertEqual(r['start_arcsec'],247200)
         self.assertAlmostEqual(r['start_arcsec']/3600+23+20/60,92)
+if __name__=='__main__': unittest.main()

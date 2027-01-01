@@ -1,18 +1,35 @@
 # Calculation engine
-## Inputs
-- Reference: `../_shared/rules.md`
-- Reference: `../GLOSSARY.md`
-- Reference: `../_shared/ephe/manifest.json` (initial official corpus; active release selected by active.json).
-- Working: CLI number, ISO-8601 timestamp with UTC offset, geographic coordinates and configuration.
-## Process
-1. Validate the complete Prashna request in request.py.
-2. Compute the actual Judgment Sky through ephemeris.py; corpus.py owns data identity. No other calculation module accesses native ephemeris state directly.
-3. Compute numbered cusp geometry and use divisions.py for the 249 intervals and lord chains. Shared vimshottari.py owns the proportional partition, lunar classification and periods.
-4. Compose the chart, occupancy, significators and ruling factors in engine.py; kp.py is the CLI adapter.
-## Outputs
-- Chart JSON (stdout); `python3 kp.py table` produces the 249 divisions.
-## Check
-Run `python3 -m unittest discover -s 02_verification -v` from root; verification stage records verdict.
 
-## H01–H04 revision
-request.py validates independent dasha_at and house_frame_model, optional auxiliary points. vimshottari.py selects active periods across 120-year cycles from the immutable chart Moon. ephemeris.py owns actual/numbered apparent-civil geometry and official outer planets. engine.py segregates auxiliary points and classical significators. See [revision report](../stellar-H01-H04-report.md).
+## Inputs
+- Reference: `../PLAYBOOK.md` and `../specs/` (the rules), `../tables/` (the tables)
+- Reference: `../_shared/rules.md` (what the playbook leaves to the engine)
+- Reference: `../GLOSSARY.md`
+- Reference: `../_shared/ephe/manifest.json` (initial official corpus; the active release is selected by active.json)
+- Working: number, timestamp with UTC offset, place, question and boundary choices
+
+## Process
+1. `request.py` checks the request. `conventions.py` maps old options to boundary parameters, so that the kernel can refuse them.
+2. `ephemeris.py` reads the sky, the numbered cusps and the transits. `corpus.py` owns the identity of the data. Nothing else touches the ephemeris.
+3. `engine.py` rounds those facts to whole arcseconds and packs them as pinned inputs.
+4. `kernel/` derives the chart from them. Exact arithmetic only, no ephemeris, no clock.
+
+   | File | Clauses |
+   |---|---|
+   | `contract.py`, `schema.py` | K0: checks, error codes, `chart_id`, schemas |
+   | `tables.py`, `playbook_tables.json` | T1, B1, the tables |
+   | `positions.py` | K2, K3, B2, K5.1 |
+   | `significators.py` | S1 to S5, K4, L1 |
+   | `ruling.py` | R1 to R5, K5.2 |
+   | `dasha.py` | D1, D2 |
+   | `questions.py` | Q1 to Q3 |
+   | `timing.py` | E1 to E3 |
+   | `chart.py`, `trace.py` | the order of the steps, `ChartState`, `DerivationTrace` |
+5. `reading.py` words a finished chart for `kp.py ask`. It decides nothing.
+
+`playbook_tables.json` is made from the YAML files. After a change in `tables/` or `specs/`, run `python3 _tools/build_tables.py`; never edit it by hand.
+
+## Outputs
+- `ask`: plain text. `chart`: `ChartState`. `--record DIR`: the four files of a run.
+
+## Check
+Run `python3 02_verification/conformance.py` and `python3 -m unittest discover -s 02_verification -v` from the root.

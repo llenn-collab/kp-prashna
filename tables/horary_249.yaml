@@ -1,0 +1,262 @@
+# TBL-HORARY-249: the 249 numbered sign/star/sub intervals. Language-agnostic data; no code here.
+# start_arcsec is inside the interval, end_arcsec is outside it (half-open, K2.2).
+# Every row was read on a page image of a printed copy by the founder:
+#   kr6 = Reader VI (base witness); kab = Astrology for Beginners (same author, same table).
+# Scan gaps: Reader VI pp. 89-91, 93 and 95 are missing from the scan used, so those rows rest on kab alone.
+# misprint names an entry in apparatus_criticus.yaml.
+schema_version: "1.0"
+table_id: TBL-HORARY-249
+unit: arcsec
+source_ids: {kr6: SRC-KR6, kab: SRC-KAB}
+rule_ref: [K2.1, K2.2, T1.1]
+confidence: VERIFIED_PRIMARY   # applies to every row
+rows:
+  - {number: 1, start_arcsec: 0, end_arcsec: 2800, sign: aries, sign_lord: mars, star: ashwini, star_lord: ketu, sub_lord: ketu, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 2, start_arcsec: 2800, end_arcsec: 10800, sign: aries, sign_lord: mars, star: ashwini, star_lord: ketu, sub_lord: venus, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 3, start_arcsec: 10800, end_arcsec: 13200, sign: aries, sign_lord: mars, star: ashwini, star_lord: ketu, sub_lord: sun, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 4, start_arcsec: 13200, end_arcsec: 17200, sign: aries, sign_lord: mars, star: ashwini, star_lord: ketu, sub_lord: moon, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 5, start_arcsec: 17200, end_arcsec: 20000, sign: aries, sign_lord: mars, star: ashwini, star_lord: ketu, sub_lord: mars, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 6, start_arcsec: 20000, end_arcsec: 27200, sign: aries, sign_lord: mars, star: ashwini, star_lord: ketu, sub_lord: rahu, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 7, start_arcsec: 27200, end_arcsec: 33600, sign: aries, sign_lord: mars, star: ashwini, star_lord: ketu, sub_lord: jupiter, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 8, start_arcsec: 33600, end_arcsec: 41200, sign: aries, sign_lord: mars, star: ashwini, star_lord: ketu, sub_lord: saturn, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 9, start_arcsec: 41200, end_arcsec: 48000, sign: aries, sign_lord: mars, star: ashwini, star_lord: ketu, sub_lord: mercury, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 10, start_arcsec: 48000, end_arcsec: 56000, sign: aries, sign_lord: mars, star: bharani, star_lord: venus, sub_lord: venus, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 11, start_arcsec: 56000, end_arcsec: 58400, sign: aries, sign_lord: mars, star: bharani, star_lord: venus, sub_lord: sun, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 12, start_arcsec: 58400, end_arcsec: 62400, sign: aries, sign_lord: mars, star: bharani, star_lord: venus, sub_lord: moon, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 13, start_arcsec: 62400, end_arcsec: 65200, sign: aries, sign_lord: mars, star: bharani, star_lord: venus, sub_lord: mars, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 14, start_arcsec: 65200, end_arcsec: 72400, sign: aries, sign_lord: mars, star: bharani, star_lord: venus, sub_lord: rahu, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 15, start_arcsec: 72400, end_arcsec: 78800, sign: aries, sign_lord: mars, star: bharani, star_lord: venus, sub_lord: jupiter, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 16, start_arcsec: 78800, end_arcsec: 86400, sign: aries, sign_lord: mars, star: bharani, star_lord: venus, sub_lord: saturn, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 17, start_arcsec: 86400, end_arcsec: 93200, sign: aries, sign_lord: mars, star: bharani, star_lord: venus, sub_lord: mercury, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 18, start_arcsec: 93200, end_arcsec: 96000, sign: aries, sign_lord: mars, star: bharani, star_lord: venus, sub_lord: ketu, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 19, start_arcsec: 96000, end_arcsec: 98400, sign: aries, sign_lord: mars, star: krittika, star_lord: sun, sub_lord: sun, locus: {kab: p.640}, evidence_tier: 2}
+  - {number: 20, start_arcsec: 98400, end_arcsec: 102400, sign: aries, sign_lord: mars, star: krittika, star_lord: sun, sub_lord: moon, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 21, start_arcsec: 102400, end_arcsec: 105200, sign: aries, sign_lord: mars, star: krittika, star_lord: sun, sub_lord: mars, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 22, start_arcsec: 105200, end_arcsec: 108000, sign: aries, sign_lord: mars, star: krittika, star_lord: sun, sub_lord: rahu, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 23, start_arcsec: 108000, end_arcsec: 112400, sign: taurus, sign_lord: venus, star: krittika, star_lord: sun, sub_lord: rahu, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 24, start_arcsec: 112400, end_arcsec: 118800, sign: taurus, sign_lord: venus, star: krittika, star_lord: sun, sub_lord: jupiter, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 25, start_arcsec: 118800, end_arcsec: 126400, sign: taurus, sign_lord: venus, star: krittika, star_lord: sun, sub_lord: saturn, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 26, start_arcsec: 126400, end_arcsec: 133200, sign: taurus, sign_lord: venus, star: krittika, star_lord: sun, sub_lord: mercury, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 27, start_arcsec: 133200, end_arcsec: 136000, sign: taurus, sign_lord: venus, star: krittika, star_lord: sun, sub_lord: ketu, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 28, start_arcsec: 136000, end_arcsec: 144000, sign: taurus, sign_lord: venus, star: krittika, star_lord: sun, sub_lord: venus, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 29, start_arcsec: 144000, end_arcsec: 148000, sign: taurus, sign_lord: venus, star: rohini, star_lord: moon, sub_lord: moon, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 30, start_arcsec: 148000, end_arcsec: 150800, sign: taurus, sign_lord: venus, star: rohini, star_lord: moon, sub_lord: mars, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 31, start_arcsec: 150800, end_arcsec: 158000, sign: taurus, sign_lord: venus, star: rohini, star_lord: moon, sub_lord: rahu, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 32, start_arcsec: 158000, end_arcsec: 164400, sign: taurus, sign_lord: venus, star: rohini, star_lord: moon, sub_lord: jupiter, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 33, start_arcsec: 164400, end_arcsec: 172000, sign: taurus, sign_lord: venus, star: rohini, star_lord: moon, sub_lord: saturn, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 34, start_arcsec: 172000, end_arcsec: 178800, sign: taurus, sign_lord: venus, star: rohini, star_lord: moon, sub_lord: mercury, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 35, start_arcsec: 178800, end_arcsec: 181600, sign: taurus, sign_lord: venus, star: rohini, star_lord: moon, sub_lord: ketu, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 36, start_arcsec: 181600, end_arcsec: 189600, sign: taurus, sign_lord: venus, star: rohini, star_lord: moon, sub_lord: venus, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 37, start_arcsec: 189600, end_arcsec: 192000, sign: taurus, sign_lord: venus, star: rohini, star_lord: moon, sub_lord: sun, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 38, start_arcsec: 192000, end_arcsec: 194800, sign: taurus, sign_lord: venus, star: mrigashira, star_lord: mars, sub_lord: mars, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 39, start_arcsec: 194800, end_arcsec: 202000, sign: taurus, sign_lord: venus, star: mrigashira, star_lord: mars, sub_lord: rahu, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 40, start_arcsec: 202000, end_arcsec: 208400, sign: taurus, sign_lord: venus, star: mrigashira, star_lord: mars, sub_lord: jupiter, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 41, start_arcsec: 208400, end_arcsec: 216000, sign: taurus, sign_lord: venus, star: mrigashira, star_lord: mars, sub_lord: saturn, locus: {kab: p.641}, evidence_tier: 2}
+  - {number: 42, start_arcsec: 216000, end_arcsec: 222800, sign: gemini, sign_lord: mercury, star: mrigashira, star_lord: mars, sub_lord: mercury, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 43, start_arcsec: 222800, end_arcsec: 225600, sign: gemini, sign_lord: mercury, star: mrigashira, star_lord: mars, sub_lord: ketu, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 44, start_arcsec: 225600, end_arcsec: 233600, sign: gemini, sign_lord: mercury, star: mrigashira, star_lord: mars, sub_lord: venus, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 45, start_arcsec: 233600, end_arcsec: 236000, sign: gemini, sign_lord: mercury, star: mrigashira, star_lord: mars, sub_lord: sun, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 46, start_arcsec: 236000, end_arcsec: 240000, sign: gemini, sign_lord: mercury, star: mrigashira, star_lord: mars, sub_lord: moon, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 47, start_arcsec: 240000, end_arcsec: 247200, sign: gemini, sign_lord: mercury, star: ardra, star_lord: rahu, sub_lord: rahu, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 48, start_arcsec: 247200, end_arcsec: 253600, sign: gemini, sign_lord: mercury, star: ardra, star_lord: rahu, sub_lord: jupiter, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 49, start_arcsec: 253600, end_arcsec: 261200, sign: gemini, sign_lord: mercury, star: ardra, star_lord: rahu, sub_lord: saturn, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 50, start_arcsec: 261200, end_arcsec: 268000, sign: gemini, sign_lord: mercury, star: ardra, star_lord: rahu, sub_lord: mercury, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 51, start_arcsec: 268000, end_arcsec: 270800, sign: gemini, sign_lord: mercury, star: ardra, star_lord: rahu, sub_lord: ketu, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 52, start_arcsec: 270800, end_arcsec: 278800, sign: gemini, sign_lord: mercury, star: ardra, star_lord: rahu, sub_lord: venus, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 53, start_arcsec: 278800, end_arcsec: 281200, sign: gemini, sign_lord: mercury, star: ardra, star_lord: rahu, sub_lord: sun, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 54, start_arcsec: 281200, end_arcsec: 285200, sign: gemini, sign_lord: mercury, star: ardra, star_lord: rahu, sub_lord: moon, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 55, start_arcsec: 285200, end_arcsec: 288000, sign: gemini, sign_lord: mercury, star: ardra, star_lord: rahu, sub_lord: mars, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 56, start_arcsec: 288000, end_arcsec: 294400, sign: gemini, sign_lord: mercury, star: punarvasu, star_lord: jupiter, sub_lord: jupiter, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 57, start_arcsec: 294400, end_arcsec: 302000, sign: gemini, sign_lord: mercury, star: punarvasu, star_lord: jupiter, sub_lord: saturn, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 58, start_arcsec: 302000, end_arcsec: 308800, sign: gemini, sign_lord: mercury, star: punarvasu, star_lord: jupiter, sub_lord: mercury, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 59, start_arcsec: 308800, end_arcsec: 311600, sign: gemini, sign_lord: mercury, star: punarvasu, star_lord: jupiter, sub_lord: ketu, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 60, start_arcsec: 311600, end_arcsec: 319600, sign: gemini, sign_lord: mercury, star: punarvasu, star_lord: jupiter, sub_lord: venus, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 61, start_arcsec: 319600, end_arcsec: 322000, sign: gemini, sign_lord: mercury, star: punarvasu, star_lord: jupiter, sub_lord: sun, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 62, start_arcsec: 322000, end_arcsec: 324000, sign: gemini, sign_lord: mercury, star: punarvasu, star_lord: jupiter, sub_lord: moon, locus: {kab: p.642}, evidence_tier: 2}
+  - {number: 63, start_arcsec: 324000, end_arcsec: 326000, sign: cancer, sign_lord: moon, star: punarvasu, star_lord: jupiter, sub_lord: moon, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 64, start_arcsec: 326000, end_arcsec: 328800, sign: cancer, sign_lord: moon, star: punarvasu, star_lord: jupiter, sub_lord: mars, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 65, start_arcsec: 328800, end_arcsec: 336000, sign: cancer, sign_lord: moon, star: punarvasu, star_lord: jupiter, sub_lord: rahu, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 66, start_arcsec: 336000, end_arcsec: 343600, sign: cancer, sign_lord: moon, star: pushya, star_lord: saturn, sub_lord: saturn, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 67, start_arcsec: 343600, end_arcsec: 350400, sign: cancer, sign_lord: moon, star: pushya, star_lord: saturn, sub_lord: mercury, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 68, start_arcsec: 350400, end_arcsec: 353200, sign: cancer, sign_lord: moon, star: pushya, star_lord: saturn, sub_lord: ketu, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 69, start_arcsec: 353200, end_arcsec: 361200, sign: cancer, sign_lord: moon, star: pushya, star_lord: saturn, sub_lord: venus, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 70, start_arcsec: 361200, end_arcsec: 363600, sign: cancer, sign_lord: moon, star: pushya, star_lord: saturn, sub_lord: sun, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 71, start_arcsec: 363600, end_arcsec: 367600, sign: cancer, sign_lord: moon, star: pushya, star_lord: saturn, sub_lord: moon, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 72, start_arcsec: 367600, end_arcsec: 370400, sign: cancer, sign_lord: moon, star: pushya, star_lord: saturn, sub_lord: mars, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 73, start_arcsec: 370400, end_arcsec: 377600, sign: cancer, sign_lord: moon, star: pushya, star_lord: saturn, sub_lord: rahu, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 74, start_arcsec: 377600, end_arcsec: 384000, sign: cancer, sign_lord: moon, star: pushya, star_lord: saturn, sub_lord: jupiter, locus: {kab: p.643}, evidence_tier: 2}
+  - {number: 75, start_arcsec: 384000, end_arcsec: 390800, sign: cancer, sign_lord: moon, star: ashlesha, star_lord: mercury, sub_lord: mercury, locus: {kr6: p.92, kab: p.643}, evidence_tier: 1}
+  - {number: 76, start_arcsec: 390800, end_arcsec: 393600, sign: cancer, sign_lord: moon, star: ashlesha, star_lord: mercury, sub_lord: ketu, locus: {kr6: p.92, kab: p.643}, evidence_tier: 1}
+  - {number: 77, start_arcsec: 393600, end_arcsec: 401600, sign: cancer, sign_lord: moon, star: ashlesha, star_lord: mercury, sub_lord: venus, locus: {kr6: p.92, kab: p.643}, evidence_tier: 1}
+  - {number: 78, start_arcsec: 401600, end_arcsec: 404000, sign: cancer, sign_lord: moon, star: ashlesha, star_lord: mercury, sub_lord: sun, locus: {kr6: p.92, kab: p.643}, evidence_tier: 1}
+  - {number: 79, start_arcsec: 404000, end_arcsec: 408000, sign: cancer, sign_lord: moon, star: ashlesha, star_lord: mercury, sub_lord: moon, locus: {kr6: p.92, kab: p.643}, evidence_tier: 1}
+  - {number: 80, start_arcsec: 408000, end_arcsec: 410800, sign: cancer, sign_lord: moon, star: ashlesha, star_lord: mercury, sub_lord: mars, locus: {kr6: p.92, kab: p.643}, evidence_tier: 1}
+  - {number: 81, start_arcsec: 410800, end_arcsec: 418000, sign: cancer, sign_lord: moon, star: ashlesha, star_lord: mercury, sub_lord: rahu, locus: {kr6: p.92, kab: p.643}, evidence_tier: 1}
+  - {number: 82, start_arcsec: 418000, end_arcsec: 424400, sign: cancer, sign_lord: moon, star: ashlesha, star_lord: mercury, sub_lord: jupiter, locus: {kr6: p.92, kab: p.643}, evidence_tier: 1, misprint: APP-002}
+  - {number: 83, start_arcsec: 424400, end_arcsec: 432000, sign: cancer, sign_lord: moon, star: ashlesha, star_lord: mercury, sub_lord: saturn, locus: {kr6: p.92, kab: p.643}, evidence_tier: 1}
+  - {number: 84, start_arcsec: 432000, end_arcsec: 434800, sign: leo, sign_lord: sun, star: magha, star_lord: ketu, sub_lord: ketu, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 85, start_arcsec: 434800, end_arcsec: 442800, sign: leo, sign_lord: sun, star: magha, star_lord: ketu, sub_lord: venus, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 86, start_arcsec: 442800, end_arcsec: 445200, sign: leo, sign_lord: sun, star: magha, star_lord: ketu, sub_lord: sun, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 87, start_arcsec: 445200, end_arcsec: 449200, sign: leo, sign_lord: sun, star: magha, star_lord: ketu, sub_lord: moon, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 88, start_arcsec: 449200, end_arcsec: 452000, sign: leo, sign_lord: sun, star: magha, star_lord: ketu, sub_lord: mars, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 89, start_arcsec: 452000, end_arcsec: 459200, sign: leo, sign_lord: sun, star: magha, star_lord: ketu, sub_lord: rahu, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 90, start_arcsec: 459200, end_arcsec: 465600, sign: leo, sign_lord: sun, star: magha, star_lord: ketu, sub_lord: jupiter, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 91, start_arcsec: 465600, end_arcsec: 473200, sign: leo, sign_lord: sun, star: magha, star_lord: ketu, sub_lord: saturn, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 92, start_arcsec: 473200, end_arcsec: 480000, sign: leo, sign_lord: sun, star: magha, star_lord: ketu, sub_lord: mercury, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 93, start_arcsec: 480000, end_arcsec: 488000, sign: leo, sign_lord: sun, star: purva_phalguni, star_lord: venus, sub_lord: venus, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 94, start_arcsec: 488000, end_arcsec: 490400, sign: leo, sign_lord: sun, star: purva_phalguni, star_lord: venus, sub_lord: sun, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1, misprint: APP-002}
+  - {number: 95, start_arcsec: 490400, end_arcsec: 494400, sign: leo, sign_lord: sun, star: purva_phalguni, star_lord: venus, sub_lord: moon, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 96, start_arcsec: 494400, end_arcsec: 497200, sign: leo, sign_lord: sun, star: purva_phalguni, star_lord: venus, sub_lord: mars, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 97, start_arcsec: 497200, end_arcsec: 504400, sign: leo, sign_lord: sun, star: purva_phalguni, star_lord: venus, sub_lord: rahu, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 98, start_arcsec: 504400, end_arcsec: 510800, sign: leo, sign_lord: sun, star: purva_phalguni, star_lord: venus, sub_lord: jupiter, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 99, start_arcsec: 510800, end_arcsec: 518400, sign: leo, sign_lord: sun, star: purva_phalguni, star_lord: venus, sub_lord: saturn, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 100, start_arcsec: 518400, end_arcsec: 525200, sign: leo, sign_lord: sun, star: purva_phalguni, star_lord: venus, sub_lord: mercury, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 101, start_arcsec: 525200, end_arcsec: 528000, sign: leo, sign_lord: sun, star: purva_phalguni, star_lord: venus, sub_lord: ketu, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 102, start_arcsec: 528000, end_arcsec: 530400, sign: leo, sign_lord: sun, star: uttara_phalguni, star_lord: sun, sub_lord: sun, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 103, start_arcsec: 530400, end_arcsec: 534400, sign: leo, sign_lord: sun, star: uttara_phalguni, star_lord: sun, sub_lord: moon, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 104, start_arcsec: 534400, end_arcsec: 537200, sign: leo, sign_lord: sun, star: uttara_phalguni, star_lord: sun, sub_lord: mars, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 105, start_arcsec: 537200, end_arcsec: 540000, sign: leo, sign_lord: sun, star: uttara_phalguni, star_lord: sun, sub_lord: rahu, locus: {kr6: p.92, kab: p.644}, evidence_tier: 1}
+  - {number: 106, start_arcsec: 540000, end_arcsec: 544400, sign: virgo, sign_lord: mercury, star: uttara_phalguni, star_lord: sun, sub_lord: rahu, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 107, start_arcsec: 544400, end_arcsec: 550800, sign: virgo, sign_lord: mercury, star: uttara_phalguni, star_lord: sun, sub_lord: jupiter, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 108, start_arcsec: 550800, end_arcsec: 558400, sign: virgo, sign_lord: mercury, star: uttara_phalguni, star_lord: sun, sub_lord: saturn, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 109, start_arcsec: 558400, end_arcsec: 565200, sign: virgo, sign_lord: mercury, star: uttara_phalguni, star_lord: sun, sub_lord: mercury, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 110, start_arcsec: 565200, end_arcsec: 568000, sign: virgo, sign_lord: mercury, star: uttara_phalguni, star_lord: sun, sub_lord: ketu, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 111, start_arcsec: 568000, end_arcsec: 576000, sign: virgo, sign_lord: mercury, star: uttara_phalguni, star_lord: sun, sub_lord: venus, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 112, start_arcsec: 576000, end_arcsec: 580000, sign: virgo, sign_lord: mercury, star: hasta, star_lord: moon, sub_lord: moon, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 113, start_arcsec: 580000, end_arcsec: 582800, sign: virgo, sign_lord: mercury, star: hasta, star_lord: moon, sub_lord: mars, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 114, start_arcsec: 582800, end_arcsec: 590000, sign: virgo, sign_lord: mercury, star: hasta, star_lord: moon, sub_lord: rahu, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 115, start_arcsec: 590000, end_arcsec: 596400, sign: virgo, sign_lord: mercury, star: hasta, star_lord: moon, sub_lord: jupiter, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 116, start_arcsec: 596400, end_arcsec: 604000, sign: virgo, sign_lord: mercury, star: hasta, star_lord: moon, sub_lord: saturn, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 117, start_arcsec: 604000, end_arcsec: 610800, sign: virgo, sign_lord: mercury, star: hasta, star_lord: moon, sub_lord: mercury, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 118, start_arcsec: 610800, end_arcsec: 613600, sign: virgo, sign_lord: mercury, star: hasta, star_lord: moon, sub_lord: ketu, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 119, start_arcsec: 613600, end_arcsec: 621600, sign: virgo, sign_lord: mercury, star: hasta, star_lord: moon, sub_lord: venus, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 120, start_arcsec: 621600, end_arcsec: 624000, sign: virgo, sign_lord: mercury, star: hasta, star_lord: moon, sub_lord: sun, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 121, start_arcsec: 624000, end_arcsec: 626800, sign: virgo, sign_lord: mercury, star: chitra, star_lord: mars, sub_lord: mars, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 122, start_arcsec: 626800, end_arcsec: 634000, sign: virgo, sign_lord: mercury, star: chitra, star_lord: mars, sub_lord: rahu, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 123, start_arcsec: 634000, end_arcsec: 640400, sign: virgo, sign_lord: mercury, star: chitra, star_lord: mars, sub_lord: jupiter, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 124, start_arcsec: 640400, end_arcsec: 648000, sign: virgo, sign_lord: mercury, star: chitra, star_lord: mars, sub_lord: saturn, locus: {kab: p.645}, evidence_tier: 2}
+  - {number: 125, start_arcsec: 648000, end_arcsec: 654800, sign: libra, sign_lord: venus, star: chitra, star_lord: mars, sub_lord: mercury, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 126, start_arcsec: 654800, end_arcsec: 657600, sign: libra, sign_lord: venus, star: chitra, star_lord: mars, sub_lord: ketu, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 127, start_arcsec: 657600, end_arcsec: 665600, sign: libra, sign_lord: venus, star: chitra, star_lord: mars, sub_lord: venus, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 128, start_arcsec: 665600, end_arcsec: 668000, sign: libra, sign_lord: venus, star: chitra, star_lord: mars, sub_lord: sun, locus: {kab: p.646}, evidence_tier: 2, misprint: APP-002}
+  - {number: 129, start_arcsec: 668000, end_arcsec: 672000, sign: libra, sign_lord: venus, star: chitra, star_lord: mars, sub_lord: moon, locus: {kab: p.646}, evidence_tier: 2, misprint: APP-002}
+  - {number: 130, start_arcsec: 672000, end_arcsec: 679200, sign: libra, sign_lord: venus, star: swati, star_lord: rahu, sub_lord: rahu, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 131, start_arcsec: 679200, end_arcsec: 685600, sign: libra, sign_lord: venus, star: swati, star_lord: rahu, sub_lord: jupiter, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 132, start_arcsec: 685600, end_arcsec: 693200, sign: libra, sign_lord: venus, star: swati, star_lord: rahu, sub_lord: saturn, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 133, start_arcsec: 693200, end_arcsec: 700000, sign: libra, sign_lord: venus, star: swati, star_lord: rahu, sub_lord: mercury, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 134, start_arcsec: 700000, end_arcsec: 702800, sign: libra, sign_lord: venus, star: swati, star_lord: rahu, sub_lord: ketu, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 135, start_arcsec: 702800, end_arcsec: 710800, sign: libra, sign_lord: venus, star: swati, star_lord: rahu, sub_lord: venus, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 136, start_arcsec: 710800, end_arcsec: 713200, sign: libra, sign_lord: venus, star: swati, star_lord: rahu, sub_lord: sun, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 137, start_arcsec: 713200, end_arcsec: 717200, sign: libra, sign_lord: venus, star: swati, star_lord: rahu, sub_lord: moon, locus: {kab: p.646}, evidence_tier: 2}
+  - {number: 138, start_arcsec: 717200, end_arcsec: 720000, sign: libra, sign_lord: venus, star: swati, star_lord: rahu, sub_lord: mars, locus: {kr6: p.94, kab: p.646}, evidence_tier: 1}
+  - {number: 139, start_arcsec: 720000, end_arcsec: 726400, sign: libra, sign_lord: venus, star: vishakha, star_lord: jupiter, sub_lord: jupiter, locus: {kr6: p.94, kab: p.646}, evidence_tier: 1, misprint: APP-002}
+  - {number: 140, start_arcsec: 726400, end_arcsec: 734000, sign: libra, sign_lord: venus, star: vishakha, star_lord: jupiter, sub_lord: saturn, locus: {kr6: p.94, kab: p.646}, evidence_tier: 1}
+  - {number: 141, start_arcsec: 734000, end_arcsec: 740800, sign: libra, sign_lord: venus, star: vishakha, star_lord: jupiter, sub_lord: mercury, locus: {kr6: p.94, kab: p.646}, evidence_tier: 1}
+  - {number: 142, start_arcsec: 740800, end_arcsec: 743600, sign: libra, sign_lord: venus, star: vishakha, star_lord: jupiter, sub_lord: ketu, locus: {kr6: p.94, kab: p.646}, evidence_tier: 1}
+  - {number: 143, start_arcsec: 743600, end_arcsec: 751600, sign: libra, sign_lord: venus, star: vishakha, star_lord: jupiter, sub_lord: venus, locus: {kr6: p.94, kab: p.646}, evidence_tier: 1}
+  - {number: 144, start_arcsec: 751600, end_arcsec: 754000, sign: libra, sign_lord: venus, star: vishakha, star_lord: jupiter, sub_lord: sun, locus: {kr6: p.94, kab: p.646}, evidence_tier: 1}
+  - {number: 145, start_arcsec: 754000, end_arcsec: 756000, sign: libra, sign_lord: venus, star: vishakha, star_lord: jupiter, sub_lord: moon, locus: {kr6: p.94, kab: p.646}, evidence_tier: 1}
+  - {number: 146, start_arcsec: 756000, end_arcsec: 758000, sign: scorpio, sign_lord: mars, star: vishakha, star_lord: jupiter, sub_lord: moon, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 147, start_arcsec: 758000, end_arcsec: 760800, sign: scorpio, sign_lord: mars, star: vishakha, star_lord: jupiter, sub_lord: mars, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 148, start_arcsec: 760800, end_arcsec: 768000, sign: scorpio, sign_lord: mars, star: vishakha, star_lord: jupiter, sub_lord: rahu, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 149, start_arcsec: 768000, end_arcsec: 775600, sign: scorpio, sign_lord: mars, star: anuradha, star_lord: saturn, sub_lord: saturn, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 150, start_arcsec: 775600, end_arcsec: 782400, sign: scorpio, sign_lord: mars, star: anuradha, star_lord: saturn, sub_lord: mercury, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 151, start_arcsec: 782400, end_arcsec: 785200, sign: scorpio, sign_lord: mars, star: anuradha, star_lord: saturn, sub_lord: ketu, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 152, start_arcsec: 785200, end_arcsec: 793200, sign: scorpio, sign_lord: mars, star: anuradha, star_lord: saturn, sub_lord: venus, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1, misprint: APP-002}
+  - {number: 153, start_arcsec: 793200, end_arcsec: 795600, sign: scorpio, sign_lord: mars, star: anuradha, star_lord: saturn, sub_lord: sun, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 154, start_arcsec: 795600, end_arcsec: 799600, sign: scorpio, sign_lord: mars, star: anuradha, star_lord: saturn, sub_lord: moon, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1, misprint: APP-002}
+  - {number: 155, start_arcsec: 799600, end_arcsec: 802400, sign: scorpio, sign_lord: mars, star: anuradha, star_lord: saturn, sub_lord: mars, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 156, start_arcsec: 802400, end_arcsec: 809600, sign: scorpio, sign_lord: mars, star: anuradha, star_lord: saturn, sub_lord: rahu, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 157, start_arcsec: 809600, end_arcsec: 816000, sign: scorpio, sign_lord: mars, star: anuradha, star_lord: saturn, sub_lord: jupiter, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 158, start_arcsec: 816000, end_arcsec: 822800, sign: scorpio, sign_lord: mars, star: jyeshtha, star_lord: mercury, sub_lord: mercury, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 159, start_arcsec: 822800, end_arcsec: 825600, sign: scorpio, sign_lord: mars, star: jyeshtha, star_lord: mercury, sub_lord: ketu, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 160, start_arcsec: 825600, end_arcsec: 833600, sign: scorpio, sign_lord: mars, star: jyeshtha, star_lord: mercury, sub_lord: venus, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 161, start_arcsec: 833600, end_arcsec: 836000, sign: scorpio, sign_lord: mars, star: jyeshtha, star_lord: mercury, sub_lord: sun, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 162, start_arcsec: 836000, end_arcsec: 840000, sign: scorpio, sign_lord: mars, star: jyeshtha, star_lord: mercury, sub_lord: moon, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 163, start_arcsec: 840000, end_arcsec: 842800, sign: scorpio, sign_lord: mars, star: jyeshtha, star_lord: mercury, sub_lord: mars, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 164, start_arcsec: 842800, end_arcsec: 850000, sign: scorpio, sign_lord: mars, star: jyeshtha, star_lord: mercury, sub_lord: rahu, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 165, start_arcsec: 850000, end_arcsec: 856400, sign: scorpio, sign_lord: mars, star: jyeshtha, star_lord: mercury, sub_lord: jupiter, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 166, start_arcsec: 856400, end_arcsec: 864000, sign: scorpio, sign_lord: mars, star: jyeshtha, star_lord: mercury, sub_lord: saturn, locus: {kr6: p.94, kab: p.647}, evidence_tier: 1}
+  - {number: 167, start_arcsec: 864000, end_arcsec: 866800, sign: sagittarius, sign_lord: jupiter, star: mula, star_lord: ketu, sub_lord: ketu, locus: {kr6: p.94, kab: p.648}, evidence_tier: 1}
+  - {number: 168, start_arcsec: 866800, end_arcsec: 874800, sign: sagittarius, sign_lord: jupiter, star: mula, star_lord: ketu, sub_lord: venus, locus: {kr6: p.94, kab: p.648}, evidence_tier: 1}
+  - {number: 169, start_arcsec: 874800, end_arcsec: 877200, sign: sagittarius, sign_lord: jupiter, star: mula, star_lord: ketu, sub_lord: sun, locus: {kr6: p.94, kab: p.648}, evidence_tier: 1}
+  - {number: 170, start_arcsec: 877200, end_arcsec: 881200, sign: sagittarius, sign_lord: jupiter, star: mula, star_lord: ketu, sub_lord: moon, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 171, start_arcsec: 881200, end_arcsec: 884000, sign: sagittarius, sign_lord: jupiter, star: mula, star_lord: ketu, sub_lord: mars, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 172, start_arcsec: 884000, end_arcsec: 891200, sign: sagittarius, sign_lord: jupiter, star: mula, star_lord: ketu, sub_lord: rahu, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 173, start_arcsec: 891200, end_arcsec: 897600, sign: sagittarius, sign_lord: jupiter, star: mula, star_lord: ketu, sub_lord: jupiter, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 174, start_arcsec: 897600, end_arcsec: 905200, sign: sagittarius, sign_lord: jupiter, star: mula, star_lord: ketu, sub_lord: saturn, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 175, start_arcsec: 905200, end_arcsec: 912000, sign: sagittarius, sign_lord: jupiter, star: mula, star_lord: ketu, sub_lord: mercury, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 176, start_arcsec: 912000, end_arcsec: 920000, sign: sagittarius, sign_lord: jupiter, star: purva_ashadha, star_lord: venus, sub_lord: venus, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 177, start_arcsec: 920000, end_arcsec: 922400, sign: sagittarius, sign_lord: jupiter, star: purva_ashadha, star_lord: venus, sub_lord: sun, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 178, start_arcsec: 922400, end_arcsec: 926400, sign: sagittarius, sign_lord: jupiter, star: purva_ashadha, star_lord: venus, sub_lord: moon, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 179, start_arcsec: 926400, end_arcsec: 929200, sign: sagittarius, sign_lord: jupiter, star: purva_ashadha, star_lord: venus, sub_lord: mars, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 180, start_arcsec: 929200, end_arcsec: 936400, sign: sagittarius, sign_lord: jupiter, star: purva_ashadha, star_lord: venus, sub_lord: rahu, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 181, start_arcsec: 936400, end_arcsec: 942800, sign: sagittarius, sign_lord: jupiter, star: purva_ashadha, star_lord: venus, sub_lord: jupiter, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 182, start_arcsec: 942800, end_arcsec: 950400, sign: sagittarius, sign_lord: jupiter, star: purva_ashadha, star_lord: venus, sub_lord: saturn, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 183, start_arcsec: 950400, end_arcsec: 957200, sign: sagittarius, sign_lord: jupiter, star: purva_ashadha, star_lord: venus, sub_lord: mercury, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 184, start_arcsec: 957200, end_arcsec: 960000, sign: sagittarius, sign_lord: jupiter, star: purva_ashadha, star_lord: venus, sub_lord: ketu, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 185, start_arcsec: 960000, end_arcsec: 962400, sign: sagittarius, sign_lord: jupiter, star: uttara_ashadha, star_lord: sun, sub_lord: sun, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 186, start_arcsec: 962400, end_arcsec: 966400, sign: sagittarius, sign_lord: jupiter, star: uttara_ashadha, star_lord: sun, sub_lord: moon, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 187, start_arcsec: 966400, end_arcsec: 969200, sign: sagittarius, sign_lord: jupiter, star: uttara_ashadha, star_lord: sun, sub_lord: mars, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 188, start_arcsec: 969200, end_arcsec: 972000, sign: sagittarius, sign_lord: jupiter, star: uttara_ashadha, star_lord: sun, sub_lord: rahu, locus: {kab: p.648}, evidence_tier: 2}
+  - {number: 189, start_arcsec: 972000, end_arcsec: 976400, sign: capricorn, sign_lord: saturn, star: uttara_ashadha, star_lord: sun, sub_lord: rahu, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 190, start_arcsec: 976400, end_arcsec: 982800, sign: capricorn, sign_lord: saturn, star: uttara_ashadha, star_lord: sun, sub_lord: jupiter, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 191, start_arcsec: 982800, end_arcsec: 990400, sign: capricorn, sign_lord: saturn, star: uttara_ashadha, star_lord: sun, sub_lord: saturn, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 192, start_arcsec: 990400, end_arcsec: 997200, sign: capricorn, sign_lord: saturn, star: uttara_ashadha, star_lord: sun, sub_lord: mercury, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 193, start_arcsec: 997200, end_arcsec: 1000000, sign: capricorn, sign_lord: saturn, star: uttara_ashadha, star_lord: sun, sub_lord: ketu, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 194, start_arcsec: 1000000, end_arcsec: 1008000, sign: capricorn, sign_lord: saturn, star: uttara_ashadha, star_lord: sun, sub_lord: venus, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 195, start_arcsec: 1008000, end_arcsec: 1012000, sign: capricorn, sign_lord: saturn, star: shravana, star_lord: moon, sub_lord: moon, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 196, start_arcsec: 1012000, end_arcsec: 1014800, sign: capricorn, sign_lord: saturn, star: shravana, star_lord: moon, sub_lord: mars, locus: {kab: p.649}, evidence_tier: 2, misprint: APP-002}
+  - {number: 197, start_arcsec: 1014800, end_arcsec: 1022000, sign: capricorn, sign_lord: saturn, star: shravana, star_lord: moon, sub_lord: rahu, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 198, start_arcsec: 1022000, end_arcsec: 1028400, sign: capricorn, sign_lord: saturn, star: shravana, star_lord: moon, sub_lord: jupiter, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 199, start_arcsec: 1028400, end_arcsec: 1036000, sign: capricorn, sign_lord: saturn, star: shravana, star_lord: moon, sub_lord: saturn, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 200, start_arcsec: 1036000, end_arcsec: 1042800, sign: capricorn, sign_lord: saturn, star: shravana, star_lord: moon, sub_lord: mercury, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 201, start_arcsec: 1042800, end_arcsec: 1045600, sign: capricorn, sign_lord: saturn, star: shravana, star_lord: moon, sub_lord: ketu, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 202, start_arcsec: 1045600, end_arcsec: 1053600, sign: capricorn, sign_lord: saturn, star: shravana, star_lord: moon, sub_lord: venus, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 203, start_arcsec: 1053600, end_arcsec: 1056000, sign: capricorn, sign_lord: saturn, star: shravana, star_lord: moon, sub_lord: sun, locus: {kab: p.649}, evidence_tier: 2}
+  - {number: 204, start_arcsec: 1056000, end_arcsec: 1058800, sign: capricorn, sign_lord: saturn, star: dhanishta, star_lord: mars, sub_lord: mars, locus: {kr6: p.96, kab: p.649}, evidence_tier: 1}
+  - {number: 205, start_arcsec: 1058800, end_arcsec: 1066000, sign: capricorn, sign_lord: saturn, star: dhanishta, star_lord: mars, sub_lord: rahu, locus: {kr6: p.96, kab: p.649}, evidence_tier: 1}
+  - {number: 206, start_arcsec: 1066000, end_arcsec: 1072400, sign: capricorn, sign_lord: saturn, star: dhanishta, star_lord: mars, sub_lord: jupiter, locus: {kr6: p.96, kab: p.649}, evidence_tier: 1}
+  - {number: 207, start_arcsec: 1072400, end_arcsec: 1080000, sign: capricorn, sign_lord: saturn, star: dhanishta, star_lord: mars, sub_lord: saturn, locus: {kr6: p.96, kab: p.649}, evidence_tier: 1}
+  - {number: 208, start_arcsec: 1080000, end_arcsec: 1086800, sign: aquarius, sign_lord: saturn, star: dhanishta, star_lord: mars, sub_lord: mercury, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 209, start_arcsec: 1086800, end_arcsec: 1089600, sign: aquarius, sign_lord: saturn, star: dhanishta, star_lord: mars, sub_lord: ketu, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 210, start_arcsec: 1089600, end_arcsec: 1097600, sign: aquarius, sign_lord: saturn, star: dhanishta, star_lord: mars, sub_lord: venus, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 211, start_arcsec: 1097600, end_arcsec: 1100000, sign: aquarius, sign_lord: saturn, star: dhanishta, star_lord: mars, sub_lord: sun, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 212, start_arcsec: 1100000, end_arcsec: 1104000, sign: aquarius, sign_lord: saturn, star: dhanishta, star_lord: mars, sub_lord: moon, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 213, start_arcsec: 1104000, end_arcsec: 1111200, sign: aquarius, sign_lord: saturn, star: shatabhisha, star_lord: rahu, sub_lord: rahu, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 214, start_arcsec: 1111200, end_arcsec: 1117600, sign: aquarius, sign_lord: saturn, star: shatabhisha, star_lord: rahu, sub_lord: jupiter, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 215, start_arcsec: 1117600, end_arcsec: 1125200, sign: aquarius, sign_lord: saturn, star: shatabhisha, star_lord: rahu, sub_lord: saturn, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 216, start_arcsec: 1125200, end_arcsec: 1132000, sign: aquarius, sign_lord: saturn, star: shatabhisha, star_lord: rahu, sub_lord: mercury, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 217, start_arcsec: 1132000, end_arcsec: 1134800, sign: aquarius, sign_lord: saturn, star: shatabhisha, star_lord: rahu, sub_lord: ketu, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 218, start_arcsec: 1134800, end_arcsec: 1142800, sign: aquarius, sign_lord: saturn, star: shatabhisha, star_lord: rahu, sub_lord: venus, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 219, start_arcsec: 1142800, end_arcsec: 1145200, sign: aquarius, sign_lord: saturn, star: shatabhisha, star_lord: rahu, sub_lord: sun, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 220, start_arcsec: 1145200, end_arcsec: 1149200, sign: aquarius, sign_lord: saturn, star: shatabhisha, star_lord: rahu, sub_lord: moon, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 221, start_arcsec: 1149200, end_arcsec: 1152000, sign: aquarius, sign_lord: saturn, star: shatabhisha, star_lord: rahu, sub_lord: mars, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 222, start_arcsec: 1152000, end_arcsec: 1158400, sign: aquarius, sign_lord: saturn, star: purva_bhadrapada, star_lord: jupiter, sub_lord: jupiter, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 223, start_arcsec: 1158400, end_arcsec: 1166000, sign: aquarius, sign_lord: saturn, star: purva_bhadrapada, star_lord: jupiter, sub_lord: saturn, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 224, start_arcsec: 1166000, end_arcsec: 1172800, sign: aquarius, sign_lord: saturn, star: purva_bhadrapada, star_lord: jupiter, sub_lord: mercury, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 225, start_arcsec: 1172800, end_arcsec: 1175600, sign: aquarius, sign_lord: saturn, star: purva_bhadrapada, star_lord: jupiter, sub_lord: ketu, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 226, start_arcsec: 1175600, end_arcsec: 1183600, sign: aquarius, sign_lord: saturn, star: purva_bhadrapada, star_lord: jupiter, sub_lord: venus, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 227, start_arcsec: 1183600, end_arcsec: 1186000, sign: aquarius, sign_lord: saturn, star: purva_bhadrapada, star_lord: jupiter, sub_lord: sun, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 228, start_arcsec: 1186000, end_arcsec: 1188000, sign: aquarius, sign_lord: saturn, star: purva_bhadrapada, star_lord: jupiter, sub_lord: moon, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 229, start_arcsec: 1188000, end_arcsec: 1190000, sign: pisces, sign_lord: jupiter, star: purva_bhadrapada, star_lord: jupiter, sub_lord: moon, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 230, start_arcsec: 1190000, end_arcsec: 1192800, sign: pisces, sign_lord: jupiter, star: purva_bhadrapada, star_lord: jupiter, sub_lord: mars, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 231, start_arcsec: 1192800, end_arcsec: 1200000, sign: pisces, sign_lord: jupiter, star: purva_bhadrapada, star_lord: jupiter, sub_lord: rahu, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 232, start_arcsec: 1200000, end_arcsec: 1207600, sign: pisces, sign_lord: jupiter, star: uttara_bhadrapada, star_lord: saturn, sub_lord: saturn, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 233, start_arcsec: 1207600, end_arcsec: 1214400, sign: pisces, sign_lord: jupiter, star: uttara_bhadrapada, star_lord: saturn, sub_lord: mercury, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 234, start_arcsec: 1214400, end_arcsec: 1217200, sign: pisces, sign_lord: jupiter, star: uttara_bhadrapada, star_lord: saturn, sub_lord: ketu, locus: {kr6: p.96}, evidence_tier: 1}
+  - {number: 235, start_arcsec: 1217200, end_arcsec: 1225200, sign: pisces, sign_lord: jupiter, star: uttara_bhadrapada, star_lord: saturn, sub_lord: venus, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 236, start_arcsec: 1225200, end_arcsec: 1227600, sign: pisces, sign_lord: jupiter, star: uttara_bhadrapada, star_lord: saturn, sub_lord: sun, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 237, start_arcsec: 1227600, end_arcsec: 1231600, sign: pisces, sign_lord: jupiter, star: uttara_bhadrapada, star_lord: saturn, sub_lord: moon, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 238, start_arcsec: 1231600, end_arcsec: 1234400, sign: pisces, sign_lord: jupiter, star: uttara_bhadrapada, star_lord: saturn, sub_lord: mars, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 239, start_arcsec: 1234400, end_arcsec: 1241600, sign: pisces, sign_lord: jupiter, star: uttara_bhadrapada, star_lord: saturn, sub_lord: rahu, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 240, start_arcsec: 1241600, end_arcsec: 1248000, sign: pisces, sign_lord: jupiter, star: uttara_bhadrapada, star_lord: saturn, sub_lord: jupiter, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 241, start_arcsec: 1248000, end_arcsec: 1254800, sign: pisces, sign_lord: jupiter, star: revati, star_lord: mercury, sub_lord: mercury, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 242, start_arcsec: 1254800, end_arcsec: 1257600, sign: pisces, sign_lord: jupiter, star: revati, star_lord: mercury, sub_lord: ketu, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 243, start_arcsec: 1257600, end_arcsec: 1265600, sign: pisces, sign_lord: jupiter, star: revati, star_lord: mercury, sub_lord: venus, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 244, start_arcsec: 1265600, end_arcsec: 1268000, sign: pisces, sign_lord: jupiter, star: revati, star_lord: mercury, sub_lord: sun, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 245, start_arcsec: 1268000, end_arcsec: 1272000, sign: pisces, sign_lord: jupiter, star: revati, star_lord: mercury, sub_lord: moon, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 246, start_arcsec: 1272000, end_arcsec: 1274800, sign: pisces, sign_lord: jupiter, star: revati, star_lord: mercury, sub_lord: mars, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 247, start_arcsec: 1274800, end_arcsec: 1282000, sign: pisces, sign_lord: jupiter, star: revati, star_lord: mercury, sub_lord: rahu, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 248, start_arcsec: 1282000, end_arcsec: 1288400, sign: pisces, sign_lord: jupiter, star: revati, star_lord: mercury, sub_lord: jupiter, locus: {kr6: p.97}, evidence_tier: 1}
+  - {number: 249, start_arcsec: 1288400, end_arcsec: 1296000, sign: pisces, sign_lord: jupiter, star: revati, star_lord: mercury, sub_lord: saturn, locus: {kr6: p.97}, evidence_tier: 1}

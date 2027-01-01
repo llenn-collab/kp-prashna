@@ -4,10 +4,13 @@ BASE=['chart','--number','74','--at','2026-12-21T16:24:00+05:30','--lat','18.52'
 class TestEphemeris(unittest.TestCase):
     def cli(self,*args,env=None):
         return subprocess.run([sys.executable,str(ROOT/'kp.py'),*BASE,*args],capture_output=True,text=True,env=env)
+    def provenance(self,*args,env=None):
+        with tempfile.TemporaryDirectory() as folder:
+            p=self.cli('--record',folder,*args,env=env)
+            self.assertEqual(p.returncode,0,p.stderr)
+            return json.loads((pathlib.Path(folder)/'provenance.json').read_text())
     def test_default_official_files(self):
-        p=self.cli()
-        self.assertEqual(p.returncode,0,p.stderr)
-        d=json.loads(p.stdout)
+        d=self.provenance()
         self.assertEqual(d['ephemeris'],'swiss')
         self.assertEqual({x['de_number'] for x in d['ephemeris_files']},{441})
         self.assertEqual({pathlib.Path(x['path']).name for x in d['ephemeris_files']},{'sepl_18.se1','semo_18.se1'})
@@ -29,10 +32,10 @@ class TestEphemeris(unittest.TestCase):
             self.assertEqual(p.stdout,'')
     def test_environment_override_not_allowed(self):
         with tempfile.TemporaryDirectory() as folder:
-            p=self.cli(env=dict(os.environ,SE_EPHE_PATH=folder))
-            self.assertEqual(p.returncode,0,p.stderr)
-            self.assertEqual(json.loads(p.stdout)['ephemeris'],'swiss')
-    def test_true_node(self):
-        p=self.cli('--node','true')
-        self.assertEqual(p.returncode,0,p.stderr)
-        self.assertEqual(json.loads(p.stdout)['planets']['Rahu']['ephemeris_source'],'swiss')
+            d=self.provenance(env=dict(os.environ,SE_EPHE_PATH=folder))
+            self.assertEqual({str(pathlib.Path(x['path']).parent) for x in d['ephemeris_files']},{str(ROOT/'_shared/ephe')})
+    def test_graha_sources(self):
+        d=self.provenance()
+        self.assertEqual(d['graha_sources'],{**dict.fromkeys(('sun','moon','mars','mercury','jupiter','venus','saturn'),'swiss'),
+                                             'rahu':'mean_node_model','ketu':'opposite_rahu'})
+if __name__=='__main__': unittest.main()

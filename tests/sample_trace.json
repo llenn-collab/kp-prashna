@@ -1,0 +1,168 @@
+{
+ "chart_id": "sha256:e397caf4b532928586678926a09022aeb345eff878eccdafe2bc59fa1cfd5d00",
+ "lineage_profile": "ksk_reader_vi",
+ "steps": [
+  {
+   "step_id": 1,
+   "rule_ref": "T1.1",
+   "table_ref": "TBL-HORARY-249",
+   "provenance_ref": "SRC-KAB p.642",
+   "formula": "row whose number is horary_number",
+   "inputs": {
+    "horary_number": 48
+   },
+   "output": {
+    "start_arcsec": 247200,
+    "end_arcsec": 253600
+   }
+  },
+  {
+   "step_id": 2,
+   "rule_ref": "K1.2",
+   "table_ref": "TBL-SIGNS",
+   "provenance_ref": "SRC-KR6 p.97",
+   "formula": "floor(x / 108000)",
+   "inputs": {
+    "x": 247200
+   },
+   "intermediates": {
+    "sign_index": 2
+   },
+   "remainders": {
+    "within_sign": 31200
+   },
+   "output": {
+    "sign": "gemini",
+    "sign_lord": "mercury"
+   }
+  },
+  {
+   "step_id": 3,
+   "rule_ref": "K1.3",
+   "table_ref": "TBL-STARS",
+   "provenance_ref": "SRC-KR6 p.76",
+   "formula": "floor(x / 48000)",
+   "inputs": {
+    "x": 247200
+   },
+   "intermediates": {
+    "star_index": 5
+   },
+   "remainders": {
+    "within_star": 7200
+   },
+   "output": {
+    "star": "ardra",
+    "star_lord": "rahu"
+   }
+  },
+  {
+   "step_id": 4,
+   "rule_ref": "K2.2",
+   "table_ref": "TBL-DASHA-YEARS",
+   "provenance_ref": "SRC-KR6 pp.76-77",
+   "formula": "subs in dasha order from the star lord; rest < length decides",
+   "inputs": {
+    "rest": 7200
+   },
+   "intermediates": {
+    "rahu_sub": 7200,
+    "jupiter_sub": 6400
+   },
+   "remainders": {
+    "rest_after_rahu": 0
+   },
+   "output": {
+    "sub_lord": "jupiter"
+   }
+  },
+  {
+   "step_id": 5,
+   "rule_ref": "B1.1",
+   "table_ref": "TBL-AYANAMSA",
+   "provenance_ref": "SRC-KR1 p.58",
+   "formula": "row of the civil year",
+   "inputs": {
+    "year": 1969
+   },
+   "output": {
+    "ayanamsa_arcsec": 84000
+   }
+  },
+  {
+   "step_id": 6,
+   "rule_ref": "B2.1",
+   "table_ref": null,
+   "provenance_ref": "SRC-KR6 p.98",
+   "formula": "(sidereal + ayanamsa) mod 1296000",
+   "inputs": {
+    "sidereal_arcsec": 247200,
+    "ayanamsa_arcsec": 84000
+   },
+   "output": {
+    "tropical_arcsec": 331200
+   }
+  },
+  {
+   "step_id": 7,
+   "rule_ref": "B2.2",
+   "table_ref": null,
+   "provenance_ref": "SRC-KR6 pp.98-99",
+   "formula": "(port cusp - ayanamsa) mod 1296000",
+   "inputs": {
+    "house": 2,
+    "port_arcsec": 425220,
+    "ayanamsa_arcsec": 84000
+   },
+   "output": {
+    "longitude_arcsec": 341220
+   }
+  },
+  {
+   "step_id": 8,
+   "rule_ref": "B2.2",
+   "table_ref": null,
+   "provenance_ref": "SRC-KR6 p.99",
+   "formula": "(cusp II + 648000) mod 1296000",
+   "inputs": {
+    "house": 8,
+    "cusp_II": 341220
+   },
+   "output": {
+    "longitude_arcsec": 989220
+   }
+  },
+  {
+   "step_id": 9,
+   "rule_ref": "B2.2",
+   "table_ref": null,
+   "provenance_ref": "SRC-KR6 pp.98-99",
+   "formula": "(port cusp - ayanamsa) mod 1296000",
+   "inputs": {
+    "house": 12,
+    "port_arcsec": 223620,
+    "ayanamsa_arcsec": 84000
+   },
+   "output": {
+    "longitude_arcsec": 139620
+   }
+  },
+  {
+   "step_id": 10,
+   "rule_ref": "K3.2",
+   "table_ref": "TBL-SIGNS",
+   "provenance_ref": "SRC-KR6 pp.274, 276",
+   "formula": "lord of the sign that holds the cusp",
+   "inputs": {
+    "house": 12,
+    "longitude_arcsec": 139620
+   },
+   "intermediates": {
+    "sign_index": 1
+   },
+   "output": {
+    "owner": "venus"
+   }
+  }
+ ]
+}
