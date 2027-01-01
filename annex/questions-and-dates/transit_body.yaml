@@ -1,0 +1,14 @@
+# INFORMATIVE. Moved from tables/kernel_tables.yaml in RUN-0007. Used by E3.2 in event_timing.md.
+schema_version: "1.0"
+tables:
+  TBL-TRANSIT-BODY:
+    source_id: SRC-KR6
+    locus: "p.131"
+    evidence_tier: 1
+    confidence: VERIFIED_PRIMARY
+    rule_ref: [E3.2]
+    rows:
+      - {horizon: same_day, body: ascendant}
+      - {horizon: within_month, body: moon}
+      - {horizon: within_year, body: sun}
+      - {horizon: years, body: jupiter}

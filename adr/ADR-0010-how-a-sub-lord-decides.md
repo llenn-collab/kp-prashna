@@ -1,6 +1,6 @@
 # ADR-0010: How the sub lord decides
 
-- Status: ACCEPTED (RUN-0005)
+- Status: ACCEPTED (RUN-0005); SUPERSEDED by ADR-0012 (RUN-0007)
 - Rests on: Reader VI pp.107-318, tables of the charts marked `settle` in `tests/holdout_split.yaml`.
 
 ## Context

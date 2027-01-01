@@ -34,8 +34,7 @@ def members(held,sky,role_set):
         scores+=[4*r-less for kind,less in LINKS for p in represents[kind] for r in ranks_of(p)]
         reasons=sky.rejection_reasons(g)
         result.append({'graha':g,'roles':[r for r in ROLES if held[r]==g],'represents':represents,
-                       'strength_rank':min(scores,default=None),'rejected':bool(reasons),'rejection_reasons':reasons,
-                       'delayed':sky.retrograde(g)})
+                       'strength_rank':min(scores,default=None),'rejected':bool(reasons),'rejection_reasons':reasons})
     fruitful=[m for m in result if not m['rejected']]
     ranked=[m for m in fruitful if m['strength_rank'] is not None]
     return {'members':result,'fruitful':[m['graha'] for m in fruitful],

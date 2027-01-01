@@ -13,12 +13,12 @@ class TestConformance(unittest.TestCase):
     def test_every_vector(self):
         v=self.report['vectors']
         self.assertEqual(v['failures'],[])
-        self.assertEqual((v['vectors'],v['vectors_passing'],v['chart_ids_matching'],v['schemas_clean']),(1139,)*4)
+        self.assertEqual((v['vectors'],v['vectors_passing'],v['chart_ids_matching'],v['schemas_clean']),(495,)*4)
         self.assertEqual(v['values_passing'],v['values'])
     def test_every_invariant(self):
         i=self.report['invariants']
         self.assertEqual(i['failures'],[])
-        self.assertEqual((i['invariants'],i['invariants_passing']),(26,26))
+        self.assertEqual((i['invariants'],i['invariants_passing']),(21,21))
         self.assertEqual(self.report['random_charts']['failures'],[])
 
 class TestTheRunner(unittest.TestCase):
@@ -30,7 +30,7 @@ class TestTheRunner(unittest.TestCase):
         for v in vectors:
             for p,e in v['expected'].items():
                 kinds.setdefault(e.get('match'),(v,p))
-        self.assertEqual(set(kinds),{None,'contains','excludes','contains_objects','excludes_objects','absent'})
+        self.assertLessEqual({None,'contains'},set(kinds))
         for how,(v,p) in kinds.items():
             bad=copy.deepcopy(v)
             bad['expected'][p]={'match':'absent'} if how!='absent' else {'value':0}
@@ -43,8 +43,9 @@ class TestTheRunner(unittest.TestCase):
         self.assertTrue(m([{'a':1,'b':2}],'contains_objects',[{'a':1}])); self.assertFalse(m([{'a':1}],'excludes_objects',[{'a':1}]))
         self.assertFalse(m(conformance.MISSING,'excludes',[1]))
     def test_invariants_go_red(self):
-        v=next(v for v in json.loads(conformance.VECTORS.read_text())['vectors'] if 'question' in v['inputs']
-               and 'actual_ascendant_tropical_arcsec' in (v['inputs']['input_ports']['astronomical'] or {}))
+        v=next(v for v in json.loads(conformance.VECTORS.read_text())['vectors'] if 'vimshottari_dasha' in str(v['expected'])
+               and 'cusps_tropical_arcsec' in (v['inputs']['input_ports']['astronomical'] or {})
+               and len(v['inputs']['input_ports']['astronomical'].get('grahas',{}))==8 and 'actual_ascendant_tropical_arcsec' in (v['inputs']['input_ports']['astronomical'] or {}))
         good=chart_state(v['boundary_params'],v['inputs'],v['lineage_profile'])
         def broken(name,change):
             s=copy.deepcopy(good); change(s)
@@ -59,13 +60,11 @@ class TestTheRunner(unittest.TestCase):
         broken('INV-18',lambda s:s.update(chart_id='sha256:'+'0'*64))
         broken('INV-19',lambda s:s.update(formula='x'))
         broken('INV-21',lambda s:s['badhaka_maraka'].update(maraka_houses=[1,2]))
-        broken('INV-25',lambda s:s['topic_judgment'].update(outcome='DENIED',delayed=True))
     def test_schema_checker(self):
         s=schema.load(ROOT/'specs/schemas/chart_inputs.schema.json')
         good={'input_ports':{'cast':{'horary_number':5},'astronomical':None,'calendrical':None}}
         self.assertEqual(schema.errors(good,s),[])
-        for bad in ({},{**good,'x':1},{'input_ports':{**good['input_ports'],'cast':{'horary_number':True}}},{**good,'question':{}},
-                    {**good,'question':{'topic':'x','horizon':'soon'}}):
+        for bad in ({},{**good,'x':1},{'input_ports':{**good['input_ports'],'cast':{'horary_number':True}}},{**good,'question':{'topic':'marriage'}}):
             self.assertTrue(schema.errors(bad,s),bad)
         with self.assertRaises(NotImplementedError):
             schema.errors(1,{'multipleOf':2})

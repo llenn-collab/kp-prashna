@@ -34,8 +34,9 @@ with it, aspects it, or is the lord of the sign it stands in. `represents` lists
 
 ## R4. Rejection
 
-**R4.1 NORMATIVE.** `rejected`, `rejection_reasons` and `delayed` follow K5.2 and K5.3. `fruitful` is the list of members that are not rejected.
+**R4.1 NORMATIVE.** `rejected` and `rejection_reasons` follow K5.2. `fruitful` is the list of members that are not rejected.
 - source_id: SRC-KR6 · locus: pp.123, 138, 185, 203, 289 · evidence_tier: 1 · confidence: VERIFIED_PRIMARY
+- NOTE: both words speak of the planet, whose star lord or sub lord is or is not retrograde, and not of the answer to a question.
 
 ## R5. Strength
 

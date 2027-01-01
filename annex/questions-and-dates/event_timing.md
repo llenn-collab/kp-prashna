@@ -1,5 +1,7 @@
 # Module `event_timing`
 
+> **INFORMATIVE annex.** Out of scope since RUN-0007 (ADR-0012). See [README.md](README.md).
+
 When: the planets that can bring the matter about, the joint periods they rule together, and the arcs a transit must cross. Base witness: SRC-KR6
 (ADR-0009, ADR-0011). Ports: all three. Calls K1, K5, S1, S2, D2, R4, R5 and Q1. The houses for each question are `timing_houses` in TBL-TOPICS.
 
@@ -61,6 +63,6 @@ out, unless the transit itself starts and ends on one day.
 
 ## Evidence
 
-On charts that only tested the rules (`tests/holdout_split.yaml`), 18 of 24 periods he names are on the list, 12 of them among its first five. Of 11 printed
+On charts that only tested the rules (`holdout_split.yaml`), 18 of 24 periods he names are on the list, 12 of them among its first five. Of 11 printed
 transit arcs on test charts, 7 meet E3.2 in full, 2 by star and sub only, 2 not at all. On settling charts it is 7 of 8 periods, and of 11 arcs 6 in full,
 4 by star and sub only, 1 not at all. The misses are APP-020 to APP-022.

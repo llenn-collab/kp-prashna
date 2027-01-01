@@ -4,8 +4,7 @@ It reads the finished ChartState and shows how each value follows. ChartState ne
 """
 from .dasha import serial
 from .positions import from_lord
-from .tables import (AYANAMSA, CAN_RETROGRADE, CIRCLE, CLAUSE_SOURCES, HORARY, SIGN_ARC, STAR_ARC, STAR_LORDS, SUB_ARC, TOPICS,
-                     TRANSIT_BODY, YEARS)
+from .tables import (AYANAMSA, CAN_RETROGRADE, CIRCLE, CLAUSE_SOURCES, HORARY, SIGN_ARC, STAR_ARC, STAR_LORDS, SUB_ARC, YEARS)
 
 class _Ledger:
     def __init__(self):
@@ -48,8 +47,6 @@ def derivation_trace(state,inputs):
         _dasha(log,state,inputs)
         _ruling(log,state,ports)
         _significators(log,state)
-        _question(log,state,inputs)
-        _timing(log,state,inputs)
         if not log.steps:
             log.add('K0.3','no section has its inputs pinned',{},{})
     return {'chart_id':state['chart_id'],'lineage_profile':state['lineage_profile'],'steps':log.steps}
@@ -155,9 +152,9 @@ def _ruling(log,state,ports):
         if any(m['represents'].values()):
             log.add('R3.1','ruling planets conjoined with the node, aspecting it, or lord of its sign',
                     {'node':g,'sign':placed[g]['sign']},m['represents'],'TBL-ASPECTS')
-        log.add('R4.1','rejected when the star lord or the sub lord is retrograde; delayed when itself retrograde',
+        log.add('R4.1','rejected when the star lord or the sub lord is retrograde',
                 {'graha':g,'star_lord':placed[g]['star_lord'],'sub_lord':placed[g]['sub_lord']},
-                {'rejected':m['rejected'],'rejection_reasons':m['rejection_reasons'],'delayed':m['delayed']})
+                {'rejected':m['rejected'],'rejection_reasons':m['rejection_reasons']})
         log.add('R5.2','smallest of 4r for a role held; 4r-3, 4r-2, 4r-1 for a planet represented by conjunction, aspect, sign',
                 {'graha':g,'roles':m['roles'],'represents':m['represents']},{'strength_rank':m['strength_rank']})
     log.add('R5.3','fruitful member with the smallest strength_rank',{'fruitful':section['fruitful']},{'strongest':section['strongest']})
@@ -195,73 +192,5 @@ def _significators(log,state):
                         {'common_with_ruling_planets':j['common_with_ruling_planets']})
     b=state.get('badhaka_maraka')
     if b:
-        log.add('L1.1','rel(TBL-BADHAKA[sign_class]); rel(2), rel(7)',{'base_house':b['base_house'],'sign_class':b['sign_class']},
+        log.add('L1.1','TBL-BADHAKA[sign_class]; 2 and 7',{'sign':state['sub_lord_tables']['sign'],'sign_class':b['sign_class']},
                 {'badhaka_house':b['badhaka_house'],'maraka_houses':b['maraka_houses']},'TBL-BADHAKA')
-        if 'badhaka_significators' in b:
-            log.add('L1.3','every p whose S(p) has the house',{'badhaka_house':b['badhaka_house'],'maraka_houses':b['maraka_houses']},
-                    {k:b[k] for k in ('badhaka_significators','maraka_significators')})
-
-def _question(log,state,inputs):
-    section=state.get('topic_judgment')
-    if not section:
-        return
-    ask,row=inputs['question'],TOPICS[section['topic']]
-    source=f"SRC-KR6 {row['locus']}"
-    log.add('Q1.2','base_house, or the house of person, or 1',{k:ask[k] for k in ('topic','person','base_house') if k in ask},
-            {'base_house':section['base_house']},'TBL-RELATIONS')
-    for d,rule in zip(section['deciders'],row['deciders']):
-        who={'house':d['house'],'sub_lord':d['sub_lord'],'star_lord':d['star_lord']}
-        log.add('Q2.1','sub lord of the deciding cusp, and its star lord',{'cusp':rule['cusp'],'house':d['house']},
-                {'sub_lord':d['sub_lord'],'star_lord':d['star_lord']},'TBL-TOPICS',source)
-        log.add('Q2.3',f"motion rule {rule['motion']}",who,{'motion':d['motion']},'TBL-TOPICS',source)
-        log.add('Q2.2',f"houses spoken for at level {rule['level']}, against the row",
-                {**who,'favourable':rule['favourable'],'adverse':rule['adverse']},
-                {'favourable_houses':d['favourable_houses'],'adverse_houses':d['adverse_houses']},'TBL-TOPICS',source)
-        if rule['conditions'] or rule['adverse_conditions']:
-            log.add('Q3.1','every clause holds, a clause when one of its tests does',
-                    {**who,'conditions':rule['conditions'],'adverse_conditions':rule['adverse_conditions']},
-                    {'conditions_met':d['conditions_met']},'TBL-TOPICS',source)
-        log.add('Q2.4','motion, conditions, favourable, adverse, in that order',
-                {'motion':d['motion'],'conditions_met':d['conditions_met'],'both':rule['both'],'otherwise':rule['otherwise']},
-                {'outcome':d['outcome']},'TBL-TOPICS',source)
-    outcome={'outcome':section['outcome'],'labels':section['labels']}
-    if row['kind']=='ladder':
-        log.add('Q2.7','first rung whose conditions hold; none is UNDECIDED',{'topic':section['topic']},outcome,'TBL-TOPICS',source)
-    elif row['kind']=='lords_at_date':
-        log.add('Q2.8','each lord of the day must have one of houses_at_date in S',
-                {'event_date':ask.get('event_date'),'houses_at_date':row['houses_at_date']},
-                {**outcome,**{k:section[k] for k in ('lords_at_date','lords_not_signifying') if k in section}},'TBL-TOPICS',source)
-    else:
-        log.add('Q2.5',f"combine = {row['combine']}; a row without deciders is NOT_JUDGED",
-                {'outcomes':[d['outcome'] for d in section['deciders']]},{'outcome':section['outcome']},'TBL-TOPICS',source)
-        log.add('Q2.6','delayed when promised and a decider is delayed; labels whose houses and conditions are met',
-                {'outcome':section['outcome'],'motions':[d['motion'] for d in section['deciders']]},
-                {'delayed':section['delayed'],'labels':section['labels']},'TBL-TOPICS',source)
-
-def _timing(log,state,inputs):
-    section=state.get('event_timing')
-    if not section:
-        return
-    ask,row=inputs['question'],TOPICS[state['topic_judgment']['topic']]
-    source=f"SRC-KR6 {row['locus']}"
-    horizon=ask.get('horizon')
-    if section['basis']=='ruling_planets':
-        log.add('E1.4','the fruitful ruling planets',{'topic':row['topic']},{'selected':section['selected']},'TBL-TOPICS',source)
-    else:
-        log.add('E1.1','significators of the timing houses; those K5.2 rejects',{'timing_houses':row['timing_houses']},
-                {k:section[k] for k in ('event_houses','significators','rejected')},'TBL-TOPICS',source)
-        if 'dropped' in section:
-            log.add('E1.3','those left that stand in or own a dropped house',{'drop_houses':row['drop_houses']},{'dropped':section['dropped']},'TBL-TOPICS',source)
-        log.add('E1.2','in common with the fruitful ruling planets; if none, the significators left',
-                {'ruling_planets':state.get('ruling_planets',{}).get('fruitful')},{'basis':section['basis'],'selected':section['selected']})
-    log.add('E2.1','selected and retrograde',{'selected':section['selected']},{'wait_for_direct':section['wait_for_direct']})
-    log.add('E2.2','saturn slow; only sun, moon, mercury fast; otherwise medium',
-            {'house_11_from_base':(state['topic_judgment']['base_house']+9)%12+1},{'pace':section['pace']})
-    if 'joint_periods' in section:
-        log.add('E3.1','antaras whose three lords are all selected and that end after the day of judgment',
-                {'selected':section['selected']},{'joint_periods':section['joint_periods']})
-    log.add('E3.2','rows whose sign, star and sub lords are selected; star and sub only apart',
-            {'selected':section['selected'],'horizon':horizon},{k:section[k] for k in ('transit_body','transit_rows','transit_rows_without_sign') if k in section},
-            'TBL-TRANSIT-BODY' if horizon in TRANSIT_BODY else 'TBL-HORARY-249')
-    if 'date_windows' in section:
-        log.add('E3.3','overlap of each transit with each joint period',{'body':section['transit_body'],'horizon':horizon},{'date_windows':section['date_windows']})

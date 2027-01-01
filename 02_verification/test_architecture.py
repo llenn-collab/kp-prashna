@@ -26,8 +26,7 @@ PAIR=('sepl_18.se1','semo_18.se1')
 class TestRequestAndSky(unittest.TestCase):
     """The port. Ayanamsa models, overrides and the true node went with K0.4; see test_engine.TestRefusals."""
     def test_invalid_direct_configuration(self):
-        for kw in ({'ephemeris':'moshier'},{'time_scale_model':'guess'},{'cusp_obliquity_model':'guess'},{'horizon':'years'},
-                   {'topic':'marriage','horizon':'soon'},{'include_auxiliary':1}):
+        for kw in ({'ephemeris':'moshier'},{'time_scale_model':'guess'},{'cusp_obliquity_model':'guess'},{'include_auxiliary':1}):
             with self.subTest(kw=kw), self.assertRaises(ValueError):
                 PrashnaRequest(*ARGS,**kw)
         with self.assertRaises(ValueError):

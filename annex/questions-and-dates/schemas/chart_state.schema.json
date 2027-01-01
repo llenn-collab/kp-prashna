@@ -1,0 +1,1549 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "chart_state.schema.json",
+  "title": "ChartState",
+  "description": "Pure read model of one chart. Linked to its DerivationTrace only by chart_id. A section is present exactly when its inputs are pinned (core_kernel.md K0.3); error excludes every section.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "chart_id",
+    "lineage_profile",
+    "boundary_params"
+  ],
+  "properties": {
+    "chart_id": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "lineage_profile": {
+      "const": "ksk_reader_vi"
+    },
+    "boundary_params": {
+      "type": "object"
+    },
+    "error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "enum": [
+            "UNSUPPORTED_BOUNDARY_PARAM",
+            "HORARY_NUMBER_OUT_OF_RANGE",
+            "JUDGMENT_HOUSES_INVALID",
+            "TOPIC_UNKNOWN",
+            "PERSON_UNKNOWN",
+            "BASE_HOUSE_INVALID",
+            "AYANAMSA_OUT_OF_RANGE",
+            "CUSP_ORDER_INVALID"
+          ]
+        }
+      }
+    },
+    "sub_lord_tables": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "number",
+        "start_arcsec",
+        "end_arcsec",
+        "sign",
+        "sign_lord",
+        "star",
+        "star_lord",
+        "sub_lord"
+      ],
+      "properties": {
+        "number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 249
+        },
+        "start_arcsec": {
+          "$ref": "#/$defs/arcsec"
+        },
+        "end_arcsec": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1296000
+        },
+        "sign": {
+          "$ref": "#/$defs/sign"
+        },
+        "sign_lord": {
+          "$ref": "#/$defs/sign_ruler"
+        },
+        "star": {
+          "$ref": "#/$defs/star"
+        },
+        "star_lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "sub_lord": {
+          "$ref": "#/$defs/graha"
+        }
+      }
+    },
+    "rasi_bhava_core": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ayanamsa_arcsec"
+      ],
+      "properties": {
+        "ayanamsa_arcsec": {
+          "type": "integer",
+          "minimum": 77460
+        },
+        "ascendant": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sidereal_arcsec",
+            "tropical_arcsec"
+          ],
+          "properties": {
+            "sidereal_arcsec": {
+              "$ref": "#/$defs/arcsec"
+            },
+            "tropical_arcsec": {
+              "$ref": "#/$defs/arcsec"
+            }
+          }
+        },
+        "cusps": {
+          "type": "array",
+          "minItems": 12,
+          "maxItems": 12,
+          "items": {
+            "$ref": "#/$defs/cusp"
+          }
+        },
+        "grahas": {
+          "type": "object",
+          "additionalProperties": false,
+          "minProperties": 1,
+          "properties": {
+            "sun": {
+              "$ref": "#/$defs/graha_position"
+            },
+            "moon": {
+              "$ref": "#/$defs/graha_position"
+            },
+            "mars": {
+              "$ref": "#/$defs/graha_position"
+            },
+            "mercury": {
+              "$ref": "#/$defs/graha_position"
+            },
+            "jupiter": {
+              "$ref": "#/$defs/graha_position"
+            },
+            "venus": {
+              "$ref": "#/$defs/graha_position"
+            },
+            "saturn": {
+              "$ref": "#/$defs/graha_position"
+            },
+            "rahu": {
+              "$ref": "#/$defs/graha_position"
+            },
+            "ketu": {
+              "$ref": "#/$defs/graha_position"
+            }
+          }
+        }
+      }
+    },
+    "vimshottari_dasha": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "balance",
+        "dashas",
+        "running"
+      ],
+      "properties": {
+        "balance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "lord",
+            "years",
+            "months",
+            "days"
+          ],
+          "properties": {
+            "lord": {
+              "$ref": "#/$defs/graha"
+            },
+            "years": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 20
+            },
+            "months": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 11
+            },
+            "days": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 29
+            }
+          }
+        },
+        "dashas": {
+          "type": "array",
+          "minItems": 9,
+          "maxItems": 9,
+          "items": {
+            "$ref": "#/$defs/dasha"
+          }
+        },
+        "running": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "dasha",
+            "bhukti",
+            "antara"
+          ],
+          "properties": {
+            "dasha": {
+              "$ref": "#/$defs/graha"
+            },
+            "bhukti": {
+              "$ref": "#/$defs/graha"
+            },
+            "antara": {
+              "$ref": "#/$defs/graha"
+            }
+          }
+        }
+      }
+    },
+    "ruling_planets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actual_ascendant",
+        "roles"
+      ],
+      "properties": {
+        "actual_ascendant": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "longitude_arcsec",
+            "sign",
+            "star"
+          ],
+          "properties": {
+            "longitude_arcsec": {
+              "$ref": "#/$defs/arcsec"
+            },
+            "sign": {
+              "$ref": "#/$defs/sign"
+            },
+            "star": {
+              "$ref": "#/$defs/star"
+            }
+          }
+        },
+        "roles": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ascendant_sign_lord",
+            "moon_star_lord",
+            "moon_sign_lord",
+            "day_lord",
+            "ascendant_star_lord"
+          ],
+          "properties": {
+            "ascendant_sign_lord": {
+              "$ref": "#/$defs/sign_ruler"
+            },
+            "moon_star_lord": {
+              "$ref": "#/$defs/graha"
+            },
+            "moon_sign_lord": {
+              "$ref": "#/$defs/sign_ruler"
+            },
+            "day_lord": {
+              "$ref": "#/$defs/sign_ruler"
+            },
+            "ascendant_star_lord": {
+              "$ref": "#/$defs/graha"
+            }
+          }
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ruling_planet_member"
+          }
+        },
+        "fruitful": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "strongest": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/graha"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "significators": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "by_graha",
+        "by_house",
+        "node_agents",
+        "cuspal_sub_lords"
+      ],
+      "properties": {
+        "by_graha": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sun",
+            "moon",
+            "mars",
+            "mercury",
+            "jupiter",
+            "venus",
+            "saturn",
+            "rahu",
+            "ketu"
+          ],
+          "properties": {
+            "sun": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "moon": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "mars": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "mercury": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "jupiter": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "venus": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "saturn": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "rahu": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "ketu": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            }
+          }
+        },
+        "by_house": {
+          "type": "array",
+          "minItems": 12,
+          "maxItems": 12,
+          "items": {
+            "$ref": "#/$defs/house_significators"
+          }
+        },
+        "node_agents": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rahu",
+            "ketu"
+          ],
+          "properties": {
+            "rahu": {
+              "$ref": "#/$defs/node_agent"
+            },
+            "ketu": {
+              "$ref": "#/$defs/node_agent"
+            }
+          }
+        },
+        "cuspal_sub_lords": {
+          "type": "array",
+          "minItems": 12,
+          "maxItems": 12,
+          "items": {
+            "$ref": "#/$defs/cuspal_sub_lord"
+          }
+        },
+        "judgment": {
+          "$ref": "#/$defs/judgment"
+        }
+      }
+    },
+    "badhaka_maraka": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "base_house",
+        "sign_class",
+        "badhaka_house",
+        "maraka_houses"
+      ],
+      "properties": {
+        "base_house": {
+          "$ref": "#/$defs/house_number"
+        },
+        "sign_class": {
+          "enum": [
+            "movable",
+            "fixed",
+            "common"
+          ]
+        },
+        "badhaka_house": {
+          "$ref": "#/$defs/house_number"
+        },
+        "maraka_houses": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/house_number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "badhaka_significators": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "maraka_significators": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        }
+      }
+    },
+    "topic_judgment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "topic",
+        "base_house",
+        "outcome",
+        "delayed",
+        "labels",
+        "deciders"
+      ],
+      "properties": {
+        "topic": {
+          "enum": [
+            "short_life",
+            "good_health",
+            "illness",
+            "cure",
+            "accident",
+            "absent_person_alive",
+            "news",
+            "telephone_call",
+            "arrival_same_day",
+            "servant_returns",
+            "child_returns_from_school",
+            "parcel",
+            "goods_delivered",
+            "reach_home",
+            "appeal",
+            "negotiation_business",
+            "negotiation_marriage",
+            "negotiation_adoption",
+            "interview",
+            "report_true",
+            "exchange",
+            "journalism",
+            "sign_agreement",
+            "move_gains",
+            "build_house",
+            "buy_built_house",
+            "sell_property",
+            "give_possession",
+            "buy_vehicle",
+            "sell_vehicle",
+            "buy_article",
+            "sale_profit",
+            "competitive_examination",
+            "treasure",
+            "college_admission",
+            "lay_foundation",
+            "medical_examination",
+            "love_materialises",
+            "child_recovers",
+            "business_partner",
+            "actor",
+            "children_querent",
+            "children_partner",
+            "twins",
+            "pregnant",
+            "birth_date",
+            "adopted_child_moves",
+            "lottery",
+            "politician",
+            "overdraft",
+            "borrow",
+            "repay",
+            "recover_loan",
+            "recover_stolen",
+            "lost_property",
+            "reappointment",
+            "enter_service",
+            "employ_servant",
+            "litigation",
+            "pets",
+            "win_person_over",
+            "marriage",
+            "second_marriage",
+            "divorce",
+            "spouse_returns",
+            "reunion",
+            "partnership_continues",
+            "start_business",
+            "release_film",
+            "faithful",
+            "dowry",
+            "scholarship",
+            "donation",
+            "absent_person_returns",
+            "absent_person_left",
+            "overseas",
+            "higher_studies",
+            "research",
+            "passport",
+            "settle_abroad",
+            "overseas_for_training",
+            "overseas_on_promotion",
+            "imprisonment",
+            "raid",
+            "transfer",
+            "leave_or_tour",
+            "own_earnings",
+            "promotion",
+            "seniority",
+            "change_of_job",
+            "reinstatement",
+            "own_press",
+            "high_office",
+            "spiritual_life",
+            "renunciation",
+            "buy_moment",
+            "sell_moment",
+            "education"
+          ]
+        },
+        "base_house": {
+          "$ref": "#/$defs/house_number"
+        },
+        "outcome": {
+          "enum": [
+            "PROMISED",
+            "DENIED",
+            "UNDECIDED",
+            "CONFLICT",
+            "NOT_JUDGED"
+          ]
+        },
+        "delayed": {
+          "type": "boolean"
+        },
+        "labels": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "ACCIDENT",
+              "ACUTE",
+              "CALL_FAILS",
+              "CHRONIC",
+              "COMES_BACK",
+              "COMPLICATIONS",
+              "DELAY",
+              "DISEASE",
+              "DOES_NOT_LEAVE",
+              "FEVER",
+              "FOR_SERVICE",
+              "FOR_STUDY",
+              "HOSPITAL",
+              "ILL",
+              "INSTALMENTS",
+              "LIFE_THREATENING",
+              "LONG_CONFINEMENT",
+              "LONG_HALT",
+              "MISCHIEF",
+              "NO_PURPOSE",
+              "OTHER_PARTY_WITHDRAWS",
+              "PARTY_NOT_REACHED",
+              "PART_ONLY",
+              "PROSPEROUS",
+              "QUERENT_GIVES",
+              "QUERENT_WITHDRAWS",
+              "REPAIRS",
+              "REPEATED_SALES",
+              "SEPARATION_FIRST",
+              "SETTLES_THERE",
+              "SOON",
+              "TO_BE_REPAID",
+              "UNDUE_DELAY"
+            ]
+          }
+        },
+        "deciders": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/decider"
+          }
+        },
+        "lords_at_date": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "lords_not_signifying": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        }
+      }
+    },
+    "event_timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "basis",
+        "selected",
+        "wait_for_direct",
+        "pace",
+        "transit_rows",
+        "transit_rows_without_sign"
+      ],
+      "properties": {
+        "event_houses": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/house_number"
+          },
+          "minItems": 1
+        },
+        "significators": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "rejected": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "dropped": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "basis": {
+          "enum": [
+            "common",
+            "significators",
+            "ruling_planets"
+          ]
+        },
+        "selected": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "wait_for_direct": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "pace": {
+          "enum": [
+            "fast",
+            "medium",
+            "slow"
+          ]
+        },
+        "joint_periods": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/joint_period"
+          }
+        },
+        "transit_body": {
+          "enum": [
+            "ascendant",
+            "moon",
+            "sun",
+            "jupiter"
+          ]
+        },
+        "transit_rows": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 249
+          }
+        },
+        "transit_rows_without_sign": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 249
+          }
+        },
+        "date_windows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/date_window"
+          }
+        }
+      }
+    }
+  },
+  "if": {
+    "required": [
+      "error"
+    ]
+  },
+  "then": {
+    "not": {
+      "anyOf": [
+        {
+          "required": [
+            "sub_lord_tables"
+          ]
+        },
+        {
+          "required": [
+            "rasi_bhava_core"
+          ]
+        },
+        {
+          "required": [
+            "vimshottari_dasha"
+          ]
+        },
+        {
+          "required": [
+            "ruling_planets"
+          ]
+        },
+        {
+          "required": [
+            "significators"
+          ]
+        },
+        {
+          "required": [
+            "badhaka_maraka"
+          ]
+        },
+        {
+          "required": [
+            "topic_judgment"
+          ]
+        },
+        {
+          "required": [
+            "event_timing"
+          ]
+        }
+      ]
+    }
+  },
+  "else": {
+    "properties": {
+      "boundary_params": {
+        "$ref": "#/$defs/boundary_params"
+      }
+    }
+  },
+  "$defs": {
+    "arcsec": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1295999
+    },
+    "house_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "sign": {
+      "enum": [
+        "aries",
+        "taurus",
+        "gemini",
+        "cancer",
+        "leo",
+        "virgo",
+        "libra",
+        "scorpio",
+        "sagittarius",
+        "capricorn",
+        "aquarius",
+        "pisces"
+      ]
+    },
+    "star": {
+      "enum": [
+        "ashwini",
+        "bharani",
+        "krittika",
+        "rohini",
+        "mrigashira",
+        "ardra",
+        "punarvasu",
+        "pushya",
+        "ashlesha",
+        "magha",
+        "purva_phalguni",
+        "uttara_phalguni",
+        "hasta",
+        "chitra",
+        "swati",
+        "vishakha",
+        "anuradha",
+        "jyeshtha",
+        "mula",
+        "purva_ashadha",
+        "uttara_ashadha",
+        "shravana",
+        "dhanishta",
+        "shatabhisha",
+        "purva_bhadrapada",
+        "uttara_bhadrapada",
+        "revati"
+      ]
+    },
+    "graha": {
+      "enum": [
+        "sun",
+        "moon",
+        "mars",
+        "mercury",
+        "jupiter",
+        "venus",
+        "saturn",
+        "rahu",
+        "ketu"
+      ]
+    },
+    "sign_ruler": {
+      "enum": [
+        "sun",
+        "moon",
+        "mars",
+        "mercury",
+        "jupiter",
+        "venus",
+        "saturn"
+      ]
+    },
+    "civil_date": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "year",
+        "month",
+        "day"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer"
+        },
+        "month": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "day": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30
+        }
+      }
+    },
+    "boundary_params": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ascendant_point",
+        "ayanamsa_model",
+        "dasha_year_basis",
+        "day_rollover",
+        "house_system",
+        "node_model",
+        "rounding",
+        "ruling_planet_roles"
+      ],
+      "properties": {
+        "ascendant_point": {
+          "const": "sub_commencement"
+        },
+        "ayanamsa_model": {
+          "const": "kp_reader1_year_table"
+        },
+        "dasha_year_basis": {
+          "const": "civil_30_day_month"
+        },
+        "day_rollover": {
+          "const": "sunrise"
+        },
+        "house_system": {
+          "const": "placidus_geographic"
+        },
+        "node_model": {
+          "const": "mean"
+        },
+        "rounding": {
+          "const": "half_up"
+        },
+        "ruling_planet_roles": {
+          "enum": [
+            "five",
+            "four"
+          ]
+        }
+      }
+    },
+    "cusp": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "house",
+        "longitude_arcsec",
+        "sign",
+        "owner",
+        "star",
+        "star_lord",
+        "sub_lord"
+      ],
+      "properties": {
+        "house": {
+          "$ref": "#/$defs/house_number"
+        },
+        "longitude_arcsec": {
+          "$ref": "#/$defs/arcsec"
+        },
+        "sign": {
+          "$ref": "#/$defs/sign"
+        },
+        "owner": {
+          "$ref": "#/$defs/sign_ruler"
+        },
+        "star": {
+          "$ref": "#/$defs/star"
+        },
+        "star_lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "sub_lord": {
+          "$ref": "#/$defs/graha"
+        }
+      }
+    },
+    "graha_position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "longitude_arcsec",
+        "sign",
+        "sign_lord",
+        "star",
+        "star_lord",
+        "sub_lord",
+        "retrograde"
+      ],
+      "properties": {
+        "longitude_arcsec": {
+          "$ref": "#/$defs/arcsec"
+        },
+        "sign": {
+          "$ref": "#/$defs/sign"
+        },
+        "sign_lord": {
+          "$ref": "#/$defs/sign_ruler"
+        },
+        "star": {
+          "$ref": "#/$defs/star"
+        },
+        "star_lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "sub_lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "house": {
+          "$ref": "#/$defs/house_number"
+        },
+        "retrograde": {
+          "type": "boolean"
+        }
+      }
+    },
+    "antara": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lord",
+        "start",
+        "end"
+      ],
+      "properties": {
+        "lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "start": {
+          "$ref": "#/$defs/civil_date"
+        },
+        "end": {
+          "$ref": "#/$defs/civil_date"
+        }
+      }
+    },
+    "bhukti": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lord",
+        "start",
+        "end",
+        "antaras"
+      ],
+      "properties": {
+        "lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "start": {
+          "$ref": "#/$defs/civil_date"
+        },
+        "end": {
+          "$ref": "#/$defs/civil_date"
+        },
+        "antaras": {
+          "type": "array",
+          "minItems": 9,
+          "maxItems": 9,
+          "items": {
+            "$ref": "#/$defs/antara"
+          }
+        }
+      }
+    },
+    "dasha": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lord",
+        "start",
+        "end",
+        "bhuktis"
+      ],
+      "properties": {
+        "lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "start": {
+          "$ref": "#/$defs/civil_date"
+        },
+        "end": {
+          "$ref": "#/$defs/civil_date"
+        },
+        "bhuktis": {
+          "type": "array",
+          "minItems": 9,
+          "maxItems": 9,
+          "items": {
+            "$ref": "#/$defs/bhukti"
+          }
+        }
+      }
+    },
+    "ruling_planet_member": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "graha",
+        "roles",
+        "represents",
+        "strength_rank",
+        "rejected",
+        "rejection_reasons",
+        "delayed"
+      ],
+      "properties": {
+        "graha": {
+          "$ref": "#/$defs/graha"
+        },
+        "roles": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "ascendant_sign_lord",
+              "moon_star_lord",
+              "moon_sign_lord",
+              "day_lord",
+              "ascendant_star_lord"
+            ]
+          }
+        },
+        "represents": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "conjoined",
+            "aspecting",
+            "sign_lord"
+          ],
+          "properties": {
+            "conjoined": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/graha"
+              }
+            },
+            "aspecting": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/graha"
+              }
+            },
+            "sign_lord": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/graha"
+              }
+            }
+          }
+        },
+        "strength_rank": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 16
+        },
+        "rejected": {
+          "type": "boolean"
+        },
+        "rejection_reasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "star_lord_retrograde",
+              "sub_lord_retrograde"
+            ]
+          }
+        },
+        "delayed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "node_agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "conjoined",
+        "star_lord",
+        "aspecting",
+        "sign_lord"
+      ],
+      "properties": {
+        "conjoined": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "star_lord": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "aspecting": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "sign_lord": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        }
+      }
+    },
+    "house_significators": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "house",
+        "tier_a",
+        "tier_b",
+        "tier_c",
+        "tier_d",
+        "node_agency",
+        "tier_e",
+        "all"
+      ],
+      "properties": {
+        "house": {
+          "$ref": "#/$defs/house_number"
+        },
+        "tier_a": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "tier_b": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "tier_c": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "tier_d": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "node_agency": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "tier_e": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "all": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        }
+      }
+    },
+    "cuspal_sub_lord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "house",
+        "sub_lord",
+        "sub_lord_retrograde",
+        "star_lord",
+        "star_lord_retrograde",
+        "unobstructed",
+        "houses_signified"
+      ],
+      "properties": {
+        "house": {
+          "$ref": "#/$defs/house_number"
+        },
+        "sub_lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "sub_lord_retrograde": {
+          "type": "boolean"
+        },
+        "star_lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "star_lord_retrograde": {
+          "type": "boolean"
+        },
+        "unobstructed": {
+          "type": "boolean"
+        },
+        "houses_signified": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/house_number"
+          }
+        }
+      }
+    },
+    "decider": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "house",
+        "sub_lord",
+        "star_lord",
+        "motion",
+        "favourable_houses",
+        "adverse_houses",
+        "conditions_met",
+        "outcome"
+      ],
+      "properties": {
+        "house": {
+          "$ref": "#/$defs/house_number"
+        },
+        "sub_lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "star_lord": {
+          "$ref": "#/$defs/graha"
+        },
+        "motion": {
+          "enum": [
+            "clear",
+            "delayed",
+            "denied",
+            "not_tested"
+          ]
+        },
+        "favourable_houses": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/house_number"
+          }
+        },
+        "adverse_houses": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/house_number"
+          }
+        },
+        "conditions_met": {
+          "type": "boolean"
+        },
+        "outcome": {
+          "enum": [
+            "PROMISED",
+            "DENIED",
+            "UNDECIDED",
+            "CONFLICT"
+          ]
+        }
+      }
+    },
+    "joint_period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dasha",
+        "bhukti",
+        "antara",
+        "start",
+        "end",
+        "antara_strength_rank"
+      ],
+      "properties": {
+        "dasha": {
+          "$ref": "#/$defs/graha"
+        },
+        "bhukti": {
+          "$ref": "#/$defs/graha"
+        },
+        "antara": {
+          "$ref": "#/$defs/graha"
+        },
+        "start": {
+          "$ref": "#/$defs/civil_date"
+        },
+        "end": {
+          "$ref": "#/$defs/civil_date"
+        },
+        "antara_strength_rank": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 16
+        }
+      }
+    },
+    "date_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end",
+        "number"
+      ],
+      "properties": {
+        "start": {
+          "$ref": "#/$defs/civil_date"
+        },
+        "end": {
+          "$ref": "#/$defs/civil_date"
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 249
+        }
+      }
+    },
+    "judgment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "houses",
+        "significators",
+        "rejected",
+        "fruitful"
+      ],
+      "properties": {
+        "houses": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/house_number"
+          },
+          "minItems": 1
+        },
+        "significators": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "rejected": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "fruitful": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        },
+        "common_with_ruling_planets": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/graha"
+          }
+        }
+      }
+    }
+  }
+}

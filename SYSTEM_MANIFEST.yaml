@@ -4,15 +4,15 @@ system_name: "Krishnamurti Paddhati numbered horary (KP Prashna)"
 primary_language: "en"                 # the founder wrote the Readers in English, with Sanskrit terms (sa-Deva in glossary.yaml)
 
 scope:
-  included_modules: ["sub_lord_tables", "rasi_bhava_core", "vimshottari_dasha", "ruling_planets", "significators", "badhaka_maraka", "topic_judgment", "event_timing"]
-  excluded: ["natal_kp", "birth_time_rectification", "sub_sub_lords", "four_step_theory", "cuspal_interlinks", "fortuna", "remedies", "prose_interpretation", "ui", "production_runtime_code"]
+  included_modules: ["sub_lord_tables", "rasi_bhava_core", "vimshottari_dasha", "ruling_planets", "significators", "badhaka_maraka"]
+  excluded: ["yes_or_no_to_a_question", "choice_of_a_date", "natal_kp", "birth_time_rectification", "sub_sub_lords", "four_step_theory", "cuspal_interlinks", "fortuna", "remedies", "prose_interpretation", "ui", "production_runtime_code"]
 
 metamodel:
   primitive_units: "12 signs + 27 stars + 243 subs = 249 numbered rows"
   placements: "sidereal longitudes of 9 grahas and 12 Placidus cusps"
   cycle_engines: "Vimshottari balance, dasha, bhukti, antara"
-  computed_indices: "significator tiers a to e, node agency, ruling planets, badhaka and maraka houses, outcome of a question, joint periods"
-  relational_flags: "conjunction, aspect, retrograde, rejected, delayed, unobstructed"
+  computed_indices: "significator tiers a to e, node agency, ruling planets, badhaka and maraka houses"
+  relational_flags: "conjunction, aspect, retrograde, rejected"
 
 active_ports:
   astronomical: true

@@ -1,6 +1,6 @@
 # ADR-0009: The playbook now answers questions
 
-- Status: ACCEPTED (RUN-0004)
+- Status: ACCEPTED (RUN-0004); SUPERSEDED by ADR-0012 (RUN-0007), except the badhaka and maraka houses
 - Changes: the scope set in ADR-0008 and SYSTEM_MANIFEST.yaml. ADR-0008 itself stays as it was written.
 
 ## Context

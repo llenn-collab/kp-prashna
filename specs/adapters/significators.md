@@ -1,8 +1,8 @@
 # Module `significators`
 
 Which houses each graha signifies. Base witness: SRC-KR6 (ADR-0001, ADR-0005, ADR-0006). Ports: `cast`, `astronomical`,
-`calendrical`. Calls K1 to K5. The houses of a question come from `topic_judgment` and `event_timing`; `judgment_houses` is for a group
-of the caller's own.
+`calendrical`. Calls K1 to K5. `judgment_houses` is a group of the caller's own. Nothing here says whether a
+house or a planet is good or bad for a question.
 
 ## S1. Direct houses
 
@@ -56,9 +56,9 @@ It is the weakest tier and is never counted in `all`.
 ## S4. Sub lord of a cusp
 
 **S4.1 NORMATIVE.** For each cusp: `sub_lord`, whether it is retrograde, its `star_lord`, whether that is retrograde, and
-`houses_signified` = S(sub_lord). `unobstructed` is true when neither is retrograde.
+`houses_signified` = S(sub_lord).
 - source_id: SRC-KR6 · locus: pp.146, 178, 192, 210, 214, 220, 222, 287, 314 · evidence_tier: 1 · confidence: VERIFIED_PRIMARY
-- NOTE: the founder answers the question from the sub lord of the deciding cusp before he dates anything. This clause gives the facts he reads; the answer is Q2.
+- NOTE: the founder answers a question from the sub lord of the deciding cusp. This clause gives the facts he reads and no answer (ADR-0012).
 
 ## S5. Group of houses
 

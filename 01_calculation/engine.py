@@ -1,15 +1,12 @@
-"""From a number, a moment and a place to a finished chart: the port in two or three steps around the playbook's kernel (K0.2)."""
-import calendar
+"""From a number, a moment and a place to a finished chart: the port in two steps around the playbook's kernel (K0.2)."""
 from dataclasses import dataclass
-from datetime import date, datetime, timedelta
 from fractions import Fraction
 
 from divisions import chain
 from kernel import chart_state, derivation_trace
 from kernel.contract import half_up
-from kernel.dasha import serial
-from kernel.positions import ayanamsa, house_of
-from kernel.tables import CIRCLE, HORARY, WEEKDAYS
+from kernel.positions import house_of
+from kernel.tables import CIRCLE, WEEKDAYS
 from request import PrashnaRequest, civil
 
 PORT_HOUSES=(2,3,10,11,12)
@@ -64,44 +61,9 @@ def calculate_chart(request):
         'grahas':{g.name.lower():{'tropical_longitude_arcsec':arcsec(g.tropical_longitude),'is_retrograde':g.speed_deg_per_day<0}
                   for g in sky.grahas}}
     state=chart_state(params,inputs)
-    crossings=[]
-    timing=state.get('event_timing',{})
-    if request.horizon and 'error' not in state and timing:
-        crossings=_crossings(request,timing,ephemeris)
-        inputs['input_ports']['astronomical']['transits']=[
-            {'body':t.body,'number':t.number,'start':civil(t.start),'end':civil(t.end)} for t in crossings]
-        state=chart_state(params,inputs)
-    return Calculation(state,inputs,params,_provenance(request,sky,armc,crossings,state))
+    return Calculation(state,inputs,params,_provenance(request,sky,armc,state))
 
-def real_day(day):
-    """A 30-day-month label as a date on the wall: 30 February becomes the last of February."""
-    return date(day['year'],day['month'],min(day['day'],calendar.monthrange(day['year'],day['month'])[1]))
-
-def horizon_end(request,joint):
-    """How far ahead the port looks. The playbook names the horizons and gives them no length."""
-    at=request.at
-    midnight=at.replace(hour=0,minute=0,second=0,microsecond=0)
-    if request.horizon=='same_day':
-        return midnight+timedelta(days=1)
-    if request.horizon=='years':
-        if not joint:
-            return at
-        return datetime.combine(max(real_day(p['end']) for p in joint)+timedelta(days=1),midnight.timetz())
-    year,month=(at.year,at.month+1) if request.horizon=='within_month' else (at.year+1,at.month)
-    if month>12:
-        year,month=year+1,1
-    return at.replace(year=year,month=month,day=min(at.day,calendar.monthrange(year,month)[1]))
-
-def _crossings(request,timing,ephemeris):
-    joint=timing.get('joint_periods')
-    found=ephemeris.transits(request,timing['transit_body'],set(timing['transit_rows']),list(HORARY.values()),ayanamsa,
-                             horizon_end(request,joint))
-    if joint is None:
-        return found
-    spans=[(serial(p['start']),serial(p['end'])) for p in joint]
-    return [t for t in found if any(serial(civil(t.start))<=end and start<=serial(civil(t.end)) for start,end in spans)]
-
-def _provenance(request,sky=None,armc=None,crossings=(),state=None):
+def _provenance(request,sky=None,armc=None,state=None):
     """What the port did. Nothing here is part of ChartState."""
     record={'judgment_local':request.at.isoformat(),'judgment_utc':request.utc.isoformat(),
             'latitude':request.lat,'longitude':request.lon,
@@ -116,9 +78,6 @@ def _provenance(request,sky=None,armc=None,crossings=(),state=None):
         graha_sources={g.name.lower():g.source for g in sky.grahas}|{'ketu':'opposite_rahu'})
     if armc is not None:
         record['numbered_armc_deg']=armc
-    if crossings:
-        record['transits']=[{'body':t.body,'number':t.number,'enters':t.start.isoformat(timespec='seconds'),
-                             'leaves':t.end.isoformat(timespec='seconds')} for t in crossings]
     if sky.auxiliary and state:
         record['auxiliary_points']=_auxiliary(sky,state)
     return record

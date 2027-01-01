@@ -24,12 +24,9 @@ WEEKDAYS=tuple(r['weekday'] for r in DATA['weekday_lords'])
 WEEKDAY_LORDS={r['weekday']:r['graha'] for r in DATA['weekday_lords']}
 SIGN_CLASS={r['sign']:r['sign_class'] for r in DATA['sign_class']}
 BADHAKA={r['sign_class']:r['badhaka_house'] for r in DATA['badhaka']}
-TRANSIT_BODY={r['horizon']:r['body'] for r in DATA['transit_body']}
 AYANAMSA={r['year']:r['ayanamsa_arcsec'] for r in DATA['ayanamsa_rows']}
 AYANAMSA_AFTER=DATA['ayanamsa_after_table']
 HORARY={r['number']:r for r in DATA['horary_rows']}
-RELATIONS={r['person']:r['base_house'] for r in DATA['relations']}
-TOPICS={r['topic']:r for r in DATA['topics']}
 CLAUSE_SOURCES=DATA['clause_sources']
 ASPECTS={g:frozenset(r['aspect'] for r in DATA['aspects'] if r['graha']==g) for g in GRAHAS}
 

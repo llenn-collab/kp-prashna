@@ -5,7 +5,7 @@
 ## What comes from the book
 
 Every step from the positions onward: the 249 rows, star and sub lords, houses, significators with the nodes' agency, ruling planets with the rejection rule,
-dasha on 30-day months, badhaka and maraka, yes or no, and dates. Clause numbers are in the code and in each `derivation_trace.json`. The ayanamsa is the yearly
+dasha on 30-day months, and the badhaka and maraka houses. The engine calculates a chart and judges no question. Clause numbers are in the code and in each `derivation_trace.json`. The ayanamsa is the yearly
 table of Reader I (B1.1 to B1.3), constant through the calendar year.
 
 ## What the engine decides
@@ -17,8 +17,7 @@ table of Reader I (B1.1 to B1.3), constant through the calendar year.
 - **Actual ascendant:** used only for the ruling planets, apart from the numbered cusps.
 - **Day lord:** from sunrise to sunrise. Sunrise is the upper limb at sea level with the standard atmosphere of the Swiss routine. The record also keeps the civil weekday.
 - **Time scale and obliquity:** `--time-scale` and `--cusp-obliquity` stay as settings of the astronomy. The playbook does not mention them.
-- **Transits (E3.3):** found by searching the same ephemeris. The ayanamsa is the one for the year in which the body stands there. The readings are listed in the
-  [conformance report](../02_verification/playbook-conformance.md).
+- **Latitude and longitude:** any number of decimals, used as given.
 
 ## Data files
 

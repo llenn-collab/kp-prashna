@@ -1,5 +1,5 @@
 # Worked examples of the founder that were read, and how many of their printed results the rules reproduce.
-# conforms counts printed results that are in tests/golden_vectors.json as primary_text. differs counts printed results that do not
+# conforms counts printed results that are primary_text in tests/golden_vectors.json or, since RUN-0007, in annex/questions-and-dates/vectors.json. differs counts printed results that do not
 # follow the rules; they are listed in tables/apparatus_criticus.yaml and are not vectors.
 schema_version: "1.0"
 source_id: SRC-KR6
@@ -59,7 +59,7 @@ not_vectors:
   - {example: "No. 184", locus: "p.293", result: "balance 2 days from the rule"}
   - {example: "No. 248", locus: "p.290", result: "balance 2 days from the rule"}
   - {example: "No. 156 (19-2-1969)", locus: "p.251", result: "balance printed 3y 2m 5d, by the rule 2y 11m 23d", note: "found in RUN-0004"}
-# Printed results of the question modules: answers, labels, lists, periods and transit arcs. role: see tests/holdout_split.yaml.
+# Annex only (ADR-0012). Printed results of the question modules: answers, labels, lists, periods and transit arcs. role: see annex/questions-and-dates/holdout_split.yaml.
 question_results:
   - {example: "188", horary_number: 188, topic: sell_property, base_house: 1, locus: "pp.177-178", conforms: 3, differs: 0}
   - {example: "175", horary_number: 175, topic: children_querent, base_house: 1, locus: "pp.192-194", conforms: 1, differs: 0}

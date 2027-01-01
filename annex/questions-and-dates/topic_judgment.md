@@ -1,7 +1,9 @@
 # Module `topic_judgment`
 
+> **INFORMATIVE annex.** Out of scope since RUN-0007 (ADR-0012). See [README.md](README.md).
+
 Yes or no to a question, with the sub lord that decides it. Base witness: SRC-KR6 (ADR-0009, ADR-0010). Ports: all three.
-Calls K0 to K5, S1, S2, D2 and L1. The questions and their houses are data: TBL-TOPICS in `tables/topic_rules.yaml`, one row for each, with its page.
+Calls K0 to K5, S1, S2, D2 and L1. The questions and their houses are data: TBL-TOPICS in `topic_rules.yaml`, one row for each, with its page.
 
 What comes out is the founder's judgment of the chart. It is not evidence that the event will happen, and it is no advice. Rows marked `sensitive`
 touch death, health, crime or private life; a program built on this MUST decide for itself whether to show them.
@@ -122,7 +124,7 @@ An empty list holds.
 
 ## Evidence
 
-Every chart was marked as settling a rule or only testing it before any was scored: `tests/holdout_split.yaml`. Of 35 printed answers on test charts, 30
+Every chart was marked as settling a rule or only testing it before any was scored: `holdout_split.yaml`. Of 35 printed answers on test charts, 30
 agreed when they were first scored; of the 28 where he says yes, 25, of the 7 where he says no, 5. A rule that always said yes would have scored 28,
 so the test bears mostly on the questions he denies, which are few. After that scoring one row was found to be miscopied and was corrected; its chart was
 moved to the settling group, where all 15 answers agree, and 30 of 34 remain on the test side. The four answers that differ are APP-017 to APP-019.

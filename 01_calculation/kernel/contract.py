@@ -5,7 +5,6 @@ import json
 from pathlib import Path
 
 from . import schema
-from .tables import RELATIONS, TOPICS
 
 LINEAGE_PROFILE='ksk_reader_vi'
 DEFAULT_BOUNDARY_PARAMS={
@@ -72,7 +71,7 @@ def check_boundary(boundary_params):
         raise PlaybookError('UNSUPPORTED_BOUNDARY_PARAM')
 
 def check_inputs(inputs):
-    """K0.5, checks 2 to 7 in their order. Check 8 needs the cusps and is in positions.py."""
+    """K0.5, checks 2 to 4 in their order. Check 5 needs the cusps and is in positions.py."""
     ports=inputs['input_ports']
     cast,calendar=ports['cast'],ports['calendrical']
     if cast and not 1<=cast['horary_number']<=249:
@@ -80,22 +79,5 @@ def check_inputs(inputs):
     houses=inputs.get('judgment_houses')
     if houses is not None and (not houses or len(set(houses))!=len(houses) or not all(1<=h<=12 for h in houses)):
         raise PlaybookError('JUDGMENT_HOUSES_INVALID')
-    question=inputs.get('question')
-    if question is not None:
-        if question['topic'] not in TOPICS:
-            raise PlaybookError('TOPIC_UNKNOWN')
-        person=question.get('person')
-        if person is not None and person not in RELATIONS:
-            raise PlaybookError('PERSON_UNKNOWN')
-        house=question.get('base_house')
-        if house is not None and (not 1<=house<=12 or (person is not None and house!=RELATIONS[person])):
-            raise PlaybookError('BASE_HOUSE_INVALID')
     if calendar and calendar['civil_date']['year']<1840:
         raise PlaybookError('AYANAMSA_OUT_OF_RANGE')
-
-def base_house(inputs):
-    """Q1.2: the house given, or the person's, or 1."""
-    question=inputs.get('question') or {}
-    if question.get('base_house') is not None:
-        return question['base_house']
-    return RELATIONS[question['person']] if question.get('person') is not None else 1

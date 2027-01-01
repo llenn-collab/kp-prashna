@@ -1,3 +1,4 @@
+# INFORMATIVE annex. Out of scope since RUN-0007 (ADR-0012).
 # Which printed charts were used to settle a rule of topic_judgment or event_timing, and which only tested it.
 # Written and committed before any chart was scored against the new rules. Whoever wrote it had already read every page, so the
 # test charts were not unseen; what the split promises is that no rule was changed to fit them. Any later move from test to settle
