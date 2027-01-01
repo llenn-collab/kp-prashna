@@ -1,0 +1,63 @@
+# evidence_tier: 1 base witness, 2 same author elsewhere, 3 practitioner commentary, 4 reference oracle.
+schema_version: "1.0"
+sources:
+  - id: SRC-KR6
+    title: "K. S. Krishnamurti, Krishnamurti Padhdhati, Reader VI: Horary Astrology"
+    role: base_witness
+    evidence_tier: 1
+    url: "https://archive.org/details/kp-readers"
+    access_route: "Tier 2: page images read in a browser, item file 'KP reader_6_Horary Astrology'"
+    read: "the whole book for rules and worked charts; every page cited here was read on its image, not on OCR text"
+    missing_from_scan: ["pp.89, 90, 91, 93, 95 (part of the 249-row table; supplied by SRC-KAB)"]
+    status: OPEN_ACCESSED
+    confidence: VERIFIED_PRIMARY
+    rights: "in copyright (the author died in 1972); cited by page, not reproduced"
+  - id: SRC-KR1
+    title: "K. S. Krishnamurti, Reader I: Casting the Horoscope"
+    role: base_witness_for_ayanamsa
+    evidence_tier: 2
+    url: "https://archive.org/details/kp-readers"
+    access_route: "Tier 2: page images"
+    read: "pp.57-59"
+    status: OPEN_ACCESSED
+    confidence: VERIFIED_PRIMARY
+  - id: SRC-KR3
+    title: "K. S. Krishnamurti, Reader III: Predictive Stellar Astrology"
+    role: corroborating_same_author
+    evidence_tier: 2
+    url: "https://archive.org/details/kp-readers"
+    access_route: "Tier 2: page images"
+    read: "pp.10-12"
+    status: OPEN_ACCESSED
+    confidence: VERIFIED_PRIMARY
+  - id: SRC-KAB
+    title: "K. S. Krishnamurti (ed.), Astrology for Beginners, vols. 1 to 6"
+    role: corroborating_same_author
+    evidence_tier: 2
+    url: "https://archive.org/details/kp-readers"
+    access_route: "Tier 2: page images"
+    read: "pp.640-649, rows 1 to 207 of the 249-row table"
+    status: OPEN_ACCESSED
+    confidence: VERIFIED_PRIMARY
+  - id: SRC-MOIRA
+    title: "Moira, horary reference test with a SHA-256 per page of the Reader VI table"
+    role: reference_oracle
+    evidence_tier: 4
+    path: "_shared/sources/moira-horary-reference.py.txt"
+    status: OPEN_ACCESSED
+    use: "cross-check only; see tests/oracle/README.md"
+  - id: SRC-ENGINE
+    title: "The engine in this repository at commit b83a735"
+    role: reference_oracle
+    evidence_tier: 4
+    path: "01_calculation/"
+    status: OPEN_ACCESSED
+    use: "compared in ENGINE_DIVERGENCES.md; never evidence"
+  - id: SRC-RAPHAEL
+    title: "Raphael's Tables of Houses and Ephemeris, the founder's own astronomical source"
+    role: port_background
+    evidence_tier: 3
+    status: NOT_CONSULTED
+    use: "not output-affecting: every vector pins the port values"
+drop_in_files: []        # none was needed; each file added here must get sha256 and bytes
+script_collation: "English text and Arabic figures. Figures on the watchlist (3/5/8, 1/7, 0/6) were checked against the rule that the rows or sums must obey; APP-002 and APP-007 list what that turned up."

@@ -1,0 +1,253 @@
+# Closed symbol table. Every schema key and value, table key and back-quoted identifier in specs/ resolves here.
+# Sanskrit terms: Devanagari (NFC) and IAST. The founder wrote in English; his own English terms have original: null.
+schema_version: "1.0"
+normalization: NFC
+terms:
+  - {id: aries, original: "मेष", translit: "meṣa", en: "Aries", kind: sign}
+  - {id: taurus, original: "वृषभ", translit: "vṛṣabha", en: "Taurus", kind: sign}
+  - {id: gemini, original: "मिथुन", translit: "mithuna", en: "Gemini", kind: sign}
+  - {id: cancer, original: "कर्क", translit: "karka", en: "Cancer", kind: sign}
+  - {id: leo, original: "सिंह", translit: "siṃha", en: "Leo", kind: sign}
+  - {id: virgo, original: "कन्या", translit: "kanyā", en: "Virgo", kind: sign}
+  - {id: libra, original: "तुला", translit: "tulā", en: "Libra", kind: sign}
+  - {id: scorpio, original: "वृश्चिक", translit: "vṛścika", en: "Scorpio", kind: sign}
+  - {id: sagittarius, original: "धनु", translit: "dhanu", en: "Sagittarius", kind: sign}
+  - {id: capricorn, original: "मकर", translit: "makara", en: "Capricorn", kind: sign}
+  - {id: aquarius, original: "कुम्भ", translit: "kumbha", en: "Aquarius", kind: sign}
+  - {id: pisces, original: "मीन", translit: "mīna", en: "Pisces", kind: sign}
+  - {id: ashwini, original: "अश्विनी", translit: "aśvinī", en: "Ashwini", kind: star}
+  - {id: bharani, original: "भरणी", translit: "bharaṇī", en: "Bharani", kind: star}
+  - {id: krittika, original: "कृत्तिका", translit: "kṛttikā", en: "Krittika", kind: star}
+  - {id: rohini, original: "रोहिणी", translit: "rohiṇī", en: "Rohini", kind: star}
+  - {id: mrigashira, original: "मृगशिरा", translit: "mṛgaśirā", en: "Mrigashira", kind: star}
+  - {id: ardra, original: "आर्द्रा", translit: "ārdrā", en: "Ardra", kind: star}
+  - {id: punarvasu, original: "पुनर्वसु", translit: "punarvasu", en: "Punarvasu", kind: star}
+  - {id: pushya, original: "पुष्य", translit: "puṣya", en: "Pushya", kind: star}
+  - {id: ashlesha, original: "आश्लेषा", translit: "āśleṣā", en: "Ashlesha", kind: star}
+  - {id: magha, original: "मघा", translit: "maghā", en: "Magha", kind: star}
+  - {id: purva_phalguni, original: "पूर्व फाल्गुनी", translit: "pūrva phālgunī", en: "Purva Phalguni", kind: star}
+  - {id: uttara_phalguni, original: "उत्तर फाल्गुनी", translit: "uttara phālgunī", en: "Uttara Phalguni", kind: star}
+  - {id: hasta, original: "हस्त", translit: "hasta", en: "Hasta", kind: star}
+  - {id: chitra, original: "चित्रा", translit: "citrā", en: "Chitra", kind: star}
+  - {id: swati, original: "स्वाति", translit: "svāti", en: "Swati", kind: star}
+  - {id: vishakha, original: "विशाखा", translit: "viśākhā", en: "Vishakha", kind: star}
+  - {id: anuradha, original: "अनुराधा", translit: "anurādhā", en: "Anuradha", kind: star}
+  - {id: jyeshtha, original: "ज्येष्ठा", translit: "jyeṣṭhā", en: "Jyeshtha", kind: star}
+  - {id: mula, original: "मूल", translit: "mūla", en: "Mula", kind: star}
+  - {id: purva_ashadha, original: "पूर्वाषाढा", translit: "pūrvāṣāḍhā", en: "Purva Ashadha", kind: star}
+  - {id: uttara_ashadha, original: "उत्तराषाढा", translit: "uttarāṣāḍhā", en: "Uttara Ashadha", kind: star}
+  - {id: shravana, original: "श्रवण", translit: "śravaṇa", en: "Shravana", kind: star}
+  - {id: dhanishta, original: "धनिष्ठा", translit: "dhaniṣṭhā", en: "Dhanishta", kind: star}
+  - {id: shatabhisha, original: "शतभिषा", translit: "śatabhiṣā", en: "Shatabhisha", kind: star}
+  - {id: purva_bhadrapada, original: "पूर्व भाद्रपदा", translit: "pūrva bhādrapadā", en: "Purva Bhadrapada", kind: star}
+  - {id: uttara_bhadrapada, original: "उत्तर भाद्रपदा", translit: "uttara bhādrapadā", en: "Uttara Bhadrapada", kind: star}
+  - {id: revati, original: "रेवती", translit: "revatī", en: "Revati", kind: star}
+  - {id: sun, original: "सूर्य", translit: "sūrya", en: "Sun", kind: graha}
+  - {id: moon, original: "चन्द्र", translit: "candra", en: "Moon", kind: graha}
+  - {id: mars, original: "मङ्गल", translit: "maṅgala", en: "Mars", kind: graha}
+  - {id: mercury, original: "बुध", translit: "budha", en: "Mercury", kind: graha}
+  - {id: jupiter, original: "गुरु", translit: "guru", en: "Jupiter", kind: graha}
+  - {id: venus, original: "शुक्र", translit: "śukra", en: "Venus", kind: graha}
+  - {id: saturn, original: "शनि", translit: "śani", en: "Saturn", kind: graha}
+  - {id: rahu, original: "राहु", translit: "rāhu", en: "Rahu", kind: graha}
+  - {id: ketu, original: "केतु", translit: "ketu", en: "Ketu", kind: graha}
+  - {id: sunday, original: "रविवार", translit: "ravivāra", en: "Sunday", kind: weekday}
+  - {id: monday, original: "सोमवार", translit: "somavāra", en: "Monday", kind: weekday}
+  - {id: tuesday, original: "मङ्गलवार", translit: "maṅgalavāra", en: "Tuesday", kind: weekday}
+  - {id: wednesday, original: "बुधवार", translit: "budhavāra", en: "Wednesday", kind: weekday}
+  - {id: thursday, original: "गुरुवार", translit: "guruvāra", en: "Thursday", kind: weekday}
+  - {id: friday, original: "शुक्रवार", translit: "śukravāra", en: "Friday", kind: weekday}
+  - {id: saturday, original: "शनिवार", translit: "śanivāra", en: "Saturday", kind: weekday}
+  - {id: graha, original: "ग्रह", translit: "graha", en: "one of the nine: seven planets and two nodes", kind: term}
+  - {id: grahas, original: "ग्रहाः", translit: "grahāḥ", en: "the nine grahas, or those supplied", kind: term}
+  - {id: sign, original: "राशि", translit: "rāśi", en: "sign of the zodiac", kind: term}
+  - {id: sign_lord, original: "राशि स्वामी", translit: "rāśi svāmī", en: "lord of a sign", kind: term}
+  - {id: star, original: "नक्षत्र", translit: "nakṣatra", en: "one of the 27 stars", kind: term}
+  - {id: star_lord, original: "नक्षत्र स्वामी", translit: "nakṣatra svāmī", en: "lord of a star", kind: term}
+  - {id: sub_lord, original: "उप स्वामी", translit: "upa svāmī", en: "lord of a sub, the founder's division of a star", kind: term}
+  - {id: house, original: "भाव", translit: "bhāva", en: "house", kind: term}
+  - {id: owner, original: "भावाधिपति", translit: "bhāvādhipati", en: "lord of the sign on a house cusp", kind: term}
+  - {id: cusps, original: "भावारम्भ", translit: "bhāvārambha", en: "first points of the twelve houses", kind: term}
+  - {id: ascendant, original: "लग्न", translit: "lagna", en: "ascendant, fixed by the horary number", kind: term}
+  - {id: actual_ascendant, original: "तात्कालिक लग्न", translit: "tātkālika lagna", en: "ascendant really rising at judgment", kind: term}
+  - {id: ayanamsa_arcsec, original: "अयनांश", translit: "ayanāṃśa", en: "distance between the tropical and the sidereal zero point", kind: term}
+  - {id: dasha, original: "दशा", translit: "daśā", en: "major period", kind: term}
+  - {id: dashas, original: "दशाः", translit: "daśāḥ", en: "the nine major periods", kind: term}
+  - {id: bhukti, original: "भुक्ति", translit: "bhukti", en: "sub-period of a dasha", kind: term}
+  - {id: bhuktis, original: "भुक्तयः", translit: "bhuktayaḥ", en: "the nine sub-periods of a dasha", kind: term}
+  - {id: antara, original: "अन्तर", translit: "antara", en: "sub-period of a bhukti", kind: term}
+  - {id: antaras, original: "अन्तराः", translit: "antarāḥ", en: "the nine sub-periods of a bhukti", kind: term}
+  - {id: balance, original: "दशा शेष", translit: "daśā śeṣa", en: "part of the first dasha still to run at judgment", kind: term}
+  - {id: vimshottari_dasha, original: "विंशोत्तरी दशा", translit: "viṃśottarī daśā", en: "120-year dasha cycle; module", kind: term}
+  - {id: rasi_bhava_core, original: "राशि भाव", translit: "rāśi bhāva", en: "chart of signs and houses; module", kind: term}
+  - {id: retrograde, original: "वक्र", translit: "vakra", en: "moving backward; never true of Sun, Moon or the nodes here", kind: term}
+  - {id: aspect, original: "दृष्टि", translit: "dṛṣṭi", en: "aspect, counted in signs with the own sign as 1", kind: term}
+  - {id: aspecting, original: "दृष्टि", translit: "dṛṣṭi", en: "planets that aspect the graha", kind: term}
+  - {id: conjoined, original: "युति", translit: "yuti", en: "planets in the same sign", kind: term}
+  - {id: judgment, original: "प्रश्न निर्णय", translit: "praśna nirṇaya", en: "result for a group of houses; no verdict", kind: term}
+  - {id: horary_number, original: "प्रश्न संख्या", translit: "praśna saṅkhyā", en: "number from 1 to 249 given by the querent", kind: term}
+  - {id: day_lord, original: "वार स्वामी", translit: "vāra svāmī", en: "lord of the weekday, from sunrise to sunrise", kind: term}
+  - {id: sub_lord_tables, original: null, translit: null, en: "the 249 numbered rows; module", kind: kp_term}
+  - {id: ruling_planets, original: null, translit: null, en: "planets that rule the moment of judgment; module", kind: kp_term}
+  - {id: significators, original: null, translit: null, en: "grahas that signify houses; module, and the list for a group of houses", kind: kp_term}
+  - {id: tier_a, original: null, translit: null, en: "grahas in the star of an occupant; strongest", kind: kp_term}
+  - {id: tier_b, original: null, translit: null, en: "occupants of the house", kind: kp_term}
+  - {id: tier_c, original: null, translit: null, en: "grahas in the star of the owner", kind: kp_term}
+  - {id: tier_d, original: null, translit: null, en: "owner of the house", kind: kp_term}
+  - {id: tier_e, original: null, translit: null, en: "grahas joined with or aspected by tiers a to d; weakest", kind: kp_term}
+  - {id: node_agency, original: null, translit: null, en: "grahas that signify a house only through a node's links", kind: kp_term}
+  - {id: node_agents, original: null, translit: null, en: "the planets each node acts for", kind: kp_term}
+  - {id: rejected, original: null, translit: null, en: "set aside because the star lord or sub lord is retrograde", kind: kp_term}
+  - {id: fruitful, original: null, translit: null, en: "not rejected", kind: kp_term}
+  - {id: delayed, original: null, translit: null, en: "itself retrograde; result waits until direct motion", kind: kp_term}
+  - {id: strongest, original: null, translit: null, en: "fruitful ruling planet with the smallest strength_rank", kind: kp_term}
+  - {id: unobstructed, original: null, translit: null, en: "neither the sub lord nor its star lord is retrograde", kind: kp_term}
+  - {id: cuspal_sub_lords, original: null, translit: null, en: "sub lord of each cusp with its facts", kind: kp_term}
+  - {id: common_with_ruling_planets, original: null, translit: null, en: "fruitful significators that are fruitful ruling planets", kind: kp_term}
+  - {id: moon_sign_lord, original: null, translit: null, en: "lord of the Moon's sign", kind: kp_term}
+  - {id: moon_star_lord, original: null, translit: null, en: "lord of the Moon's star", kind: kp_term}
+  - {id: ascendant_sign_lord, original: null, translit: null, en: "lord of the actual ascendant's sign", kind: kp_term}
+  - {id: ascendant_star_lord, original: null, translit: null, en: "lord of the actual ascendant's star", kind: kp_term}
+  - {id: houses_signified, original: null, translit: null, en: "houses a graha signifies", kind: kp_term}
+  - {id: represents, original: null, translit: null, en: "ruling planets a node stands for", kind: kp_term}
+  - {id: stated_balance, original: null, translit: null, en: "balance already worked out, used as it stands", kind: kp_term}
+  - {id: ksk_reader_vi, original: null, translit: null, en: "lineage: K. S. Krishnamurti, Reader VI", kind: kp_term}
+  - {id: lords_at, original: null, translit: null, en: "sign, star and sub lords of a longitude (K2.2)", kind: function}
+  - {id: direct, original: null, translit: null, en: "houses a graha stands in or owns (S1.1)", kind: function}
+  - {id: star_effect, original: null, translit: null, en: "houses a graha passes to those in its star (S2.1)", kind: function}
+  - {id: "S", original: null, translit: null, en: "houses a graha signifies (S2.1, S2.2)", kind: function}
+  - {id: serial, original: null, translit: null, en: "day number on 30-day months (D1.3)", kind: function}
+  - {id: label, original: null, translit: null, en: "date of a day number (D1.3)", kind: function}
+  - {id: half_up, original: null, translit: null, en: "rounding: floor(x + 1/2) (K0.9); also the value of the rounding parameter", kind: function}
+  - {id: chart_id, original: null, translit: null, en: "content address of the chart", kind: structural}
+  - {id: lineage_profile, original: null, translit: null, en: "which tradition's reading is used", kind: structural}
+  - {id: boundary_params, original: null, translit: null, en: "the choices that fix the calculation", kind: structural}
+  - {id: error, original: null, translit: null, en: "present when the chart is refused", kind: structural}
+  - {id: code, original: null, translit: null, en: "error code", kind: structural}
+  - {id: inputs, original: null, translit: null, en: "input object", kind: structural}
+  - {id: input_ports, original: null, translit: null, en: "the three ports", kind: structural}
+  - {id: cast, original: null, translit: null, en: "port for the number", kind: structural}
+  - {id: calendrical, original: null, translit: null, en: "port for the date", kind: structural}
+  - {id: astronomical, original: null, translit: null, en: "port for the sky", kind: structural}
+  - {id: civil_date, original: null, translit: null, en: "Gregorian date", kind: structural}
+  - {id: weekday, original: null, translit: null, en: "civil weekday", kind: structural}
+  - {id: before_sunrise, original: null, translit: null, en: "judgment earlier than local sunrise", kind: structural}
+  - {id: node_model, original: null, translit: null, en: "which lunar node", kind: structural}
+  - {id: cusps_tropical_arcsec, original: null, translit: null, en: "tropical cusps from the port", kind: structural}
+  - {id: house_2, original: null, translit: null, en: "II", kind: structural}
+  - {id: house_3, original: null, translit: null, en: "III", kind: structural}
+  - {id: house_10, original: null, translit: null, en: "X", kind: structural}
+  - {id: house_11, original: null, translit: null, en: "XI", kind: structural}
+  - {id: house_12, original: null, translit: null, en: "XII", kind: structural}
+  - {id: tropical_longitude_arcsec, original: null, translit: null, en: "tropical longitude from the port", kind: structural}
+  - {id: is_retrograde, original: null, translit: null, en: "port flag: longitude is falling", kind: structural}
+  - {id: actual_ascendant_tropical_arcsec, original: null, translit: null, en: "tropical actual ascendant from the port", kind: structural}
+  - {id: judgment_houses, original: null, translit: null, en: "houses the question is judged from", kind: structural}
+  - {id: number, original: null, translit: null, en: "row number", kind: structural}
+  - {id: start_arcsec, original: null, translit: null, en: "first arcsecond of the interval", kind: structural}
+  - {id: end_arcsec, original: null, translit: null, en: "first arcsecond after the interval", kind: structural}
+  - {id: longitude_arcsec, original: null, translit: null, en: "sidereal longitude", kind: structural}
+  - {id: sidereal_arcsec, original: null, translit: null, en: "sidereal ascendant", kind: structural}
+  - {id: tropical_arcsec, original: null, translit: null, en: "tropical ascendant handed to the port", kind: structural}
+  - {id: lord, original: null, translit: null, en: "graha of a period", kind: structural}
+  - {id: start, original: null, translit: null, en: "first day of a period", kind: structural}
+  - {id: end, original: null, translit: null, en: "first day after a period", kind: structural}
+  - {id: years, original: null, translit: null, en: "years", kind: structural}
+  - {id: months, original: null, translit: null, en: "months of 30 days", kind: structural}
+  - {id: days, original: null, translit: null, en: "days", kind: structural}
+  - {id: year, original: null, translit: null, en: "year", kind: structural}
+  - {id: month, original: null, translit: null, en: "month", kind: structural}
+  - {id: day, original: null, translit: null, en: "day", kind: structural}
+  - {id: running, original: null, translit: null, en: "periods that hold the judgment day", kind: structural}
+  - {id: roles, original: null, translit: null, en: "roles and who holds them", kind: structural}
+  - {id: members, original: null, translit: null, en: "ruling planets with their state", kind: structural}
+  - {id: strength_rank, original: null, translit: null, en: "order of strength, 1 strongest", kind: structural}
+  - {id: rejection_reasons, original: null, translit: null, en: "why a graha is rejected", kind: structural}
+  - {id: star_lord_retrograde, original: null, translit: null, en: "the star lord is retrograde", kind: structural}
+  - {id: sub_lord_retrograde, original: null, translit: null, en: "the sub lord is retrograde", kind: structural}
+  - {id: by_graha, original: null, translit: null, en: "houses signified, by graha", kind: structural}
+  - {id: by_house, original: null, translit: null, en: "significators, by house", kind: structural}
+  - {id: all, original: null, translit: null, en: "every significator of the house", kind: structural}
+  - {id: houses, original: null, translit: null, en: "the group of houses", kind: structural}
+  - {id: steps, original: null, translit: null, en: "ordered steps", kind: structural}
+  - {id: step_id, original: null, translit: null, en: "step number", kind: structural}
+  - {id: rule_ref, original: null, translit: null, en: "clause", kind: structural}
+  - {id: table_ref, original: null, translit: null, en: "table", kind: structural}
+  - {id: provenance_ref, original: null, translit: null, en: "source and page", kind: structural}
+  - {id: formula, original: null, translit: null, en: "calculation in words or symbols", kind: structural}
+  - {id: intermediates, original: null, translit: null, en: "values on the way", kind: structural}
+  - {id: remainders, original: null, translit: null, en: "remainders of divisions", kind: structural}
+  - {id: output, original: null, translit: null, en: "result of the step", kind: structural}
+  - {id: ayanamsa_model, original: null, translit: null, en: "which ayanamsa", kind: parameter}
+  - {id: kp_reader1_year_table, original: null, translit: null, en: "the table in Reader I, p.58", kind: parameter}
+  - {id: house_system, original: null, translit: null, en: "which house system", kind: parameter}
+  - {id: placidus_geographic, original: null, translit: null, en: "Placidus with geographic latitude", kind: parameter}
+  - {id: mean, original: null, translit: null, en: "mean node", kind: parameter}
+  - {id: ascendant_point, original: null, translit: null, en: "which point of the row rises", kind: parameter}
+  - {id: sub_commencement, original: null, translit: null, en: "its first point", kind: parameter}
+  - {id: day_rollover, original: null, translit: null, en: "when the day lord changes", kind: parameter}
+  - {id: sunrise, original: null, translit: null, en: "at local sunrise", kind: parameter}
+  - {id: dasha_year_basis, original: null, translit: null, en: "length of the dasha year", kind: parameter}
+  - {id: civil_30_day_month, original: null, translit: null, en: "12 months of 30 days", kind: parameter}
+  - {id: rounding, original: null, translit: null, en: "rounding mode", kind: parameter}
+  - {id: ruling_planet_roles, original: null, translit: null, en: "how many roles count", kind: parameter}
+  - {id: five, original: null, translit: null, en: "all five", kind: parameter}
+  - {id: four, original: null, translit: null, en: "without the ascendant's star lord", kind: parameter}
+  - {id: UNSUPPORTED_BOUNDARY_PARAM, original: null, translit: null, en: "parameter value not supported", kind: error}
+  - {id: HORARY_NUMBER_OUT_OF_RANGE, original: null, translit: null, en: "number not in 1 to 249", kind: error}
+  - {id: JUDGMENT_HOUSES_INVALID, original: null, translit: null, en: "empty, repeated or impossible house", kind: error}
+  - {id: AYANAMSA_OUT_OF_RANGE, original: null, translit: null, en: "year before 1840", kind: error}
+  - {id: CUSP_ORDER_INVALID, original: null, translit: null, en: "cusps do not run once round the circle", kind: error}
+  - {id: sign_index, original: null, translit: null, en: "0 for Aries to 11 for Pisces", kind: table_field}
+  - {id: star_index, original: null, translit: null, en: "0 for Ashwini to 26 for Revati", kind: table_field}
+  - {id: dasha_index, original: null, translit: null, en: "place in the dasha order", kind: table_field}
+  - {id: sub_arcsec, original: null, translit: null, en: "length of the sub", kind: table_field}
+  - {id: order, original: null, translit: null, en: "place in the printed column order", kind: table_field}
+  - {id: printed, original: null, translit: null, en: "value as the page prints it, degrees and minutes", kind: table_field}
+  - {id: locus, original: null, translit: null, en: "page", kind: table_field}
+  - {id: kr6, original: null, translit: null, en: "page in Reader VI", kind: table_field}
+  - {id: kab, original: null, translit: null, en: "page in Astrology for Beginners", kind: table_field}
+  - {id: evidence_tier, original: null, translit: null, en: "1 base witness to 4 oracle", kind: table_field}
+  - {id: confidence, original: null, translit: null, en: "how far the reading is verified", kind: table_field}
+  - {id: misprint, original: null, translit: null, en: "apparatus entry for a misprint", kind: table_field}
+  - {id: source_id, original: null, translit: null, en: "source in the registry", kind: table_field}
+  - {id: source_ids, original: null, translit: null, en: "sources of the table", kind: table_field}
+  - {id: table_id, original: null, translit: null, en: "name of the table", kind: table_field}
+  - {id: unit, original: null, translit: null, en: "unit of the numbers", kind: table_field}
+  - {id: arcsec, original: null, translit: null, en: "arcsecond", kind: table_field}
+  - {id: rows, original: null, translit: null, en: "rows of the table", kind: table_field}
+  - {id: tables, original: null, translit: null, en: "tables in the file", kind: table_field}
+  - {id: note, original: null, translit: null, en: "remark", kind: table_field}
+  - {id: schema_version, original: null, translit: null, en: "version of the file layout", kind: table_field}
+  - {id: VERIFIED_PRIMARY, original: null, translit: null, en: "read on a page image of the founder's book", kind: table_field}
+  - {id: after_table, original: null, translit: null, en: "rule beyond the last row", kind: table_field}
+  - {id: base_year, original: null, translit: null, en: "last printed year", kind: table_field}
+  - {id: base_arcsec, original: null, translit: null, en: "its value", kind: table_field}
+  - {id: rate_arcsec_per_year, original: null, translit: null, en: "yearly rate", kind: table_field}
+  - {id: half_up_to_arcsec, original: null, translit: null, en: "rounded half-up to the arcsecond", kind: table_field}
+  - {id: entries, original: null, translit: null, en: "entries", kind: table_field}
+  - {id: id, original: null, translit: null, en: "identifier", kind: table_field}
+  - {id: base_witness, original: null, translit: null, en: "reading of the base witness", kind: table_field}
+  - {id: variant_witness, original: null, translit: null, en: "other reading", kind: table_field}
+  - {id: rule_impact, original: null, translit: null, en: "what would change", kind: table_field}
+  - {id: selected, original: null, translit: null, en: "reading followed and why", kind: table_field}
+  - {id: selected_profile, original: null, translit: null, en: "lineage that follows it", kind: table_field}
+  - {id: reading, original: null, translit: null, en: "what the witness has", kind: table_field}
+  - {id: balance_days, original: null, translit: null, en: "balance in whole days (D1.2)", kind: table_field}
+  - {id: "null", original: null, translit: null, en: "no value; for a port, not supplied", kind: structural}
+  - {id: ChartState, original: null, translit: null, en: "output document", kind: structural}
+  - {id: DerivationTrace, original: null, translit: null, en: "audit document", kind: structural}
+  - {id: ChartInputs, original: null, translit: null, en: "input document", kind: structural}
+  - {id: vector_id, original: null, translit: null, en: "name of the vector", kind: fixture}
+  - {id: module, original: null, translit: null, en: "module the vector mainly tests", kind: fixture}
+  - {id: inputs_note, original: null, translit: null, en: "where the pinned inputs come from", kind: fixture}
+  - {id: expected, original: null, translit: null, en: "expected values by JSON Pointer", kind: fixture}
+  - {id: value, original: null, translit: null, en: "expected value", kind: fixture}
+  - {id: expected_origin, original: null, translit: null, en: "primary_text, hand_derivation or oracle", kind: fixture}
+  - {id: origin_ref, original: null, translit: null, en: "page, arithmetic note or oracle", kind: fixture}
+  - {id: match, original: null, translit: null, en: "how value is compared", kind: fixture}
+  - {id: contains, original: null, translit: null, en: "the list holds all of value", kind: fixture}
+  - {id: excludes, original: null, translit: null, en: "the list holds none of value", kind: fixture}
+  - {id: primary_text, original: null, translit: null, en: "printed in a source", kind: fixture}
+  - {id: hand_derivation, original: null, translit: null, en: "worked out by hand from a clause", kind: fixture}
+  - {id: oracle, original: null, translit: null, en: "from a reference program", kind: fixture}

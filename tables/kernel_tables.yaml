@@ -1,0 +1,124 @@
+# Small kernel tables. Every row: VERIFIED_PRIMARY, read on the page image.
+schema_version: "1.0"
+tables:
+  TBL-SIGNS:
+    source_id: SRC-KR6
+    locus: "pp.92, 94, 96, 97 (sign and sign lord of each numbered row); pp.274, 276 (owner of a house)"
+    evidence_tier: 1
+    confidence: VERIFIED_PRIMARY
+    rule_ref: [K1.2]
+    rows:
+      - {sign_index: 0, sign: aries, sign_lord: mars, start_arcsec: 0}
+      - {sign_index: 1, sign: taurus, sign_lord: venus, start_arcsec: 108000}
+      - {sign_index: 2, sign: gemini, sign_lord: mercury, start_arcsec: 216000}
+      - {sign_index: 3, sign: cancer, sign_lord: moon, start_arcsec: 324000}
+      - {sign_index: 4, sign: leo, sign_lord: sun, start_arcsec: 432000}
+      - {sign_index: 5, sign: virgo, sign_lord: mercury, start_arcsec: 540000}
+      - {sign_index: 6, sign: libra, sign_lord: venus, start_arcsec: 648000}
+      - {sign_index: 7, sign: scorpio, sign_lord: mars, start_arcsec: 756000}
+      - {sign_index: 8, sign: sagittarius, sign_lord: jupiter, start_arcsec: 864000}
+      - {sign_index: 9, sign: capricorn, sign_lord: saturn, start_arcsec: 972000}
+      - {sign_index: 10, sign: aquarius, sign_lord: saturn, start_arcsec: 1080000}
+      - {sign_index: 11, sign: pisces, sign_lord: jupiter, start_arcsec: 1188000}
+  TBL-STARS:
+    source_id: SRC-KR6
+    locus: "p.76 (each star is 13 deg 20 min and is ruled in dasha order); star and lord columns pp.92-97"
+    evidence_tier: 1
+    confidence: VERIFIED_PRIMARY
+    rule_ref: [K1.3]
+    rows:
+      - {star_index: 0, star: ashwini, star_lord: ketu, start_arcsec: 0}
+      - {star_index: 1, star: bharani, star_lord: venus, start_arcsec: 48000}
+      - {star_index: 2, star: krittika, star_lord: sun, start_arcsec: 96000}
+      - {star_index: 3, star: rohini, star_lord: moon, start_arcsec: 144000}
+      - {star_index: 4, star: mrigashira, star_lord: mars, start_arcsec: 192000}
+      - {star_index: 5, star: ardra, star_lord: rahu, start_arcsec: 240000}
+      - {star_index: 6, star: punarvasu, star_lord: jupiter, start_arcsec: 288000}
+      - {star_index: 7, star: pushya, star_lord: saturn, start_arcsec: 336000}
+      - {star_index: 8, star: ashlesha, star_lord: mercury, start_arcsec: 384000}
+      - {star_index: 9, star: magha, star_lord: ketu, start_arcsec: 432000}
+      - {star_index: 10, star: purva_phalguni, star_lord: venus, start_arcsec: 480000}
+      - {star_index: 11, star: uttara_phalguni, star_lord: sun, start_arcsec: 528000}
+      - {star_index: 12, star: hasta, star_lord: moon, start_arcsec: 576000}
+      - {star_index: 13, star: chitra, star_lord: mars, start_arcsec: 624000}
+      - {star_index: 14, star: swati, star_lord: rahu, start_arcsec: 672000}
+      - {star_index: 15, star: vishakha, star_lord: jupiter, start_arcsec: 720000}
+      - {star_index: 16, star: anuradha, star_lord: saturn, start_arcsec: 768000}
+      - {star_index: 17, star: jyeshtha, star_lord: mercury, start_arcsec: 816000}
+      - {star_index: 18, star: mula, star_lord: ketu, start_arcsec: 864000}
+      - {star_index: 19, star: purva_ashadha, star_lord: venus, start_arcsec: 912000}
+      - {star_index: 20, star: uttara_ashadha, star_lord: sun, start_arcsec: 960000}
+      - {star_index: 21, star: shravana, star_lord: moon, start_arcsec: 1008000}
+      - {star_index: 22, star: dhanishta, star_lord: mars, start_arcsec: 1056000}
+      - {star_index: 23, star: shatabhisha, star_lord: rahu, start_arcsec: 1104000}
+      - {star_index: 24, star: purva_bhadrapada, star_lord: jupiter, start_arcsec: 1152000}
+      - {star_index: 25, star: uttara_bhadrapada, star_lord: saturn, start_arcsec: 1200000}
+      - {star_index: 26, star: revati, star_lord: mercury, start_arcsec: 1248000}
+  TBL-DASHA-YEARS:
+    source_id: SRC-KR6
+    locus: "p.76 (years of each planet, total 120, and the sub length that follows)"
+    evidence_tier: 1
+    confidence: VERIFIED_PRIMARY
+    rule_ref: [K2.1, D1.2, D2.1]
+    misprint: APP-001
+    rows:
+      - {dasha_index: 0, graha: ketu, years: 7, sub_arcsec: 2800}
+      - {dasha_index: 1, graha: venus, years: 20, sub_arcsec: 8000}
+      - {dasha_index: 2, graha: sun, years: 6, sub_arcsec: 2400}
+      - {dasha_index: 3, graha: moon, years: 10, sub_arcsec: 4000}
+      - {dasha_index: 4, graha: mars, years: 7, sub_arcsec: 2800}
+      - {dasha_index: 5, graha: rahu, years: 18, sub_arcsec: 7200}
+      - {dasha_index: 6, graha: jupiter, years: 16, sub_arcsec: 6400}
+      - {dasha_index: 7, graha: saturn, years: 19, sub_arcsec: 7600}
+      - {dasha_index: 8, graha: mercury, years: 17, sub_arcsec: 6800}
+  TBL-ASPECTS:
+    source_id: SRC-KR6
+    locus: "p.v (roman numeral page)"
+    evidence_tier: 1
+    confidence: VERIFIED_PRIMARY
+    rule_ref: [K4.2]
+    note: "aspect counts signs with the planet's own sign as 1. Rahu and Ketu cast no aspect (K4.3)."
+    rows:
+      - {graha: sun, aspect: 7}
+      - {graha: moon, aspect: 7}
+      - {graha: mars, aspect: 4}
+      - {graha: mars, aspect: 7}
+      - {graha: mars, aspect: 8}
+      - {graha: mercury, aspect: 7}
+      - {graha: jupiter, aspect: 5}
+      - {graha: jupiter, aspect: 7}
+      - {graha: jupiter, aspect: 9}
+      - {graha: venus, aspect: 7}
+      - {graha: saturn, aspect: 3}
+      - {graha: saturn, aspect: 7}
+      - {graha: saturn, aspect: 10}
+  TBL-WEEKDAY-LORDS:
+    source_id: SRC-KR6
+    locus: "p.138 (day lord, sunrise to sunrise); worked lists pp.166, 176, 185, 187, 203, 221, 223, 232, 265, 274, 276, 289"
+    evidence_tier: 1
+    confidence: VERIFIED_PRIMARY
+    rule_ref: [R1.1]
+    rows:
+      - {weekday: sunday, graha: sun}
+      - {weekday: monday, graha: moon}
+      - {weekday: tuesday, graha: mars}
+      - {weekday: wednesday, graha: mercury}
+      - {weekday: thursday, graha: jupiter}
+      - {weekday: friday, graha: venus}
+      - {weekday: saturday, graha: saturn}
+  TBL-GRAHA-ORDER:
+    source_id: SRC-KR6
+    locus: "p.289 (column order of the printed significator tables)"
+    evidence_tier: 1
+    confidence: VERIFIED_PRIMARY
+    rule_ref: [K0.6]
+    rows:
+      - {order: 0, graha: sun}
+      - {order: 1, graha: moon}
+      - {order: 2, graha: mars}
+      - {order: 3, graha: mercury}
+      - {order: 4, graha: jupiter}
+      - {order: 5, graha: venus}
+      - {order: 6, graha: saturn}
+      - {order: 7, graha: rahu}
+      - {order: 8, graha: ketu}
