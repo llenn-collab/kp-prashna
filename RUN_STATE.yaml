@@ -1,0 +1,55 @@
+schema_version: "1.0"
+project: "kp-prashna-playbook"
+scope:
+  included_modules: ["sub_lord_tables", "rasi_bhava_core", "vimshottari_dasha", "ruling_planets", "significators"]
+  excluded_see: "SYSTEM_MANIFEST.yaml"
+
+status: "COMPLETE"                     # ACTIVE | PAUSED_NEEDS_SOURCE | PAUSED_NEEDS_WAIVER | COMPLETE
+last_run_id: "RUN-0003"
+next_run_number: 4
+updated_at: "2027-01-01"
+
+locked_baselines:
+  sub_lord_tables: {primary_text: "SRC-KR6", justification: "adr/ADR-0001-base-witnesses.md", lineage_profiles: ["ksk_reader_vi"]}
+  rasi_bhava_core: {primary_text: "SRC-KR6 with SRC-KR1", justification: "adr/ADR-0001-base-witnesses.md", lineage_profiles: ["ksk_reader_vi"]}
+  vimshottari_dasha: {primary_text: "SRC-KR6", justification: "adr/ADR-0001-base-witnesses.md", lineage_profiles: ["ksk_reader_vi"]}
+  ruling_planets: {primary_text: "SRC-KR6", justification: "adr/ADR-0001-base-witnesses.md", lineage_profiles: ["ksk_reader_vi"]}
+  significators: {primary_text: "SRC-KR6", justification: "adr/ADR-0001-base-witnesses.md", lineage_profiles: ["ksk_reader_vi"]}
+
+serialization:
+  canonical_scheme: "RFC8785-JCS"
+  chart_id_formula: "sha256(JCS({boundary_params, inputs, lineage_profile}))"
+  chart_id_format: "sha256:<64-lowercase-hex>"
+
+min_primary_vectors:                   # proposed in RUN-0001; a user may replace any of them with another integer
+  sub_lord_tables: 20
+  rasi_bhava_core: 12
+  vimshottari_dasha: 12
+  ruling_planets: 8
+  significators: 6
+
+retry_budget_max: 3
+retry_counts: {}
+active_blocker: null
+active_deviation_memo: null
+resolved_deviation_memos: []
+waived_tolerances: []
+
+exit_gate_metrics:                     # RUN-0003
+  1_normative_items_cited_pct: 100
+  2_output_affecting_provisional_or_blocked: 0
+  3_open_core_structural_gaps: 0
+  4_schemas_cqrs_jcs: {schemas_valid: true, cross_contamination_keys: 0, chart_ids_matching: "481/481"}
+  5_coverage: {numbered_rows: "249/249", ayanamsa_rows: "162/162", small_table_changes_caught: "76/76", rule_changes_caught: "48/48"}
+  6_primary_vectors:                   # vectors with at least one printed value for the module; worked charts exclude single table rows
+    sub_lord_tables: {vectors: 250, worked_charts: 1, floor: 20}
+    rasi_bhava_core: {vectors: 190, worked_charts: 28, floor: 12}
+    vimshottari_dasha: {vectors: 29, worked_charts: 27, floor: 12}
+    ruling_planets: {vectors: 22, worked_charts: 22, floor: 8}
+    significators: {vectors: 17, worked_charts: 16, floor: 6}
+  7_expected_origin: {primary_text: 2700, hand_derivation: 93, oracle: 0, from_code: 0}
+  8_vectors_passing: "481/481"
+  8_invariants_passing: "20/20"
+  9_glossary_unresolved: 0
+
+remaining_to_exit: []

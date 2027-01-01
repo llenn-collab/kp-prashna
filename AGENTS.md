@@ -1,5 +1,6 @@
 # KP Prashna — entry
 CLI-only implementation of numbered KP horary.
+- **Rules of KP prashna: [PLAYBOOK](PLAYBOOK.md). It overrules the engine; known differences are in [ENGINE_DIVERGENCES](ENGINE_DIVERGENCES.md).**
 - Run and use: [README](README.md).
 - Domain terms: [GLOSSARY](GLOSSARY.md).
 - Calculation work: [01_calculation](01_calculation/CONTEXT.md).
