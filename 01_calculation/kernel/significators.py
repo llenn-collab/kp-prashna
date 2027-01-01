@@ -52,7 +52,7 @@ class Significators:
         star=self.sky.placed[sub]['star_lord']
         flags=self.sky.retrograde(sub),self.sky.retrograde(star)
         return {'house':cusp['house'],'sub_lord':sub,'sub_lord_retrograde':flags[0],'star_lord':star,
-                'star_lord_retrograde':flags[1],'unobstructed':not any(flags),'houses_signified':sorted(self.of[sub])}
+                'star_lord_retrograde':flags[1],'houses_signified':sorted(self.of[sub])}
 
     def judgment(self,houses,ruling_fruitful):
         """S5.1 to S5.3."""
@@ -70,16 +70,7 @@ class Significators:
                 'node_agents':self.agents,
                 'cuspal_sub_lords':[self.cuspal_sub_lord(c) for c in self.cusps]}
 
-def rel(base,h):
-    """L1.1: house h counted from the base house, the base house being 1."""
-    return (base+h-2)%12+1
-
-def badhaka_maraka(base,sign,found=None):
-    """L1.1 to L1.3. sign is the one on the cusp of the base house; found is the chart's Significators when there are any."""
+def badhaka_maraka(sign):
+    """L1.1: three houses fixed by the sign of the numbered ascendant."""
     sign_class=SIGN_CLASS[sign]
-    badhaka,maraka=rel(base,BADHAKA[sign_class]),[rel(base,2),rel(base,7)]
-    result={'base_house':base,'sign_class':sign_class,'badhaka_house':badhaka,'maraka_houses':maraka}
-    if found:
-        result['badhaka_significators']=found.signifying([badhaka])
-        result['maraka_significators']=found.signifying(maraka)
-    return result
+    return {'sign_class':sign_class,'badhaka_house':BADHAKA[sign_class],'maraka_houses':[2,7]}

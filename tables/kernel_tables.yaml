@@ -127,7 +127,7 @@ tables:
     locus: "pp.134-135, 154, 181, 303 (movable, fixed, common used as known classes); pp.165, 204 (Pisces, Gemini, Sagittarius dual); p.163 (Taurus fixed)"
     evidence_tier: 1
     confidence: VERIFIED_PRIMARY
-    rule_ref: [L1.1, Q3.2]
+    rule_ref: [L1.1]
     note: "common and dual name the same four signs."
     rows:
       - {sign: aries, sign_class: movable}
@@ -152,14 +152,3 @@ tables:
       - {sign_class: movable, badhaka_house: 11}
       - {sign_class: fixed, badhaka_house: 9}
       - {sign_class: common, badhaka_house: 7}
-  TBL-TRANSIT-BODY:
-    source_id: SRC-KR6
-    locus: "p.131"
-    evidence_tier: 1
-    confidence: VERIFIED_PRIMARY
-    rule_ref: [E3.2]
-    rows:
-      - {horizon: same_day, body: ascendant}
-      - {horizon: within_month, body: moon}
-      - {horizon: within_year, body: sun}
-      - {horizon: years, body: jupiter}

@@ -30,21 +30,7 @@
    "cusp_sub_lords_differ": [
     12
    ],
-   "balance_days": -25,
-   "questions": {
-    "buy_article/1": {
-     "period": {
-      "he_prints": [
-       {
-        "dasha": "rahu",
-        "bhukti": "venus",
-        "antara": "saturn"
-       }
-      ],
-      "agrees": false
-     }
-    }
-   }
+   "balance_days": -25
   },
   {
    "chart": 5,
@@ -82,8 +68,7 @@
     3,
     6
    ],
-   "balance_days": 326,
-   "questions": {}
+   "balance_days": 326
   },
   {
    "chart": 217,
@@ -116,26 +101,7 @@
     2
    ],
    "balance_days": 1,
-   "ruling_roles_differ": [],
-   "questions": {
-    "buy_vehicle/1": {
-     "answer": {
-      "he_prints": "PROMISED",
-      "agrees": true,
-      "engine": "PROMISED"
-     },
-     "period": {
-      "he_prints": [
-       {
-        "dasha": "venus",
-        "bhukti": "venus",
-        "antara": "ketu"
-       }
-      ],
-      "agrees": true
-     }
-    }
-   }
+   "ruling_roles_differ": []
   },
   {
    "chart": 37,
@@ -170,21 +136,7 @@
     2
    ],
    "balance_days": -2,
-   "ruling_roles_differ": [],
-   "questions": {
-    "sell_vehicle/1": {
-     "period": {
-      "he_prints": [
-       {
-        "dasha": "sun",
-        "bhukti": "venus",
-        "antara": "rahu"
-       }
-      ],
-      "agrees": true
-     }
-    }
-   }
+   "ruling_roles_differ": []
   },
   {
    "chart": 29,
@@ -215,26 +167,7 @@
    "retrograde_differ": [],
    "cusp_sub_lords_differ": [],
    "balance_days": 1,
-   "ruling_roles_differ": [],
-   "questions": {
-    "second_marriage/1": {
-     "answer": {
-      "he_prints": "PROMISED",
-      "agrees": true,
-      "engine": "PROMISED"
-     },
-     "period": {
-      "he_prints": [
-       {
-        "dasha": "venus",
-        "bhukti": "jupiter",
-        "antara": "rahu"
-       }
-      ],
-      "agrees": false
-     }
-    }
-   }
+   "ruling_roles_differ": []
   },
   {
    "chart": 71,
@@ -266,16 +199,7 @@
    "graha_houses_differ": [],
    "retrograde_differ": [],
    "cusp_sub_lords_differ": [],
-   "balance_days": -6,
-   "questions": {
-    "own_earnings/1": {
-     "answer": {
-      "he_prints": "PROMISED",
-      "agrees": true,
-      "engine": "PROMISED"
-     }
-    }
-   }
+   "balance_days": -6
   },
   {
    "chart": 247,
@@ -309,26 +233,7 @@
     11
    ],
    "balance_days": 0,
-   "ruling_roles_differ": [],
-   "questions": {
-    "promotion/1": {
-     "answer": {
-      "he_prints": "PROMISED",
-      "agrees": true,
-      "engine": "PROMISED"
-     },
-     "period": {
-      "he_prints": [
-       {
-        "dasha": "mars",
-        "bhukti": "saturn",
-        "antara": "sun"
-       }
-      ],
-      "agrees": true
-     }
-    }
-   }
+   "ruling_roles_differ": []
   },
   {
    "chart": 63,
@@ -365,26 +270,7 @@
     11,
     12
    ],
-   "balance_days": -31,
-   "questions": {
-    "negotiation_business/1": {
-     "answer": {
-      "he_prints": "PROMISED",
-      "agrees": true,
-      "engine": "PROMISED"
-     },
-     "period": {
-      "he_prints": [
-       {
-        "dasha": "saturn",
-        "bhukti": "rahu",
-        "antara": "sun"
-       }
-      ],
-      "agrees": true
-     }
-    }
-   }
+   "balance_days": -31
   },
   {
    "chart": 125,
@@ -425,38 +311,7 @@
     12
    ],
    "balance_days": 36,
-   "ruling_roles_differ": [],
-   "questions": {
-    "promotion/1": {
-     "answer": {
-      "he_prints": "PROMISED",
-      "agrees": true,
-      "engine": "PROMISED"
-     },
-     "period": {
-      "he_prints": [
-       {
-        "dasha": "sun",
-        "bhukti": "ketu",
-        "antara": "jupiter"
-       },
-       {
-        "dasha": "sun",
-        "bhukti": "venus",
-        "antara": "jupiter"
-       }
-      ],
-      "agrees": true
-     }
-    },
-    "overseas/1": {
-     "answer": {
-      "he_prints": "PROMISED",
-      "agrees": true,
-      "engine": "PROMISED"
-     }
-    }
-   }
+   "ruling_roles_differ": []
   },
   {
    "chart": 114,
@@ -491,26 +346,7 @@
     8
    ],
    "balance_days": -1,
-   "ruling_roles_differ": [],
-   "questions": {
-    "build_house/9": {
-     "answer": {
-      "he_prints": "PROMISED",
-      "agrees": true,
-      "engine": "PROMISED"
-     },
-     "period": {
-      "he_prints": [
-       {
-        "dasha": "venus",
-        "bhukti": "rahu",
-        "antara": "jupiter"
-       }
-      ],
-      "agrees": true
-     }
-    }
-   }
+   "ruling_roles_differ": []
   },
   {
    "chart": 21,
@@ -545,16 +381,7 @@
     3
    ],
    "balance_days": 227,
-   "slip_in_the_book": "The page prints 3-32 P.M. (and the years 1919 and 1963). Every moving body fits 5-32 P.M. within 2 minutes of arc. Cast for the printed time.",
-   "questions": {
-    "report_true/1": {
-     "answer": {
-      "he_prints": "DENIED",
-      "agrees": true,
-      "engine": "DENIED"
-     }
-    }
-   }
+   "slip_in_the_book": "The page prints 3-32 P.M. (and the years 1919 and 1963). Every moving body fits 5-32 P.M. within 2 minutes of arc. Cast for the printed time."
   },
   {
    "chart": 171,
@@ -586,16 +413,7 @@
    "cusp_sub_lords_differ": [
     6
    ],
-   "balance_days": -1,
-   "questions": {
-    "competitive_examination/1": {
-     "answer": {
-      "he_prints": "DENIED",
-      "agrees": true,
-      "engine": "DENIED"
-     }
-    }
-   }
+   "balance_days": -1
   },
   {
    "chart": 248,
@@ -641,26 +459,7 @@
     12
    ],
    "balance_days": 5,
-   "slip_in_the_book": "The chart prints Mars 10-06 Sagittarius; the text on p.291 puts Mars in the star of Venus and the sub of the Sun, which is 16-06, and so does the sky. The vectors pin 10-06; no expected value changes if it is corrected.",
-   "questions": {
-    "promotion/1": {
-     "answer": {
-      "he_prints": "PROMISED",
-      "agrees": true,
-      "engine": "PROMISED"
-     },
-     "period": {
-      "he_prints": [
-       {
-        "dasha": "mercury",
-        "bhukti": "mercury",
-        "antara": "mars"
-       }
-      ],
-      "agrees": false
-     }
-    }
-   }
+   "slip_in_the_book": "The chart prints Mars 10-06 Sagittarius; the text on p.291 puts Mars in the star of Venus and the sub of the Sun, which is 16-06, and so does the sky. The vectors pin 10-06; no expected value changes if it is corrected."
   }
  ],
  "summary": {
@@ -724,8 +523,6 @@
   },
   "graha_sub_lords_same": "111/117",
   "cusp_sub_lords_same": "123/156",
-  "graha_houses_same": "117/117",
-  "printed_answers_reached": "11/11",
-  "printed_periods_listed": "6/9"
+  "graha_houses_same": "117/117"
  }
 }

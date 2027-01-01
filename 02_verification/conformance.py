@@ -18,7 +18,7 @@ sys.path.insert(0,str(ROOT/'01_calculation'))
 from kernel import DEFAULT_BOUNDARY_PARAMS, chart_id, chart_state, derivation_trace, schema
 from kernel.dasha import serial
 from kernel.positions import ayanamsa, lords_at
-from kernel.tables import CIRCLE, GRAHAS, HORARY, NODES, PORT_GRAHAS, RELATIONS, TOPICS, TRANSIT_BODY, WEEKDAYS
+from kernel.tables import CIRCLE, GRAHAS, HORARY, NODES, PORT_GRAHAS, WEEKDAYS
 
 VECTORS=ROOT/'tests/golden_vectors.json'
 SCHEMAS=ROOT/'specs/schemas'
@@ -72,9 +72,6 @@ def sections_due(state,inputs):
     full=all(g in placed for g in PORT_GRAHAS)
     moon=bool(day and 'moon' in placed)
     asc='actual_ascendant_tropical_arcsec' in sky
-    question=inputs.get('question')
-    base=(question or {}).get('base_house') or RELATIONS.get((question or {}).get('person'),1)
-    row=TOPICS[question['topic']] if question else None
     significators=cusps and full
     due={
         '/sub_lord_tables':bool(number),
@@ -87,11 +84,7 @@ def sections_due(state,inputs):
         '/ruling_planets/members':moon and asc and full,
         '/significators':significators,
         '/significators/judgment':significators and 'judgment_houses' in inputs,
-        '/badhaka_maraka':bool(number) and (base==1 or cusps),
-        '/badhaka_maraka/badhaka_significators':bool(number) and significators,
-        '/topic_judgment':bool(significators and question),
-        '/event_timing':bool(significators and question and (
-            asc if row['timing_source']=='ruling_planets' else row['timing_houses'] is not None)),
+        '/badhaka_maraka':bool(number),
     }
     return [f'{p} {"missing" if want else "should be absent"}' for p,want in due.items() if (at(state,p) is not MISSING)!=want]
 
@@ -143,22 +136,12 @@ def random_chart(rng):
                                      (11,(cusps[5]+CIRCLE//2)%CIRCLE),(12,(cusps[6]+CIRCLE//2)%CIRCLE))}
     spot=lambda: rng.choice([rng.randrange(CIRCLE),(HORARY[rng.randint(1,249)]['start_arcsec']+ayanamsa(year))%CIRCLE])
     date=lambda y: {'year':y,'month':rng.randint(1,12),'day':rng.randint(1,28)}
-    question={'topic':rng.choice(list(TOPICS)),'event_date':date(year+rng.randint(0,30))}
-    if rng.random()<.5: question['horizon']=rng.choice(list(TRANSIT_BODY))
-    who=rng.random()
-    if who<.3: question['person']=rng.choice(list(RELATIONS))
-    elif who<.6: question['base_house']=rng.randint(1,12)
-    transits=[]
-    for _ in range(12):
-        start=date(year+rng.randint(0,40))
-        transits.append({'body':rng.choice(list(TRANSIT_BODY.values())),'number':rng.randint(1,249),'start':start,
-                         'end':{**start,'day':min(28,start['day']+rng.randint(0,9))}})
     inputs={'input_ports':{
         'cast':{'horary_number':number},
         'calendrical':{'civil_date':date(year),'weekday':rng.choice(WEEKDAYS),'before_sunrise':rng.random()<.5},
-        'astronomical':{'node_model':'mean','cusps_tropical_arcsec':port,'actual_ascendant_tropical_arcsec':spot(),'transits':transits,
+        'astronomical':{'node_model':'mean','cusps_tropical_arcsec':port,'actual_ascendant_tropical_arcsec':spot(),
                         'grahas':{g:{'tropical_longitude_arcsec':spot(),'is_retrograde':rng.random()<.4} for g in PORT_GRAHAS}}},
-        'judgment_houses':rng.sample(range(1,13),rng.randint(1,4)),'question':question}
+        'judgment_houses':rng.sample(range(1,13),rng.randint(1,4))}
     return {**DEFAULT_BOUNDARY_PARAMS,'ruling_planet_roles':rng.choice(('five','four'))},inputs,'ksk_reader_vi'
 
 # Invariants. Each takes (state, inputs, boundary_params) and returns True, or is about the tables and takes nothing.
@@ -253,41 +236,7 @@ def inv_20(s,*_):
 def inv_21(s,*_):
     b=s.get('badhaka_maraka')
     if not b: return True
-    count=lambda h: (h-b['base_house'])%12+1
-    return count(b['badhaka_house'])=={'movable':11,'fixed':9,'common':7}[b['sign_class']] and list(map(count,b['maraka_houses']))==[2,7]
-
-def inv_22(s,inputs,_):
-    e=s.get('event_timing',{})
-    if 'joint_periods' not in e: return True
-    j,chosen=serial(inputs['input_ports']['calendrical']['civil_date']),set(e['selected'])
-    due=[(d['lord'],b['lord'],a['lord'],a['start'],a['end']) for d in s['vimshottari_dasha']['dashas'] for b in d['bhuktis'] for a in b['antaras']
-         if {d['lord'],b['lord'],a['lord']}<=chosen and serial(a['end'])>j]
-    return [(p['dasha'],p['bhukti'],p['antara'],p['start'],p['end']) for p in e['joint_periods']]==due==sorted(due,key=lambda p:serial(p[3]))
-
-def inv_23(s,*_):
-    e=s.get('event_timing')
-    if not e: return True
-    full,part=set(e['transit_rows']),set(e['transit_rows_without_sign'])
-    return not full&part and full|part=={n for n,r in HORARY.items() if {r['star_lord'],r['sub_lord']}<=set(e['selected'])}
-
-def inv_24(s,*_):
-    e=s.get('event_timing')
-    if not e: return True
-    chosen,ruling=set(e['selected']),set(s.get('ruling_planets',{}).get('fruitful',()))
-    return (not chosen&{*e.get('rejected',()),*e.get('dropped',())}
-            and (e['basis']!='common' or chosen<=ruling&set(e['significators'])) and (e['basis']!='ruling_planets' or chosen==ruling))
-
-def inv_25(s,*_):
-    q=s.get('topic_judgment')
-    if not q: return True
-    good=[d['outcome']=='PROMISED' for d in q['deciders']]
-    want={'all':all,'any':any}[TOPICS[q['topic']]['combine']](good) if good else None
-    return (not q['delayed'] or q['outcome']=='PROMISED') and (want is None or (q['outcome']=='PROMISED')==want)
-
-def inv_26(s,inputs,params):
-    if 'question' not in inputs: return True
-    bare=chart_state(params,{k:v for k,v in inputs.items() if k!='question'},'ksk_reader_vi')
-    return all(s.get(k)==bare.get(k) for k in ('sub_lord_tables','rasi_bhava_core','vimshottari_dasha','ruling_planets','significators'))
+    return b['badhaka_house']=={'movable':11,'fixed':9,'common':7}[b['sign_class']] and b['maraka_houses']==[2,7]
 
 ROWS=list(HORARY.values())
 EDGES=[x%CIRCLE for r in ROWS for x in (r['start_arcsec'],r['end_arcsec']-1)]
@@ -325,7 +274,7 @@ CHART_INVARIANTS={
     'INV-15':lambda s,*_: not any(s.get('rasi_bhava_core',{}).get('grahas',{}).get(g,{}).get('retrograde') for g in ('sun','moon','rahu','ketu')),
     'INV-16':inv_16,'INV-17':inv_17,'INV-18':inv_18,
     'INV-19':lambda s,*_: not keys(s)&TRACE_KEYS,
-    'INV-20':inv_20,'INV-21':inv_21,'INV-22':inv_22,'INV-23':inv_23,'INV-24':inv_24,'INV-25':inv_25,'INV-26':inv_26,
+    'INV-20':inv_20,'INV-21':inv_21,
 }
 
 def run_invariants(names,charts):

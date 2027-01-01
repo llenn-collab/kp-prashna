@@ -4,10 +4,9 @@ INFORMATIVE. A practitioner who works from Reader VI will miss these. Each is le
 
 | Left out | What the founder does | What the playbook gives instead |
 |---|---|---|
-| Suicide and murder | p.258 gives a rule for each | nothing, on purpose (ADR-0009) |
-| The last step to one date | picks one period and one arc out of several, without a stated rule | every joint period and arc, ranked and in order (`event_timing`) |
-| A yes or no where both sides speak, or neither | sometimes decides by feel | `CONFLICT` or `UNDECIDED`, unless the page says which wins |
-| The sub lord in a question with no stated rule | 19 kinds of question have houses or remarks only | `NOT_JUDGED`; the dates where the page names houses |
+| Yes or no to a question | reads it from the sub lord of a cusp | the sub lord of each cusp with the houses it signifies; a person reads the chart (ADR-0012) |
+| The date | takes common planets, a dasha, bhukti and antara, and a transit | all periods, the significators and the ruling planets; no period is chosen (ADR-0012) |
+| The chart read for another person | counts the houses from that person's house | the chart as cast |
 | Gems and prayers; progress of an institution; what a thief looks like, where lost things are | pp.318-323; 284-287; 226-228, 235 | nothing |
 | Character, appearance, kind of illness | pp.107-115, 151-152 | nothing |
 | Numbers within 108 | shown and then given up (pp.195-199, 236-240) | nothing |
@@ -17,4 +16,4 @@ INFORMATIVE. A practitioner who works from Reader VI will miss these. Each is le
 | His 23 deg 21 min in October 1969 | one chart | the yearly table |
 | Natal charts and birth-time correction | mixes them into the Reader | nothing |
 
-Known cells where his page and the rule part: `tables/apparatus_criticus.yaml`, APP-003 and APP-010 to APP-029.
+Known cells where his page and the rule part: `tables/apparatus_criticus.yaml`, APP-003, APP-010 to APP-016 and APP-029.

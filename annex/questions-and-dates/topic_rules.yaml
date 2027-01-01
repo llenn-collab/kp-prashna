@@ -1,3 +1,4 @@
+# INFORMATIVE annex. Out of scope since RUN-0007 (ADR-0012).
 # One row for each kind of question in Reader VI. How a row is read: specs/adapters/topic_judgment.md (Q) and event_timing.md (E).
 # Houses are counted from the base house of the person asked about. badhaka, maraka, six_or_ten, two_six_or_eleven and eight_or_twelve are groups (Q2.2).
 # row_from: stated = the chapter gives the rule in general words; worked_chart = the row was drawn from the way he handles one chart.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""KP Prashna. Results on stdout, messages on stderr. The rules are those of PLAYBOOK.md."""
+"""KP Prashna chart calculation. Results on stdout, messages on stderr. The rules are those of PLAYBOOK.md; no question is judged."""
 import argparse
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 import sys
@@ -10,15 +10,11 @@ from conventions import OBLIQUITY_MODELS, TIME_SCALE_MODELS, boundary_overrides
 from divisions import entry, table
 from kernel import chart_state, derivation_trace
 from kernel.dasha import lords_on, periods, serial
-from kernel.tables import RELATIONS, TOPICS, TRANSIT_BODY
 
 MESSAGES={
     'UNSUPPORTED_BOUNDARY_PARAM':'the playbook has no witness for this option (K0.4); leave it out',
     'HORARY_NUMBER_OUT_OF_RANGE':'the number must be 1 to 249',
     'JUDGMENT_HOUSES_INVALID':'--houses needs different houses from 1 to 12',
-    'TOPIC_UNKNOWN':'no such question; see: kp.py topics',
-    'PERSON_UNKNOWN':'no such person; see: kp.py topics --persons',
-    'BASE_HOUSE_INVALID':'the base house must be 1 to 12 and agree with the person',
     'AYANAMSA_OUT_OF_RANGE':"the founder's ayanamsa table starts in 1840",
     'CUSP_ORDER_INVALID':'the cusps do not run once round the circle',
 }
@@ -34,11 +30,8 @@ def chart_options(c):
     c.add_argument('--at',required=True,type=datetime.fromisoformat,help='moment of judgment, ISO-8601 with offset')
     c.add_argument('--lat',required=True,type=float,help='place of judgment, north positive')
     c.add_argument('--lon',required=True,type=float,help='east positive')
-    c.add_argument('--person',help='who the question is about; see: kp.py topics --persons')
-    c.add_argument('--base-house',type=int,help='the same as a house, 1 to 12')
-    c.add_argument('--horizon',choices=list(TRANSIT_BODY),help='how soon it is expected; adds the transit days')
-    c.add_argument('--event-date',type=date.fromisoformat,help='day of the examination, for competitive_examination')
-    c.add_argument('--houses',type=number_list,metavar='2,7,11',help='a group of houses of your own choice')
+    c.add_argument('--text',action='store_true',help='the main parts of the chart as plain text instead of JSON')
+    c.add_argument('--houses',type=number_list,metavar='2,7,11',help='also give the significators of this group of houses')
     c.add_argument('--roles',choices=('five','four'),default='five',help='how many ruling planets count (default five)')
     c.add_argument('--record',metavar='DIR',help='also write chart_state, derivation_trace, inputs and provenance into this folder')
     c.add_argument('--include-auxiliary',action='store_true',help='outer planets and Fortune, in provenance only')
@@ -57,8 +50,7 @@ def calculate(a):
     from engine import calculate_chart
     from request import PrashnaRequest
     return calculate_chart(PrashnaRequest(
-        number=a.number,at=a.at,lat=a.lat,lon=a.lon,topic=a.topic,person=a.person,base_house=a.base_house,horizon=a.horizon,
-        event_date=a.event_date,judgment_houses=a.houses,roles=a.roles,time_scale_model=a.time_scale,
+        number=a.number,at=a.at,lat=a.lat,lon=a.lon,judgment_houses=a.houses,roles=a.roles,time_scale_model=a.time_scale,
         cusp_obliquity_model=a.cusp_obliquity,ephemeris=a.ephemeris,ephe_path=a.ephe_path,include_auxiliary=a.include_auxiliary,
         boundary_overrides=boundary_overrides(vars(a))))
 
@@ -93,16 +85,7 @@ def refused(state):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     sub=p.add_subparsers(dest='command',required=True)
-    ask=sub.add_parser('ask',help='a question, answered in plain text')
-    ask.add_argument('--topic',required=True,help='the question; see: kp.py topics')
-    ask.add_argument('--sensitive',action='store_true',help='needed for the two questions about death')
-    chart_options(ask)
-    chart=sub.add_parser('chart',help='ChartState as JSON, with or without a question')
-    chart.add_argument('--topic',help='the question; see: kp.py topics')
-    chart_options(chart)
-    topics=sub.add_parser('topics',help='the questions the playbook knows')
-    topics.add_argument('word',nargs='?',default='',help='show only those that contain this')
-    topics.add_argument('--persons',action='store_true',help='list the persons instead')
+    chart_options(sub.add_parser('chart',help='the chart for a number, a moment and a place'))
     replay=sub.add_parser('replay',help='ChartState again from a saved inputs.json, without an ephemeris')
     replay.add_argument('file')
     replay.add_argument('--trace',action='store_true',help='the DerivationTrace instead')
@@ -115,14 +98,6 @@ def main():
             show(table())
         elif a.command=='number':
             show(entry(a.number))
-        elif a.command=='topics':
-            if a.persons:
-                for person,house in RELATIONS.items():
-                    print(f'{person:24}{house}')
-            else:
-                for t in TOPICS.values():
-                    if a.word.lower() in (t['topic']+' '+t['question']).lower():
-                        print(f"{t['topic']:28}{t['question']}"+('' if t['deciders'] or t['kind']!='cusp' else '  [no yes-or-no rule]'))
         elif a.command=='replay':
             pinned=json.loads(Path(a.file).read_text(encoding='utf-8'))
             if not isinstance(pinned,dict) or set(pinned)!={'boundary_params','inputs','lineage_profile'}:
@@ -132,8 +107,6 @@ def main():
             if 'error' in state:
                 return refused(state)
         else:
-            if a.command=='ask' and TOPICS.get(a.topic,{}).get('sensitive')=='death' and not a.sensitive:
-                raise ValueError('this question is about death; the answer is a rule in a book and not evidence. Add --sensitive to see it')
             try:
                 calculation=calculate(a)
             except ModuleNotFoundError as e:
@@ -147,7 +120,7 @@ def main():
             if 'error' in state:
                 show(state)
                 return refused(state)
-            if a.command=='ask':
+            if a.text:
                 from reading import reading
                 print(reading(calculation))
             else:

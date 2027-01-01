@@ -1,0 +1,260 @@
+# INFORMATIVE. Words used only by the question and date rules, moved from glossary.yaml in RUN-0007.
+schema_version: "1.0"
+normalization: NFC
+terms:
+  - {id: delayed, original: null, translit: null, en: "itself retrograde; result waits until direct motion", kind: kp_term}
+  - {id: unobstructed, original: null, translit: null, en: "neither the sub lord nor its star lord is retrograde", kind: kp_term}
+  - {id: tables, original: null, translit: null, en: "tables in the file", kind: table_field}
+  - {id: selected, original: null, translit: null, en: "reading followed and why", kind: table_field}
+  - {id: short_life, original: null, translit: null, en: "Is the life after the question short?", kind: topic}
+  - {id: good_health, original: null, translit: null, en: "Is health good?", kind: topic}
+  - {id: illness, original: null, translit: null, en: "Will I fall ill?", kind: topic}
+  - {id: cure, original: null, translit: null, en: "Will the illness be cured?", kind: topic}
+  - {id: accident, original: null, translit: null, en: "Will there be an accident?", kind: topic}
+  - {id: absent_person_alive, original: null, translit: null, en: "Is the absent person alive?", kind: topic}
+  - {id: news, original: null, translit: null, en: "Will there be news?", kind: topic}
+  - {id: telephone_call, original: null, translit: null, en: "Will the booked call come through?", kind: topic}
+  - {id: arrival_same_day, original: null, translit: null, en: "When does the visitor arrive?", kind: topic}
+  - {id: servant_returns, original: null, translit: null, en: "When does the messenger return with the money?", kind: topic}
+  - {id: child_returns_from_school, original: null, translit: null, en: "Will the child return, and when?", kind: topic}
+  - {id: parcel, original: null, translit: null, en: "When does the parcel come?", kind: topic}
+  - {id: goods_delivered, original: null, translit: null, en: "Will the goods be delivered, and when?", kind: topic}
+  - {id: reach_home, original: null, translit: null, en: "Will we reach home, and when?", kind: topic}
+  - {id: appeal, original: null, translit: null, en: "Will the appeal succeed?", kind: topic}
+  - {id: negotiation_business, original: null, translit: null, en: "Will the business negotiation succeed?", kind: topic}
+  - {id: negotiation_marriage, original: null, translit: null, en: "Will the marriage negotiation succeed?", kind: topic}
+  - {id: negotiation_adoption, original: null, translit: null, en: "Will the adoption negotiation succeed?", kind: topic}
+  - {id: interview, original: null, translit: null, en: "Will I get the interview?", kind: topic}
+  - {id: report_true, original: null, translit: null, en: "Is the report true?", kind: topic}
+  - {id: exchange, original: null, translit: null, en: "Will I gain by the exchange?", kind: topic}
+  - {id: journalism, original: null, translit: null, en: "Is journalism good for me?", kind: topic}
+  - {id: sign_agreement, original: null, translit: null, en: "Is the moment good for signing an agreement?", kind: topic}
+  - {id: move_gains, original: null, translit: null, en: "Will I gain by moving my business?", kind: topic}
+  - {id: build_house, original: null, translit: null, en: "Will I build a house?", kind: topic}
+  - {id: buy_built_house, original: null, translit: null, en: "Will I buy a finished house?", kind: topic}
+  - {id: sell_property, original: null, translit: null, en: "Will I sell the property?", kind: topic}
+  - {id: give_possession, original: null, translit: null, en: "When is possession given?", kind: topic}
+  - {id: buy_vehicle, original: null, translit: null, en: "Will I have a vehicle?", kind: topic}
+  - {id: sell_vehicle, original: null, translit: null, en: "When do I sell the vehicle?", kind: topic}
+  - {id: buy_article, original: null, translit: null, en: "When do I buy it?", kind: topic}
+  - {id: sale_profit, original: null, translit: null, en: "Will the sale of goods bring profit?", kind: topic}
+  - {id: competitive_examination, original: null, translit: null, en: "Will I pass the competitive examination?", kind: topic}
+  - {id: treasure, original: null, translit: null, en: "Is there treasure in the building?", kind: topic}
+  - {id: college_admission, original: null, translit: null, en: "Will I be admitted to the college?", kind: topic}
+  - {id: lay_foundation, original: null, translit: null, en: "Is the moment good for laying a foundation?", kind: topic}
+  - {id: medical_examination, original: null, translit: null, en: "Will I pass the medical examination?", kind: topic}
+  - {id: love_materialises, original: null, translit: null, en: "Will the love affair end in union?", kind: topic}
+  - {id: child_recovers, original: null, translit: null, en: "Will the sick child recover?", kind: topic}
+  - {id: business_partner, original: null, translit: null, en: "Will I find a business partner?", kind: topic}
+  - {id: actor, original: null, translit: null, en: "Will I prosper as an actor?", kind: topic}
+  - {id: children_querent, original: null, translit: null, en: "Will I have children?", kind: topic}
+  - {id: children_partner, original: null, translit: null, en: "Will my partner have children?", kind: topic}
+  - {id: twins, original: null, translit: null, en: "Will there be twins?", kind: topic}
+  - {id: pregnant, original: null, translit: null, en: "Is there a pregnancy?", kind: topic}
+  - {id: birth_date, original: null, translit: null, en: "When is the child born?", kind: topic}
+  - {id: adopted_child_moves, original: null, translit: null, en: "Will this child be given in adoption?", kind: topic}
+  - {id: lottery, original: null, translit: null, en: "Will I win in the lottery?", kind: topic}
+  - {id: politician, original: null, translit: null, en: "Will I succeed in politics?", kind: topic}
+  - {id: overdraft, original: null, translit: null, en: "Will the bank grant the overdraft?", kind: topic}
+  - {id: borrow, original: null, translit: null, en: "Will I be able to borrow?", kind: topic}
+  - {id: repay, original: null, translit: null, en: "Will I be able to repay or invest?", kind: topic}
+  - {id: recover_loan, original: null, translit: null, en: "Will I recover money lent?", kind: topic}
+  - {id: recover_stolen, original: null, translit: null, en: "Will I recover what was stolen?", kind: topic}
+  - {id: lost_property, original: null, translit: null, en: "Will the lost property come back?", kind: topic}
+  - {id: reappointment, original: null, translit: null, en: "Will I be appointed?", kind: topic}
+  - {id: enter_service, original: null, translit: null, en: "Is the moment good for entering service?", kind: topic}
+  - {id: employ_servant, original: null, translit: null, en: "Is the moment good for engaging a servant?", kind: topic}
+  - {id: litigation, original: null, translit: null, en: "When do I win the case, the contest or the election?", kind: topic}
+  - {id: pets, original: null, translit: null, en: "When do I get a pet?", kind: topic}
+  - {id: win_person_over, original: null, translit: null, en: "Can the person be won over?", kind: topic}
+  - {id: marriage, original: null, translit: null, en: "Will I marry, and when?", kind: topic}
+  - {id: second_marriage, original: null, translit: null, en: "Will there be a second marriage?", kind: topic}
+  - {id: divorce, original: null, translit: null, en: "When does the divorce come?", kind: topic}
+  - {id: spouse_returns, original: null, translit: null, en: "Will my husband or wife return to me?", kind: topic}
+  - {id: reunion, original: null, translit: null, en: "When do we live together again?", kind: topic}
+  - {id: partnership_continues, original: null, translit: null, en: "Will the partnership continue?", kind: topic}
+  - {id: start_business, original: null, translit: null, en: "Is the moment good for starting a business?", kind: topic}
+  - {id: release_film, original: null, translit: null, en: "Is the moment good for releasing a film?", kind: topic}
+  - {id: faithful, original: null, translit: null, en: "Will the person be faithful?", kind: topic}
+  - {id: dowry, original: null, translit: null, en: "Can I expect money from my partner at marriage?", kind: topic}
+  - {id: scholarship, original: null, translit: null, en: "Will I get a scholarship?", kind: topic}
+  - {id: donation, original: null, translit: null, en: "Will I get a donation or a legacy?", kind: topic}
+  - {id: absent_person_returns, original: null, translit: null, en: "When does the absent person return?", kind: topic}
+  - {id: absent_person_left, original: null, translit: null, en: "When did the person leave?", kind: topic}
+  - {id: overseas, original: null, translit: null, en: "Will I go overseas?", kind: topic}
+  - {id: higher_studies, original: null, translit: null, en: "Will the higher studies succeed?", kind: topic}
+  - {id: research, original: null, translit: null, en: "Will the research succeed?", kind: topic}
+  - {id: passport, original: null, translit: null, en: "Will I get the passport?", kind: topic}
+  - {id: settle_abroad, original: null, translit: null, en: "Will I settle there?", kind: topic}
+  - {id: overseas_for_training, original: null, translit: null, en: "Will I be sent overseas for training?", kind: topic}
+  - {id: overseas_on_promotion, original: null, translit: null, en: "Will I be sent overseas on promotion?", kind: topic}
+  - {id: imprisonment, original: null, translit: null, en: "Will I go to prison?", kind: topic}
+  - {id: raid, original: null, translit: null, en: "Will my house be raided?", kind: topic}
+  - {id: transfer, original: null, translit: null, en: "When am I transferred?", kind: topic}
+  - {id: leave_or_tour, original: null, translit: null, en: "When do I go on leave or on tour?", kind: topic}
+  - {id: own_earnings, original: null, translit: null, en: "Will I earn at all?", kind: topic}
+  - {id: promotion, original: null, translit: null, en: "Will I be promoted?", kind: topic}
+  - {id: seniority, original: null, translit: null, en: "Will my seniority be restored?", kind: topic}
+  - {id: change_of_job, original: null, translit: null, en: "When do I change my job?", kind: topic}
+  - {id: reinstatement, original: null, translit: null, en: "Will I be reinstated?", kind: topic}
+  - {id: own_press, original: null, translit: null, en: "Can I have my own press?", kind: topic}
+  - {id: high_office, original: null, translit: null, en: "Will I reach the highest office?", kind: topic}
+  - {id: spiritual_life, original: null, translit: null, en: "Will spiritual practice bear fruit?", kind: topic}
+  - {id: renunciation, original: null, translit: null, en: "Will I become a sanyasi?", kind: topic}
+  - {id: buy_moment, original: null, translit: null, en: "Is the moment good for buying?", kind: topic}
+  - {id: sell_moment, original: null, translit: null, en: "Is the moment good for selling?", kind: topic}
+  - {id: education, original: null, translit: null, en: "When does education succeed?", kind: topic}
+  - {id: querent, original: null, translit: null, en: "asked about: querent, house 1", kind: person}
+  - {id: younger_sibling, original: null, translit: null, en: "asked about: younger sibling, house 3", kind: person}
+  - {id: mother, original: null, translit: null, en: "asked about: mother, house 4", kind: person}
+  - {id: first_child, original: null, translit: null, en: "asked about: first child, house 5", kind: person}
+  - {id: second_child, original: null, translit: null, en: "asked about: second child, house 7", kind: person}
+  - {id: third_child, original: null, translit: null, en: "asked about: third child, house 9", kind: person}
+  - {id: spouse, original: null, translit: null, en: "asked about: spouse, house 7", kind: person}
+  - {id: partner_in_business, original: null, translit: null, en: "asked about: partner in business, house 7", kind: person}
+  - {id: other_party, original: null, translit: null, en: "asked about: other party, house 7", kind: person}
+  - {id: father, original: null, translit: null, en: "asked about: father, house 9", kind: person}
+  - {id: unrelated_person, original: null, translit: null, en: "asked about: unrelated person, house 9", kind: person}
+  - {id: elder_sibling, original: null, translit: null, en: "asked about: elder sibling, house 11", kind: person}
+  - {id: friend, original: null, translit: null, en: "asked about: friend, house 11", kind: person}
+  - {id: maternal_uncle, original: null, translit: null, en: "asked about: maternal uncle, house 6", kind: person}
+  - {id: PROMISED, original: null, translit: null, en: "the chart says yes", kind: outcome}
+  - {id: DENIED, original: null, translit: null, en: "the chart says no", kind: outcome}
+  - {id: UNDECIDED, original: null, translit: null, en: "the sub lord speaks for neither side", kind: outcome}
+  - {id: CONFLICT, original: null, translit: null, en: "the sub lord speaks for both sides and the page does not say which wins", kind: outcome}
+  - {id: NOT_JUDGED, original: null, translit: null, en: "the chapter states no yes-or-no rule, or a date is missing", kind: outcome}
+  - {id: ACCIDENT, original: null, translit: null, en: "by accident", kind: label}
+  - {id: ACUTE, original: null, translit: null, en: "acute", kind: label}
+  - {id: CALL_FAILS, original: null, translit: null, en: "the call does not get through", kind: label}
+  - {id: CHRONIC, original: null, translit: null, en: "long lasting", kind: label}
+  - {id: COMES_BACK, original: null, translit: null, en: "the traveller returns", kind: label}
+  - {id: COMPLICATIONS, original: null, translit: null, en: "with complications", kind: label}
+  - {id: DELAY, original: null, translit: null, en: "delayed on the way", kind: label}
+  - {id: DISEASE, original: null, translit: null, en: "by disease", kind: label}
+  - {id: DOES_NOT_LEAVE, original: null, translit: null, en: "stays where he goes, or does not go", kind: label}
+  - {id: FEVER, original: null, translit: null, en: "with fever", kind: label}
+  - {id: FOR_SERVICE, original: null, translit: null, en: "goes for work", kind: label}
+  - {id: FOR_STUDY, original: null, translit: null, en: "goes to study", kind: label}
+  - {id: HOSPITAL, original: null, translit: null, en: "with a stay in hospital", kind: label}
+  - {id: ILL, original: null, translit: null, en: "alive but ill", kind: label}
+  - {id: INSTALMENTS, original: null, translit: null, en: "paid in parts", kind: label}
+  - {id: LIFE_THREATENING, original: null, translit: null, en: "danger to life", kind: label}
+  - {id: LONG_CONFINEMENT, original: null, translit: null, en: "after long confinement to bed", kind: label}
+  - {id: LONG_HALT, original: null, translit: null, en: "long halt on the way", kind: label}
+  - {id: MISCHIEF, original: null, translit: null, en: "spread out of malice", kind: label}
+  - {id: NO_PURPOSE, original: null, translit: null, en: "the call gains nothing", kind: label}
+  - {id: OTHER_PARTY_WITHDRAWS, original: null, translit: null, en: "the other side withdraws", kind: label}
+  - {id: PARTY_NOT_REACHED, original: null, translit: null, en: "the person called is not there", kind: label}
+  - {id: PART_ONLY, original: null, translit: null, en: "only a part", kind: label}
+  - {id: PROSPEROUS, original: null, translit: null, en: "with prosperity", kind: label}
+  - {id: QUERENT_GIVES, original: null, translit: null, en: "the one who asks has to give", kind: label}
+  - {id: QUERENT_WITHDRAWS, original: null, translit: null, en: "the one who asks withdraws", kind: label}
+  - {id: REPAIRS, original: null, translit: null, en: "held up by repairs or damage", kind: label}
+  - {id: REPEATED_SALES, original: null, translit: null, en: "sold again and again", kind: label}
+  - {id: SEPARATION_FIRST, original: null, translit: null, en: "after a separation", kind: label}
+  - {id: SETTLES_THERE, original: null, translit: null, en: "settles there", kind: label}
+  - {id: SOON, original: null, translit: null, en: "soon", kind: label}
+  - {id: TO_BE_REPAID, original: null, translit: null, en: "has to be paid back", kind: label}
+  - {id: UNDUE_DELAY, original: null, translit: null, en: "much later than it should", kind: label}
+  - {id: TOPIC_UNKNOWN, original: null, translit: null, en: "no row for the topic", kind: error}
+  - {id: PERSON_UNKNOWN, original: null, translit: null, en: "no row for the person", kind: error}
+  - {id: BASE_HOUSE_INVALID, original: null, translit: null, en: "base house impossible, or not the house of the person", kind: error}
+  - {id: topic_judgment, original: null, translit: null, en: "yes or no to a question; module", kind: kp_term}
+  - {id: event_timing, original: null, translit: null, en: "when; module", kind: kp_term}
+  - {id: badhaka_significators, original: null, translit: null, en: "grahas that signify the obstructing house", kind: kp_term}
+  - {id: maraka_significators, original: null, translit: null, en: "grahas that signify a death-dealing house", kind: kp_term}
+  - {id: star_lord_in, original: null, translit: null, en: "the star lord is one of", kind: kp_term}
+  - {id: sub_lord_in, original: null, translit: null, en: "the sub lord is one of", kind: kp_term}
+  - {id: star_lord_not_in, original: null, translit: null, en: "the star lord is none of", kind: kp_term}
+  - {id: sub_lord_not_in, original: null, translit: null, en: "the sub lord is none of", kind: kp_term}
+  - {id: star_lord_sign_in, original: null, translit: null, en: "the star lord stands in one of these signs", kind: kp_term}
+  - {id: sub_lord_sign_in, original: null, translit: null, en: "the sub lord stands in one of these signs", kind: kp_term}
+  - {id: star_lord_sign_not_in, original: null, translit: null, en: "the star lord stands in none of these signs", kind: kp_term}
+  - {id: sub_lord_sign_not_in, original: null, translit: null, en: "the sub lord stands in none of these signs", kind: kp_term}
+  - {id: star_lord_owns_sign_in, original: null, translit: null, en: "the star lord owns one of these signs", kind: kp_term}
+  - {id: star_lord_connected, original: null, translit: null, en: "the star lord is linked with one of", kind: kp_term}
+  - {id: sub_lord_connected, original: null, translit: null, en: "the sub lord is linked with one of", kind: kp_term}
+  - {id: star_lord_aspected_by, original: null, translit: null, en: "the star lord is aspected by one of", kind: kp_term}
+  - {id: sub_lord_aspected_by, original: null, translit: null, en: "the sub lord is aspected by one of", kind: kp_term}
+  - {id: sub_lord_afflicted_by, original: null, translit: null, en: "the sub lord is joined with or aspected by one of", kind: kp_term}
+  - {id: houses_linked, original: null, translit: null, en: "two houses joined through their occupants or owners", kind: kp_term}
+  - {id: six_or_ten, original: null, translit: null, en: "house 6 or 10", kind: kp_term}
+  - {id: two_six_or_eleven, original: null, translit: null, en: "house 2, 6 or 11", kind: kp_term}
+  - {id: eight_or_twelve, original: null, translit: null, en: "house 8 or 12", kind: kp_term}
+  - {id: star_occupied, original: null, translit: null, en: "level: only the house the star lord stands in", kind: kp_term}
+  - {id: sub, original: null, translit: null, en: "level: all the sub lord signifies", kind: kp_term}
+  - {id: general, original: null, translit: null, en: "motion: star lord denies, sub lord delays", kind: kp_term}
+  - {id: either, original: null, translit: null, en: "motion: either one denies", kind: kp_term}
+  - {id: sub_falls_through, original: null, translit: null, en: "motion: general, and the sub lord of the sub lord denies", kind: kp_term}
+  - {id: clear, original: null, translit: null, en: "nothing retrograde stands in the way", kind: kp_term}
+  - {id: denied, original: null, translit: null, en: "a retrograde lord denies; in otherwise: no", kind: kp_term}
+  - {id: not_tested, original: null, translit: null, en: "motion is not read", kind: kp_term}
+  - {id: deciders, original: null, translit: null, en: "cusps that decide the question", kind: kp_term}
+  - {id: favourable, original: null, translit: null, en: "houses that speak for it; in both: yes", kind: kp_term}
+  - {id: adverse, original: null, translit: null, en: "houses that speak against it; in both: no", kind: kp_term}
+  - {id: conflict, original: null, translit: null, en: "in both: neither side wins", kind: kp_term}
+  - {id: undecided, original: null, translit: null, en: "in otherwise: no answer", kind: kp_term}
+  - {id: both, original: null, translit: null, en: "result when both sides are met", kind: kp_term}
+  - {id: otherwise, original: null, translit: null, en: "result when neither side is met", kind: kp_term}
+  - {id: favourable_houses, original: null, translit: null, en: "houses of the favourable side that are met", kind: kp_term}
+  - {id: adverse_houses, original: null, translit: null, en: "houses of the adverse side that are met", kind: kp_term}
+  - {id: conditions_met, original: null, translit: null, en: "all conditions hold", kind: kp_term}
+  - {id: labels, original: null, translit: null, en: "what else the chart says of the event", kind: kp_term}
+  - {id: denied_label, original: null, translit: null, en: "label when motion denies", kind: kp_term}
+  - {id: needs_promise, original: null, translit: null, en: "label only with a yes", kind: kp_term}
+  - {id: lords_at_date, original: null, translit: null, en: "lords of dasha, bhukti and antara on the day", kind: kp_term}
+  - {id: lords_not_signifying, original: null, translit: null, en: "those of them that signify none of the houses", kind: kp_term}
+  - {id: event_houses, original: null, translit: null, en: "houses the date is judged from", kind: kp_term}
+  - {id: dropped, original: null, translit: null, en: "left out because they stand in or own a dropped house", kind: kp_term}
+  - {id: basis, original: null, translit: null, en: "where the selected planets come from", kind: kp_term}
+  - {id: wait_for_direct, original: null, translit: null, en: "selected planets that are retrograde", kind: kp_term}
+  - {id: pace, original: null, translit: null, en: "early or late, from house 11", kind: kp_term}
+  - {id: fast, original: null, translit: null, en: "early", kind: kp_term}
+  - {id: medium, original: null, translit: null, en: "neither", kind: kp_term}
+  - {id: slow, original: null, translit: null, en: "late", kind: kp_term}
+  - {id: joint_periods, original: null, translit: null, en: "antaras whose three lords are all selected", kind: kp_term}
+  - {id: antara_strength_rank, original: null, translit: null, en: "strength_rank of the antara lord", kind: kp_term}
+  - {id: transit_body, original: null, translit: null, en: "body whose passage fixes the day", kind: kp_term}
+  - {id: transit_rows, original: null, translit: null, en: "rows whose three lords are all selected", kind: kp_term}
+  - {id: transit_rows_without_sign, original: null, translit: null, en: "rows where only the star and sub lords are selected", kind: kp_term}
+  - {id: date_windows, original: null, translit: null, en: "transits inside joint periods", kind: kp_term}
+  - {id: rel, original: null, translit: null, en: "house counted from the base house (L1.1)", kind: function}
+  - {id: question, original: null, translit: null, en: "the question asked; in TBL-TOPICS its plain wording", kind: structural}
+  - {id: topic, original: null, translit: null, en: "kind of question", kind: structural}
+  - {id: base_house, original: null, translit: null, en: "house of the person asked about", kind: structural}
+  - {id: person, original: null, translit: null, en: "who is asked about", kind: structural}
+  - {id: horizon, original: null, translit: null, en: "how far off the event can be", kind: structural}
+  - {id: same_day, original: null, translit: null, en: "today", kind: structural}
+  - {id: within_month, original: null, translit: null, en: "inside a month", kind: structural}
+  - {id: within_year, original: null, translit: null, en: "inside a year", kind: structural}
+  - {id: event_date, original: null, translit: null, en: "day the event is fixed for", kind: structural}
+  - {id: transits, original: null, translit: null, en: "passages of a body through numbered rows", kind: structural}
+  - {id: body, original: null, translit: null, en: "the moving body", kind: structural}
+  - {id: outcome, original: null, translit: null, en: "answer", kind: structural}
+  - {id: cusp, original: null, translit: null, en: "house whose sub lord decides; as a kind: judged from cusps", kind: structural}
+  - {id: row_from, original: null, translit: null, en: "where the row comes from", kind: structural}
+  - {id: stated, original: null, translit: null, en: "the chapter states the rule", kind: structural}
+  - {id: worked_chart, original: null, translit: null, en: "drawn from one worked chart", kind: structural}
+  - {id: ladder, original: null, translit: null, en: "rungs tried in order", kind: structural}
+  - {id: combine, original: null, translit: null, en: "how several deciders are joined", kind: structural}
+  - {id: motion, original: null, translit: null, en: "what retrogression does", kind: structural}
+  - {id: level, original: null, translit: null, en: "which houses are compared", kind: structural}
+  - {id: mode, original: null, translit: null, en: "all or any", kind: structural}
+  - {id: conditions, original: null, translit: null, en: "tests that must hold", kind: structural}
+  - {id: adverse_conditions, original: null, translit: null, en: "tests the adverse side needs", kind: structural}
+  - {id: test, original: null, translit: null, en: "name of the test", kind: structural}
+  - {id: of, original: null, translit: null, en: "what the test looks for", kind: structural}
+  - {id: houses_at_date, original: null, translit: null, en: "houses for the lords on the day", kind: structural}
+  - {id: timing_houses, original: null, translit: null, en: "houses for the date", kind: structural}
+  - {id: timing_source, original: null, translit: null, en: "where the planets for the date come from", kind: structural}
+  - {id: drop_houses, original: null, translit: null, en: "houses whose occupants and owners are left out", kind: structural}
+  - {id: sensitive, original: null, translit: null, en: "touches death, health, crime or private life", kind: structural}
+  - {id: death, original: null, translit: null, en: "about death", kind: structural}
+  - {id: health, original: null, translit: null, en: "about health", kind: structural}
+  - {id: verdicts, original: null, translit: null, en: "printed answers", kind: structural}
+  - {id: role, original: null, translit: null, en: "settle or test", kind: structural}
+  - {id: settle, original: null, translit: null, en: "used to fix a rule", kind: structural}
+  - {id: kind, original: null, translit: null, en: "how the row is judged", kind: structural}
+  - {id: private_life, original: null, translit: null, en: "sensitive: private life", kind: structural}
+  - {id: none, original: null, translit: null, en: "motion: retrogression plays no part", kind: kp_term}
+  - {id: any, original: null, translit: null, en: "one is enough", kind: structural}

@@ -1,6 +1,6 @@
 # ADR-0011: The date is a shortlist
 
-- Status: ACCEPTED (RUN-0005)
+- Status: ACCEPTED (RUN-0005); SUPERSEDED by ADR-0012 (RUN-0007)
 - Rests on: Reader VI pp.123-131, 136, 166-167, 184-187, 212-216, 220-224, 274-277, 289-290, 302-303.
 
 ## Context

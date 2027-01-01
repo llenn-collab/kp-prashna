@@ -1,0 +1,87 @@
+# INFORMATIVE. APP-017 to APP-028, moved from tables/apparatus_criticus.yaml in RUN-0007: disagreements about answers, labels, periods and transit arcs.
+schema_version: "1.0"
+entries:
+  - id: APP-017
+    locus: "No. 247 of 31-8-1969, children"
+    base_witness: {source_id: SRC-KR6, locus: "p.192; pp.192-194 (No. 175)", reading: "the sub lord must signify 2, 5 or 11 (5, 8 or 11 for the partner)"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.200", reading: "no child, because the sub lord stands in the twelfth house; the cusp he reads as the fifth, 14-38 Leo, is the sixth of the printed chart"}
+    rule_impact: "outcome of children_querent and children_partner"
+    selected: "the stated rule, which gives a yes here. Two test answers differ"
+    selected_profile: ksk_reader_vi
+  - id: APP-018
+    locus: "No. 237, return of a loan"
+    base_witness: {source_id: SRC-KR6, locus: "p.229", reading: "no return when the star lord is retrograde"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.232", reading: "the star lord, Jupiter, is retrograde, and he promises the money in parts after delay"}
+    rule_impact: "outcome of recover_loan"
+    selected: "the stated rule. One test answer differs"
+    selected_profile: ksk_reader_vi
+  - id: APP-019
+    locus: "No. 109, a post"
+    base_witness: {source_id: SRC-KR6, locus: "p.307", reading: "the sub lord of the sixth cusp decides"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.276-277", reading: "dates the appointment without looking at the sub lord"}
+    rule_impact: "outcome of reappointment, UNDECIDED by the rule"
+    selected: "the stated rule. One test answer differs"
+    selected_profile: ksk_reader_vi
+  - id: APP-020
+    locus: "periods under a dasha lord that is not a selected planet"
+    base_witness: {source_id: SRC-KR6, locus: "pp.166-167, 185, 187, 215, 274-277, 289-290", reading: "dasha, bhukti and antara lords are all taken from the selected planets"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.261 (No. 139 of 24-7-1969), p.263 (No. 57), p.284 (No. 125, journey)", reading: "the running dasha, or one of its lords, is used though it is not among them"}
+    rule_impact: "joint_periods"
+    selected: "all three lords (E3.1). Three test periods differ"
+    selected_profile: ksk_reader_vi
+  - id: APP-021
+    locus: "other periods he names"
+    base_witness: {source_id: SRC-KR6, locus: "pp.274, 276, 289", reading: "significators that are also ruling planets"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.265 (No. 87); p.299 (No. 144); p.293 (No. 184); p.300 (No. 49)", reading: "No. 87 uses the ruling planets alone; No. 144 uses the Sun, who signifies none of 3, 5 and 9; in Nos. 184 and 49 the period he names had ended by his own balance"}
+    rule_impact: "joint_periods"
+    selected: "E1.2 and E3.1. One settling period and three test periods differ"
+    selected_profile: ksk_reader_vi
+  - id: APP-022
+    locus: "transit arcs with a lord that is not selected"
+    base_witness: {source_id: SRC-KR6, locus: "pp.167, 185, 195, 203, 212, 216, 224, 226, 269, 275, 318", reading: "sign lord, star lord and sub lord all selected (13 arcs)"}
+    variant_witness: {source_id: SRC-KR6, locus: "pp.224, 246, 277, 303; p.265 (No. 87), p.299 (No. 144), p.209 (No. 245)", reading: "six arcs by star and sub lord only; three arcs with a star or sub lord that is not selected either"}
+    rule_impact: "transit_rows, transit_rows_without_sign"
+    selected: "the two lists are kept apart (E3.2); the last three differ"
+    selected_profile: ksk_reader_vi
+  - id: APP-023
+    locus: "days on which the Sun is in an arc"
+    base_witness: {source_id: SRC-KR6, locus: "the arcs of APP-022", reading: "the arc, as sign, star and sub"}
+    variant_witness: {source_id: SRC-KR6, locus: "the dates beside them", reading: "of 20 dates that can be checked, 4 have the Sun in the arc; most of the others are 2 to 5 days off"}
+    rule_impact: "none: the date comes from the port"
+    selected: "the arc"
+    selected_profile: ksk_reader_vi
+  - id: APP-024
+    locus: "No. 90, planets chosen for the date"
+    base_witness: {source_id: SRC-KR6, locus: "pp.274, 276, 289", reading: "every common planet"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.317", reading: "Sun, Moon and Ketu; Mercury and Rahu, common by the same rule, are not mentioned"}
+    rule_impact: "selected"
+    selected: "the rule"
+    selected_profile: ksk_reader_vi
+  - id: APP-025
+    locus: "which cusp decides a journey abroad, and the fixed signs"
+    base_witness: {source_id: SRC-KR6, locus: "pp.262, 264, 301", reading: "the sub lord of the twelfth cusp; a sub lord in a fixed sign means he does not leave (p.303)"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.321; pp.262, 268 (Nos. 57 and 127)", reading: "the eleventh cusp; in Nos. 57 and 127 the sub lord is in a fixed sign and he promises the journey"}
+    rule_impact: "overseas: decider, label DOES_NOT_LEAVE"
+    selected: "the twelfth cusp, used in his worked charts. The fixed sign gives a label and does not turn the answer"
+    selected_profile: ksk_reader_vi
+  - id: APP-026
+    locus: "affliction on the way home"
+    base_witness: {source_id: SRC-KR6, locus: "p.135", reading: "Saturn, Mars or Rahu afflicting the sub lord"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.136 (No. 9)", reading: "looks at the star lord"}
+    rule_impact: "labels UNDUE_DELAY and REPAIRS"
+    selected: "the sub lord, as stated"
+    selected_profile: ksk_reader_vi
+  - id: APP-027
+    locus: "houses for the highest office"
+    base_witness: {source_id: SRC-KR6, locus: "p.321", reading: "9, 10 and 11; the digit 10 is hard to read on the page image"}
+    variant_witness: null
+    rule_impact: "high_office"
+    selected: "9, 10, 11"
+    selected_profile: ksk_reader_vi
+  - id: APP-028
+    locus: "the dual signs"
+    base_witness: {source_id: SRC-KR6, locus: "p.165", reading: "Gemini, Virgo, Sagittarius, Pisces"}
+    variant_witness: {source_id: SRC-KR6, locus: "p.204 (twins)", reading: "Gemini, Sagittarius, Pisces"}
+    rule_impact: "twins"
+    selected: "each row follows its own page"
+    selected_profile: ksk_reader_vi

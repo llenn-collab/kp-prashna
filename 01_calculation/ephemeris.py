@@ -1,8 +1,7 @@
 """The astronomical port: all native Swiss Ephemeris work, in tropical longitudes, with its provenance. No KP rule is here."""
-from bisect import bisect_right
 from contextlib import contextmanager
 from dataclasses import dataclass
-from datetime import datetime, timedelta
+from datetime import timedelta
 import os
 from pathlib import Path
 from threading import RLock
@@ -162,86 +161,6 @@ def judgment_sky(request):
         sunrise = native.sunrise(jd, request.at, request.lat, request.lon)
         return JudgmentSky(jd,civil_jd,jd_tt,eps,cusp_eps,actual_asc,tuple(grahas),tuple(auxiliary),
                            sunrise,tuple(native.files.values()),corpus.revision,swe.version)
-
-# Transits (E3.3). Days between samples, and days to look back and ahead for the true entry and exit of a row.
-_STEP = {'ascendant':2/1440, 'moon':1/12, 'sun':1.0, 'jupiter':2.0}
-_MARGIN = {'ascendant':3/24, 'moon':1.0, 'sun':4.0, 'jupiter':300.0}
-
-@dataclass(frozen=True)
-class Transit:
-    body: str
-    number: int
-    start: datetime
-    end: datetime
-
-def transits(request, body, wanted, rows, ayanamsa, until):
-    """Every passage of the body through a wanted numbered row that touches the time from judgment to `until`.
-
-    rows are the 249 rows in order; ayanamsa(year) is in arcseconds and is that of the civil year at the place of judgment
-    in which the body stands there. Entry and exit are the real ones, also when the body is already inside at judgment.
-    """
-    if not wanted or until <= request.at:
-        return []
-    corpus = Corpus.active(data_path=request.ephe_path)
-    starts = [r['start_arcsec'] for r in rows]
-    utc = request.utc
-    jd0 = swe.julday(utc.year,utc.month,utc.day,utc.hour+utc.minute/60+(utc.second+utc.microsecond/1e6)/3600,swe.GREG_CAL)
-    at = lambda jd: request.at + timedelta(days=jd-jd0)
-    jd_of = lambda moment: jd0 + (moment-request.at).total_seconds()/86400
-    step, margin = _STEP[body], _MARGIN[body]
-    first, last = jd0-margin, jd_of(until)+margin
-    with _native(corpus) as native:
-        native.cover(first); native.cover(last)
-        target = {'moon':swe.MOON,'sun':swe.SUN,'jupiter':swe.JUPITER}.get(body)
-        def tropical(jd):
-            """Arcseconds. The files behind the whole span are recorded once a year, not at every sample."""
-            if target is None:
-                return swe.houses_ex(jd,request.lat,request.lon,b'P',0)[1][0]*3600
-            x, used = swe.calc_ut(jd,target,_FLAGS)
-            _require_swiss(used, body)
-            return x[0]*3600
-        found, inside = [], None                # inside: (row index, entered)
-        def move(row, jd):
-            nonlocal inside
-            if inside and inside[0] != row:
-                if rows[inside[0]]['number'] in wanted and inside[1] is not None:
-                    found.append((rows[inside[0]]['number'],inside[1],jd))
-                inside = (row,jd)
-            elif not inside:
-                inside = (row,None)
-        year = at(first).year
-        begin = first
-        while begin < last:
-            turn = datetime(year+1,1,1,tzinfo=request.at.tzinfo) if year < 9999 else None
-            finish = min(last,jd_of(turn)) if turn else last
-            aya = ayanamsa(year)
-            native.check_epoch((begin+finish)/2)
-            side = lambda jd: (tropical(jd)-aya) % 1296000
-            t0, x0 = begin, side(begin)
-            move(bisect_right(starts,x0)-1,t0)
-            while t0 < finish:
-                t1 = min(t0+step,finish)
-                x1 = side(t1)
-                travel = (x1-x0+648000) % 1296000 - 648000
-                # every row edge passed between the two samples, in the order it is passed
-                row = bisect_right(starts,x0)-1
-                target_row = bisect_right(starts,x1)-1
-                way = 1 if travel >= 0 else -1
-                lo = t0
-                while row != target_row:
-                    edge = starts[(row+1)%249] if way > 0 else starts[row]
-                    a, b = lo, t1
-                    while b-a > 1e-6:               # a tenth of a second
-                        m = (a+b)/2
-                        gone = ((side(m)-edge+648000) % 1296000 - 648000)
-                        if (gone >= 0) == (way > 0): b = m
-                        else: a = m
-                    row = (row+way) % 249
-                    move(row,b)
-                    lo = b
-                t0, x0 = t1, x1
-            begin, year = finish, year+1
-        return [Transit(body,n,at(a),at(b)) for n,a,b in found if b >= jd0 and a <= jd_of(until)]
 
 def placidus_armc(armc, lat, eps):
     """Geometrical house calculation; no ephemeris is required."""

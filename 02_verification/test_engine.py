@@ -63,7 +63,7 @@ class TestChart(unittest.TestCase):
     def test_record_and_replay(self):
         from kernel import schema
         with tempfile.TemporaryDirectory() as tmp:
-            p=cli('chart',*BASE,'--topic','marriage','--horizon','within_year','--record',tmp,'--include-auxiliary','--dasha-at','2030-01-01T00:00:00+05:30')
+            p=cli('chart',*BASE,'--record',tmp,'--include-auxiliary','--dasha-at','2030-01-01T00:00:00+05:30')
             self.assertEqual(p.returncode,0,p.stderr)
             read=lambda n: json.loads((pathlib.Path(tmp)/f'{n}.json').read_text())
             state,facts=read('chart_state'),read('provenance')
@@ -75,14 +75,26 @@ class TestChart(unittest.TestCase):
             self.assertEqual(set(facts['auxiliary_points']),{'Uranus','Neptune','Pluto','Fortune'})
             self.assertEqual({f['de_number'] for f in facts['ephemeris_files']},{441})
             self.assertEqual(facts['lords_on_day']['date'],{'year':2030,'month':1,'day':1})
-    def test_ask_answers_in_words(self):
-        p=cli('ask','--topic','overseas','--horizon','years',*BASE)
+    def test_chart_as_text(self):
+        p=cli('chart','--text','--houses','2,7,11',*BASE)
         self.assertEqual(p.returncode,0,p.stderr)
-        for part in ('Will I go overseas?','Answer by the book\'s rule','Ruling planets','A shortlist'):
+        for part in ('Number 74: Cancer','Significators of each house','Houses 2, 7, 11: signified by','Ruling planets: ','Badhaka house 11, maraka houses 2, 7','Running: Sun dasha'):
             self.assertIn(part,p.stdout)
-        for topic in ('marriage','report_true','competitive_examination','parcel','good_health','telephone_call'):
-            p=cli('ask','--topic',topic,*BASE)
-            self.assertEqual(p.returncode,0,p.stderr)
+    def test_coordinates_take_any_number_of_decimals(self):
+        exact=[a+{'18.52':'49999999999999','73.86':'00000000000001'}.get(a,'') for a in BASE]
+        a,b=(json.loads(cli('chart',*x).stdout) for x in (BASE,exact))
+        self.assertEqual(a['rasi_bhava_core']['grahas'],b['rasi_bhava_core']['grahas'])
+        self.assertNotEqual(a['rasi_bhava_core']['cusps'],b['rasi_bhava_core']['cusps'])    # 18 arcseconds of latitude
+    def test_nothing_is_judged(self):
+        """ADR-0012. No verdict, no chosen date, and no option that asks for one."""
+        with tempfile.TemporaryDirectory() as tmp:
+            p=cli('chart',*BASE,'--houses','2,7,11','--record',tmp)
+            out=p.stdout+cli('chart','--text',*BASE).stdout+''.join(f.read_text() for f in pathlib.Path(tmp).iterdir())
+        for word in ('topic','outcome','verdict','promis','denied','conflict','undecided','unobstructed','delayed','event_timing','joint_period','transit','selected','favourable','adverse'):
+            self.assertNotIn(word,out.lower())
+        for gone in (['ask','--topic','marriage',*BASE],['topics'],['chart',*BASE,'--topic','marriage'],['chart',*BASE,'--horizon','years'],['chart',*BASE,'--person','mother']):
+            p=cli(*gone)
+            self.assertEqual((p.returncode,p.stdout),(2,''),gone)
 
 class TestRefusals(unittest.TestCase):
     def refused(self,code,*args):
@@ -95,9 +107,6 @@ class TestRefusals(unittest.TestCase):
     def test_playbook_errors(self):
         self.refused('HORARY_NUMBER_OUT_OF_RANGE',*('250' if a=='74' else a for a in BASE))
         self.refused('JUDGMENT_HOUSES_INVALID',*BASE,'--houses','2,2')
-        self.refused('TOPIC_UNKNOWN',*BASE,'--topic','weather')
-        self.refused('PERSON_UNKNOWN',*BASE,'--topic','marriage','--person','neighbour')
-        self.refused('BASE_HOUSE_INVALID',*BASE,'--topic','marriage','--person','mother','--base-house','5')
         self.refused('AYANAMSA_OUT_OF_RANGE',*(a.replace('2026','1839') for a in BASE))
     def test_options_without_a_witness(self):
         """K0.4. Before, each of these chose another astronomical or calendar model."""
@@ -114,10 +123,5 @@ class TestRefusals(unittest.TestCase):
             p=cli('chart',*(b if x==a else x for x in BASE))
             self.assertNotEqual(p.returncode,0)
             self.assertEqual(p.stdout,'')
-    def test_questions_about_death_ask_first(self):
-        p=cli('ask','--topic','short_life',*BASE)
-        self.assertNotEqual(p.returncode,0)
-        self.assertEqual(p.stdout,'')
-        self.assertIn('not evidence',cli('ask','--topic','short_life','--sensitive',*BASE).stdout)
 
 if __name__=='__main__': unittest.main()

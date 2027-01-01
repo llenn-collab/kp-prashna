@@ -1,6 +1,9 @@
 # Where the current engine differs from the playbook
 
-> **All 20 are resolved.** The engine now follows the playbook. All 1,139 vectors and 26 invariants pass, and whole charts were run with Swiss Ephemeris: see the
+> **Scope since RUN-0007.** The playbook calculates a chart and judges no question (ADR-0012), and the engine follows. E-14, E-15 and E-17 to E-20 were resolved and then taken out again with the rules
+> they belong to; of E-16 the two houses stay. Nothing in the engine differs from the playbook now.
+
+> **All 20 are resolved.** The engine now follows the playbook. All 495 vectors and 21 invariants pass, and whole charts were run with Swiss Ephemeris: see the
 > [conformance report](02_verification/playbook-conformance.md). The list below is kept as it was written, about the engine at `b83a735`, and its line numbers belong to that commit.
 
 | # | Now in `01_calculation/` |
@@ -18,13 +21,13 @@
 | E-11 | `kernel/positions.py` |
 | E-12 | `engine.py`, `kernel/contract.py` |
 | E-13 | `kernel/chart.py`, `kernel/trace.py` |
-| E-14 | `kernel/contract.py`, `request.py` |
-| E-15 | `kernel/questions.py` |
+| E-14 | out of scope (ADR-0012) |
+| E-15 | out of scope (ADR-0012) |
 | E-16 | `kernel/significators.py` |
-| E-17 | `kernel/timing.py` |
-| E-18 | `kernel/timing.py` |
-| E-19 | `kernel/timing.py`, `ephemeris.py` |
-| E-20 | `kernel/contract.py` |
+| E-17 | out of scope (ADR-0012) |
+| E-18 | out of scope (ADR-0012) |
+| E-19 | out of scope (ADR-0012) |
+| E-20 | out of scope (ADR-0012) |
 
 The options without a witness are answered with `UNSUPPORTED_BOUNDARY_PARAM`. Not in the list, and kept: `--time-scale` and `--cusp-obliquity`, settings of the
 astronomy that the playbook does not mention.

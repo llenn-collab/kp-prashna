@@ -95,12 +95,9 @@ class Sky:
     def same_sign(self,p,q):
         return self.sign_index(p)==self.sign_index(q)
 
-    def aspects_sign(self,p,sign):
-        """K4.2, K4.3: counted by sign; the nodes cast none."""
-        return (sign-self.sign_index(p))%12+1 in ASPECTS[p]
-
     def aspects(self,p,q):
-        return self.aspects_sign(p,self.sign_index(q))
+        """K4.2, K4.3: counted by sign; the nodes cast none."""
+        return (self.sign_index(q)-self.sign_index(p))%12+1 in ASPECTS[p]
 
     def conjoined(self,q):
         """K4.1: of the seven planets, those in the sign of q."""

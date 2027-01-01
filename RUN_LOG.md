@@ -10,6 +10,7 @@ Append-only.
 | RUN-0004 | 2027-01-01 | COMPLETE → ACTIVE | The user asked for the missing rules: questions, yes or no, dates, badhaka and maraka. Topic table, and the split of charts before scoring |
 | RUN-0005 | 2027-01-01 | ACTIVE → ACTIVE | Rules for three new modules, two ADRs, schemas, 1,139 vectors, 26 invariants |
 | RUN-0006 | 2027-01-01 | ACTIVE → COMPLETE | Mutation audit of the new rules and rows, engine differences E-14 to E-20, exit gate |
+| RUN-0007 | 2027-01-01 | COMPLETE → COMPLETE | The user wants chart calculation only. Yes or no and dates moved to an informative annex; exit gate on the six modules that stay |
 
 ## RUN-0001
 
@@ -84,3 +85,21 @@ Append-only.
 - **Engine:** seven more differences, E-14 to E-20. Engine code unchanged.
 - **Retry counts:** none used.
 - **Next:** nothing that blocks. GAP-016 (few printed denials) would gain from worked charts in his other books. GAP-012 waits for work on the engine.
+
+## RUN-0007
+
+- **Transition:** COMPLETE → COMPLETE. The user narrowed the scope to calculating the chart (ADR-0012).
+- **Moved to `annex/questions-and-dates/`:** `topic_judgment`, `event_timing`, TBL-TOPICS, TBL-RELATIONS, TBL-TRANSIT-BODY, 644 vectors, INV-22 to INV-26, APP-017 to APP-028, 256 terms,
+  and the clauses K5.3, L1.2 and L1.3. Nothing was deleted.
+- **Vectors:** 495 stay, with 2,820 expected values, all as they were. Twelve expected values of `unobstructed` and `delayed` went to the annex. All 4,447 expected values of RUN-0006 are in one file or
+  the other, and every `chart_id` is unchanged.
+- **Same results:** on 2,639 charts the engine gives the same values for all that stays as it gave before.
+- **Coverage, tables:** 175 single changes to the small tables. A vector catches 138 and an invariant the other 37, which are names of signs and stars and one star lord.
+- **Coverage, rules:** 262 single changes made mechanically to the code of the kernel. A vector catches 244 and an invariant one. Of the 17 left, 12 change nothing that can be seen in a chart (messages, number
+  limits, adding half a circle instead of taking it away). The other five touch three points that no vector reached in RUN-0006 either: house 1 in `judgment_houses`, two cusps at one
+  point, and who makes a graha `tier_e`. The clauses are plain; `02_verification/test_kernel_readings.py` checks them. RUN-0003 and RUN-0006 counted changes chosen by hand, so the numbers can't be compared.
+- **Floors:** met. `badhaka_maraka` has 14 vectors with a printed value, against a floor of 12.
+- **Provenance:** 60 normative clauses, each with a page or an ADR. 2,729 expected values printed in a source, 91 worked out by hand, 0 from code.
+- **Glossary:** 259 terms, 0 unresolved identifiers, NFC.
+- **Retry counts:** none used.
+- **Next:** nothing is open.
