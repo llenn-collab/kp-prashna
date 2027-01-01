@@ -157,7 +157,7 @@ tables:
     locus: "p.131"
     evidence_tier: 1
     confidence: VERIFIED_PRIMARY
-    rule_ref: [E3.1]
+    rule_ref: [E3.2]
     rows:
       - {horizon: same_day, body: ascendant}
       - {horizon: within_month, body: moon}

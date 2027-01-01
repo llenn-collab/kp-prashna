@@ -1,5 +1,5 @@
 # One row for each kind of question in Reader VI. How a row is read: specs/adapters/topic_judgment.md (Q) and event_timing.md (E).
-# Houses are counted from the base house of the person asked about. badhaka, maraka and six_or_ten are groups (Q2.2).
+# Houses are counted from the base house of the person asked about. badhaka, maraka, six_or_ten, two_six_or_eleven and eight_or_twelve are groups (Q2.2).
 # row_from: stated = the chapter gives the rule in general words; worked_chart = the row was drawn from the way he handles one chart.
 # timing_houses null = the chapter names none, so no dates are given. deciders empty = the chapter gives no yes-or-no rule.
 schema_version: "1.0"
@@ -32,7 +32,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 1, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": ["badhaka", "maraka"]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "DISEASE", "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "ACCIDENT", "level": "star", "mode": "any", "houses": [8], "conditions": []}, {"label": "LONG_CONFINEMENT", "level": "star", "mode": "any", "houses": [12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 1, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": ["badhaka", "maraka"]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "DISEASE", "needs_promise": false, "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "ACCIDENT", "needs_promise": false, "level": "star", "mode": "any", "houses": [8], "conditions": []}, {"label": "LONG_CONFINEMENT", "needs_promise": false, "level": "star", "mode": "any", "houses": [12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: ["badhaka", "maraka"]
         timing_source: "significators"
         sensitive: "death"
@@ -54,7 +54,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 6, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [1, 6]}, "adverse": {"mode": "any", "houses": [11]}, "both": "adverse", "otherwise": "undecided", "conditions": [], "labels": [{"label": "CHRONIC", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["saturn"]}, {"test": "star_lord_connected", "of": ["saturn"]}]]}, {"label": "ACUTE", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_connected", "of": ["mars"]}]]}, {"label": "COMPLICATIONS", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}]]}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 6, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [1, 6]}, "adverse": {"mode": "any", "houses": [11]}, "both": "adverse", "otherwise": "undecided", "conditions": [], "labels": [{"label": "CHRONIC", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["saturn"]}, {"test": "star_lord_connected", "of": ["saturn"]}]]}, {"label": "ACUTE", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_connected", "of": ["mars"]}]]}, {"label": "COMPLICATIONS", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}]]}], "denied_label": null, "adverse_conditions": []}
         timing_houses: [1, 6]
         timing_source: "significators"
         sensitive: "health"
@@ -65,7 +65,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": null, "adverse": {"mode": "any", "houses": [6]}, "both": "adverse", "otherwise": "undecided", "conditions": [], "labels": [{"label": "HOSPITAL", "level": "sub", "mode": "all", "houses": [3, 6, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": null, "adverse": {"mode": "any", "houses": [6]}, "both": "adverse", "otherwise": "undecided", "conditions": [], "labels": [{"label": "HOSPITAL", "needs_promise": false, "level": "sub", "mode": "all", "houses": [3, 6, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: [5, 11]
         timing_source: "significators"
         sensitive: "health"
@@ -76,7 +76,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 8, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [8]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "FEVER", "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "HOSPITAL", "level": "star", "mode": "any", "houses": [12], "conditions": []}, {"label": "LIFE_THREATENING", "level": "sub", "mode": "all", "houses": ["badhaka", "maraka"], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 8, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [8]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "FEVER", "needs_promise": true, "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "HOSPITAL", "needs_promise": true, "level": "star", "mode": "any", "houses": [12], "conditions": []}, {"label": "LIFE_THREATENING", "needs_promise": true, "level": "sub", "mode": "all", "houses": ["badhaka", "maraka"], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: null
         timing_source: "significators"
         sensitive: "health"
@@ -87,7 +87,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 1, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [1]}, "adverse": {"mode": "all", "houses": ["badhaka", "maraka"]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "ILL", "level": "star", "mode": "any", "houses": [6], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 1, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [1]}, "adverse": {"mode": "all", "houses": ["badhaka", "maraka"]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "ILL", "needs_promise": false, "level": "star", "mode": "any", "houses": [6], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: null
         timing_source: "significators"
         sensitive: "death"
@@ -173,7 +173,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 4, "motion": "general", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "SOON", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_sign_in", "of": ["aries", "cancer", "libra", "capricorn"]}]]}, {"label": "LONG_HALT", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_sign_in", "of": ["taurus", "leo", "scorpio", "aquarius"]}]]}, {"label": "DELAY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]]}, {"label": "UNDUE_DELAY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_afflicted_by", "of": ["saturn"]}]]}, {"label": "REPAIRS", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_afflicted_by", "of": ["mars", "rahu"]}]]}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 4, "motion": "general", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "SOON", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_sign_in", "of": ["aries", "cancer", "libra", "capricorn"]}]]}, {"label": "LONG_HALT", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_sign_in", "of": ["taurus", "leo", "scorpio", "aquarius"]}]]}, {"label": "DELAY", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]]}, {"label": "UNDUE_DELAY", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_afflicted_by", "of": ["saturn"]}]]}, {"label": "REPAIRS", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_afflicted_by", "of": ["mars", "rahu"]}]]}], "denied_label": null, "adverse_conditions": []}
         timing_houses: [4, 11]
         timing_source: "significators"
         sensitive: null
@@ -376,7 +376,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 3, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [11]}, "adverse": {"mode": "any", "houses": [12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [{"label": "REPEATED_SALES", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}, {"test": "sub_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}, {"test": "star_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]]}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 3, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [11]}, "adverse": {"mode": "any", "houses": [12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [{"label": "REPEATED_SALES", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}, {"test": "sub_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}, {"test": "star_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]]}], "denied_label": null, "adverse_conditions": []}
         timing_houses: [3, 11]
         timing_source: "significators"
         sensitive: null
@@ -442,7 +442,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [7, 11]}, "adverse": {"mode": "any", "houses": [6, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "OTHER_PARTY_WITHDRAWS", "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "QUERENT_WITHDRAWS", "level": "star", "mode": "any", "houses": [12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [7, 11]}, "adverse": {"mode": "any", "houses": [6, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "OTHER_PARTY_WITHDRAWS", "needs_promise": false, "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "QUERENT_WITHDRAWS", "needs_promise": false, "level": "star", "mode": "any", "houses": [12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: null
         timing_source: "significators"
         sensitive: null
@@ -475,7 +475,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [5, 6, 10]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PROSPEROUS", "level": "star", "mode": "any", "houses": [11], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [5, 6, 10]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PROSPEROUS", "needs_promise": true, "level": "star", "mode": "any", "houses": [11], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: null
         timing_source: "significators"
         sensitive: null
@@ -519,7 +519,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [2, 5, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "sub_lord_sign_in", "of": ["cancer", "scorpio", "pisces"]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 5, "motion": "general", "level": "star", "favourable": {"mode": "any", "houses": [2, 5, 11]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "sub_lord_sign_in", "of": ["cancer", "scorpio", "pisces"]}]], "labels": [], "denied_label": null, "adverse_conditions": [[{"test": "sub_lord_sign_in", "of": ["aries", "gemini", "leo", "virgo"]}], [{"test": "star_lord_sign_in", "of": ["aries", "gemini", "leo", "virgo"]}]]}
         timing_houses: null
         timing_source: "significators"
         sensitive: "health"
@@ -585,7 +585,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 6, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_aspected_by", "of": ["saturn"]}]]}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 6, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_aspected_by", "of": ["saturn"]}]]}], "denied_label": null, "adverse_conditions": []}
         timing_houses: null
         timing_source: "ruling_planets"
         sensitive: null
@@ -596,7 +596,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 12, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_aspected_by", "of": ["saturn"]}]]}, {"label": "INSTALMENTS", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}]]}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 12, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_aspected_by", "of": ["saturn"]}]]}, {"label": "INSTALMENTS", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_in", "of": ["mercury"]}]]}], "denied_label": null, "adverse_conditions": []}
         timing_houses: null
         timing_source: "ruling_planets"
         sensitive: null
@@ -607,7 +607,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 6, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_aspected_by", "of": ["saturn"]}]]}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 6, "motion": "either", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "PART_ONLY", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "star_lord_aspected_by", "of": ["saturn"]}]]}], "denied_label": null, "adverse_conditions": []}
         timing_houses: [11]
         timing_source: "significators"
         sensitive: null
@@ -736,7 +736,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [7, 11]}, "adverse": {"mode": "any", "houses": [6, 12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [{"label": "SEPARATION_FIRST", "level": "sub", "mode": "any", "houses": [6, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 11, "motion": "general", "level": "sub", "favourable": {"mode": "any", "houses": [7, 11]}, "adverse": {"mode": "any", "houses": [6, 12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [{"label": "SEPARATION_FIRST", "needs_promise": true, "level": "sub", "mode": "any", "houses": [6, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: [6, 7, 11]
         timing_source: "significators"
         sensitive: null
@@ -757,7 +757,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 7, "motion": "sub_falls_through", "level": "star", "favourable": {"mode": "any", "houses": [5, 11]}, "adverse": {"mode": "any", "houses": [6, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "OTHER_PARTY_WITHDRAWS", "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "QUERENT_WITHDRAWS", "level": "star", "mode": "any", "houses": [12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 7, "motion": "sub_falls_through", "level": "star", "favourable": {"mode": "any", "houses": [5, 11]}, "adverse": {"mode": "any", "houses": [6, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "OTHER_PARTY_WITHDRAWS", "needs_promise": false, "level": "star", "mode": "any", "houses": [6], "conditions": []}, {"label": "QUERENT_WITHDRAWS", "needs_promise": false, "level": "star", "mode": "any", "houses": [12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: [6, 12]
         timing_source: "significators"
         sensitive: null
@@ -802,7 +802,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 8, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": {"mode": "all", "houses": [5, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "QUERENT_GIVES", "level": "star", "mode": "all", "houses": [5, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 8, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [6, 11]}, "adverse": {"mode": "all", "houses": [5, 12]}, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "QUERENT_GIVES", "needs_promise": false, "level": "star", "mode": "all", "houses": [5, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: null
         timing_source: "significators"
         sensitive: null
@@ -811,9 +811,10 @@ tables:
         locus: "p.256"
         row_from: "stated"
         kind: "cusp"
-        combine: "all"
+        combine: "any"
         deciders:
-          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [2, 6, 11]}, "adverse": {"mode": "any", "houses": [8, 12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [{"label": "TO_BE_REPAID", "level": "star", "mode": "any", "houses": [8, 12], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": [2, 6, 11]}, "adverse": {"mode": "any", "houses": [8, 12]}, "both": "favourable", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 11, "motion": "general", "level": "star", "favourable": {"mode": "all", "houses": ["two_six_or_eleven", "eight_or_twelve"]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [{"label": "TO_BE_REPAID", "needs_promise": true, "level": "star", "mode": "all", "houses": ["two_six_or_eleven", "eight_or_twelve"], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: null
         timing_source: "significators"
         sensitive: null
@@ -856,7 +857,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 12, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [3, 9, 12]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [{"label": "SETTLES_THERE", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_sign_in", "of": ["aries", "cancer", "libra", "capricorn"]}]]}, {"label": "COMES_BACK", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]]}, {"label": "DOES_NOT_LEAVE", "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_sign_in", "of": ["taurus", "leo", "scorpio", "aquarius"]}]]}, {"label": "FOR_SERVICE", "level": "sub", "mode": "any", "houses": [6], "conditions": []}, {"label": "FOR_STUDY", "level": "sub", "mode": "any", "houses": [9], "conditions": []}], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 12, "motion": "either", "level": "sub", "favourable": {"mode": "any", "houses": [3, 9, 12]}, "adverse": null, "both": "conflict", "otherwise": "denied", "conditions": [], "labels": [{"label": "SETTLES_THERE", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_sign_in", "of": ["aries", "cancer", "libra", "capricorn"]}]]}, {"label": "COMES_BACK", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_sign_in", "of": ["gemini", "virgo", "sagittarius", "pisces"]}]]}, {"label": "DOES_NOT_LEAVE", "needs_promise": true, "level": null, "mode": null, "houses": [], "conditions": [[{"test": "sub_lord_sign_in", "of": ["taurus", "leo", "scorpio", "aquarius"]}]]}, {"label": "FOR_SERVICE", "needs_promise": true, "level": "sub", "mode": "any", "houses": [6], "conditions": []}, {"label": "FOR_STUDY", "needs_promise": true, "level": "sub", "mode": "any", "houses": [9], "conditions": []}], "denied_label": null, "adverse_conditions": []}
         timing_houses: [3, 9, 12]
         timing_source: "significators"
         sensitive: null
@@ -867,7 +868,7 @@ tables:
         kind: "cusp"
         combine: "all"
         deciders:
-          - {"cusp": 11, "motion": "sub", "level": "sub", "favourable": {"mode": "any", "houses": [9]}, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [], "labels": [], "denied_label": null, "adverse_conditions": []}
+          - {"cusp": 11, "motion": "sub", "level": null, "favourable": null, "adverse": null, "both": "conflict", "otherwise": "undecided", "conditions": [[{"test": "houses_linked", "of": [9, 11]}]], "labels": [], "denied_label": null, "adverse_conditions": []}
         timing_houses: [9, 11]
         timing_source: "significators"
         sensitive: null

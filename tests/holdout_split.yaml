@@ -20,7 +20,6 @@ verdicts:
   - {chart: "132", topic: recover_stolen, base_house: 1, outcome: PROMISED, labels: [], locus: "p.226", role: settle, note: "the row itself comes from this chart"}
   - {chart: "184", topic: seniority, base_house: 1, outcome: PROMISED, labels: [], locus: "p.293", role: settle, note: "the row itself comes from this chart"}
   - {chart: "246", topic: short_life, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.156-157", role: test, note: "death is predicted; the sub lord of the ascendant is not discussed"}
-  - {chart: "M21", topic: telephone_call, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.125-126", role: test, note: ""}
   - {chart: "9", topic: reach_home, base_house: 1, outcome: PROMISED, labels: [], locus: "p.136", role: test, note: ""}
   - {chart: "78", topic: sale_profit, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.163-164", role: test, note: ""}
   - {chart: "63", topic: negotiation_business, base_house: 1, outcome: PROMISED, labels: [], locus: "p.169", role: test, note: ""}
@@ -42,7 +41,7 @@ verdicts:
   - {chart: "74", topic: marriage, base_house: 1, outcome: PROMISED, labels: [], locus: "p.244", role: test, note: ""}
   - {chart: "57", topic: overseas, base_house: 1, outcome: PROMISED, labels: [], locus: "p.262", role: test, note: ""}
   - {chart: "87", topic: overseas, base_house: 1, outcome: PROMISED, labels: ["FOR_STUDY"], locus: "p.264", role: test, note: ""}
-  - {chart: "87", topic: higher_studies, base_house: 1, outcome: PROMISED, labels: [], locus: "p.266", role: test, note: ""}
+  - {chart: "87", topic: higher_studies, base_house: 1, outcome: PROMISED, labels: [], locus: "p.266", role: settle, note: "moved; see moves"}
   - {chart: "127", topic: overseas, base_house: 1, outcome: PROMISED, labels: [], locus: "p.268", role: test, note: ""}
   - {chart: "203", topic: research, base_house: 1, outcome: PROMISED, labels: [], locus: "pp.271-273", role: test, note: ""}
   - {chart: "109", topic: reappointment, base_house: 1, outcome: PROMISED, labels: [], locus: "p.277", role: test, note: "getting a job; the rule is stated thirty pages later, on p.307"}
@@ -88,6 +87,18 @@ periods:                                # dasha, bhukti, antara he names
   - {chart: "49", topic: reinstatement, base_house: 1, periods: [["mars", "rahu", "ketu"]], locus: "p.300", role: test}
   - {chart: "17", topic: overseas, base_house: 1, periods: [["ketu", "rahu", "saturn"]], locus: "p.303", role: test}
   - {chart: "90", topic: raid, base_house: 1, periods: [["ketu", "ketu", "sun"], ["ketu", "ketu", "moon"]], locus: "p.317", role: test}
+first_scoring:                          # once, on the rules as committed before it, and before any change
+  verdicts_test: {charts: 35, agree: 30, of_which_he_says_no: {charts: 7, agree: 5}, of_which_he_says_yes: {charts: 28, agree: 25}}
+  periods_test: {charts: 24, named_period_listed: 18, among_the_first_five_listed: 12}
+after_corrections:                      # with the rows as they stand now; the corrected chart 87 no longer counts as a test
+  verdicts: {settle: {charts: 15, agree: 15}, test: {charts: 34, agree: 30}}
+  periods: {settle: {charts: 8, named_period_listed: 7}, test: {charts: 24, named_period_listed: 18}}
+  transit_arcs: {settle: {arcs: 11, full: 6, without_sign: 4, none: 1}, test: {arcs: 11, full: 7, without_sign: 2, none: 2}}
+changes_after_first_scoring:            # none of them changes the score of a test chart
+  - {rows: [higher_studies], what: "see moves"}
+  - {rows: [scholarship], what: "the two ways of getting one, with and without paying back, are judged apart (p.256)"}
+  - {rows: [pregnant], what: "the denial by barren signs was added from p.204"}
+  - {rows: [illness, accident, sale_profit, actor, borrow, repay, recover_loan, overseas, spouse_returns, reach_home, scholarship], what: "labels that only make sense with a yes are held back without one"}
 not_testable:
   - {chart: "9-6-1966", locus: "pp.246-250", reason: "no house cusps are printed"}
   - {chart: "No. 19", locus: "pp.309-310", reason: "no house cusps are printed; he counts houses by sign"}
@@ -95,5 +106,7 @@ not_testable:
   - {chart: "No. 80 within 108", locus: "pp.236-240", reason: "number within 108, which he says he has given up"}
   - {chart: "No. 75", locus: "p.293", reason: "no chart is printed"}
   - {chart: "Nos. 137 and 7", locus: "pp.253-254", reason: "invented numbers; only two cusps are printed"}
+  - {chart: "21-9-1969 (telephone)", locus: "pp.123-127", reason: "cast for the moment, without a number; the contract takes the ascendant from the number"}
 moves:
+  - {chart: "87", list: verdicts, topic: higher_studies, from: test, to: settle, before_scoring: false, reason: "the row had been written down wrongly: p.263 asks that houses 9 and 11 be linked in any manner, not that the sub lord signify 9. It failed in the first scoring, was corrected from the text of p.263, and no longer counts as a test"}
   - {chart: "20", list: periods, from: test, to: settle, before_scoring: true, reason: "the rule that the periods come from the ruling planets alone is stated on this chart's own pages (pp.223-224)"}

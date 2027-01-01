@@ -1,6 +1,6 @@
 # Core kernel
 
-Mechanics shared by all five modules: units, the sign/star/sub division, houses, aspects, retrogression, and the
+Mechanics shared by all eight modules: units, the sign/star/sub division, houses, aspects, retrogression, and the
 chart contract. Module files in `specs/adapters/` call these clauses and never repeat them.
 
 - Keywords: MUST / SHOULD as in RFC 2119. A NOTE is INFORMATIVE and never changes an output.
@@ -37,10 +37,12 @@ Nothing else, including the clock, the network or an ephemeris library, MUST inf
 | | `grahas` | apparent geocentric tropical longitude of date, and `is_retrograde` (that longitude is falling), of Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn and Rahu at the moment of judgment |
 | | `cusps_tropical_arcsec` | tropical cusps II, III, X, XI, XII that belong to `ascendant.tropical_arcsec` (B2.1) at the latitude of judgment |
 | | `actual_ascendant_tropical_arcsec` | tropical ascendant really rising at the moment and place of judgment |
+| | `transits` | optional: for a body and a row of TBL-HORARY-249, the civil days it enters and leaves that row (E3.3) |
 
 The port is used in two steps: the kernel turns the number and the date into a tropical ascendant, and the port returns
-the five cusps for it. Optional caller inputs are `judgment_houses` (the houses the question is judged from) and
-`stated_balance` (D1.1).
+the five cusps for it. Optional caller inputs are `question` (Q1.1), `judgment_houses` (a group of
+houses of the caller's own choice) and `stated_balance` (D1.1). `transits` takes a third step: the caller asks for the rows in `transit_rows` and the days
+inside `joint_periods`.
 - provenance: structural decision, ADR-0008. The two steps follow the founder's own working: SRC-KR6 pp.97-101
 
 **K0.3 NORMATIVE. Sections.** A section is emitted exactly when its inputs are pinned, and is absent otherwise:
@@ -57,6 +59,9 @@ the five cusps for it. Optional caller inputs are `judgment_houses` (the houses 
 | `ruling_planets.members`, `.fruitful`, `.strongest` | the line above and all eight port grahas |
 | `significators` | `cusps` and all eight port grahas |
 | `significators.judgment` | the line above and `judgment_houses` |
+| `badhaka_maraka` | `horary_number`; for a `base_house` other than 1 also `cusps`; its two lists need `significators` |
+| `topic_judgment` | `significators` and `question` |
+| `event_timing` | the line above and a row that names houses or takes the ruling planets (E1.1, E1.4); `joint_periods` also needs `vimshottari_dasha` |
 - provenance: structural decision, ADR-0008
 
 **K0.4 NORMATIVE. Boundary parameters.** All eight keys MUST be present with these values. Any other value or key MUST be
@@ -80,15 +85,19 @@ and `error.code`. Checks MUST run in this order and stop at the first failure:
 1 UNSUPPORTED_BOUNDARY_PARAM     boundary_params differs from K0.4
 2 HORARY_NUMBER_OUT_OF_RANGE     horary_number is supplied and not in 1..249
 3 JUDGMENT_HOUSES_INVALID        judgment_houses is supplied and is empty, repeats a house, or has a value not in 1..12
-4 AYANAMSA_OUT_OF_RANGE          civil_date.year < 1840                                   (B1.3)
-5 CUSP_ORDER_INVALID             the twelve cusps do not run once round the circle        (B2.3)
+4 TOPIC_UNKNOWN                  question.topic has no row in TBL-TOPICS                  (Q1.1)
+5 PERSON_UNKNOWN                 question.person is supplied and has no row in TBL-RELATIONS
+6 BASE_HOUSE_INVALID             question.base_house is not in 1..12, or differs from the house of person  (Q1.2)
+7 AYANAMSA_OUT_OF_RANGE          civil_date.year < 1840                                   (B1.3)
+8 CUSP_ORDER_INVALID             the twelve cusps do not run once round the circle        (B2.3)
 ```
 - provenance: structural decision, ADR-0008. Number range: SRC-KR6 p.77
 
 **K0.6 NORMATIVE. Identity and order.**
 `chart_id` = `"sha256:"` + lowercase hex SHA-256 of the RFC 8785 (JCS) bytes of
 `{"boundary_params": …, "inputs": …, "lineage_profile": …}`. Every list of grahas MUST be in the order of
-TBL-GRAHA-ORDER (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu); every list of houses ascending.
+TBL-GRAHA-ORDER (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu); every list of houses ascending, except
+`maraka_houses` (L1.1), `favourable_houses` and `adverse_houses` (Q2.4).
 - provenance: structural decision, ADR-0008. Order: source_id: SRC-KR6 · locus: p.289 · evidence_tier: 1 · confidence: VERIFIED_PRIMARY
 
 **K0.7 NORMATIVE.** `ChartState` MUST validate against `specs/schemas/chart_state.schema.json` and MUST NOT carry formulas,

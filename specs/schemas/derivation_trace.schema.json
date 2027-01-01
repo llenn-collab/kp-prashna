@@ -40,7 +40,7 @@
           },
           "rule_ref": {
             "type": "string",
-            "pattern": "^[KTBDRS][0-9]+\\.[0-9]+$"
+            "pattern": "^[KTBDRSLQE][0-9]+\\.[0-9]+$"
           },
           "table_ref": {
             "type": [

@@ -1,6 +1,6 @@
 # KP prashna playbook
 
-The specification for numbered horary in the method of K. S. Krishnamurti. **It overrules the engine in this repository.** Where the two differ, the
+The specification for numbered horary in the method of K. S. Krishnamurti: the chart, the answer to a question, and when. **It overrules the engine in this repository.** Where the two differ, the
 engine is wrong until it is changed: see [ENGINE_DIVERGENCES.md](ENGINE_DIVERGENCES.md).
 
 It holds rules, tables and test cases, and no program. Two people who build from it separately should get the same bytes.
@@ -18,6 +18,10 @@ State: see [RUN_STATE.yaml](RUN_STATE.yaml), read first in every run.
 | balance, dasha, bhukti, antara | [specs/adapters/vimshottari_dasha.md](specs/adapters/vimshottari_dasha.md) |
 | ruling planets | [specs/adapters/ruling_planets.md](specs/adapters/ruling_planets.md) |
 | significators, cuspal sub lords, groups of houses | [specs/adapters/significators.md](specs/adapters/significators.md) |
+| the houses that obstruct and end life | [specs/adapters/badhaka_maraka.md](specs/adapters/badhaka_maraka.md) |
+| yes or no to a question | [specs/adapters/topic_judgment.md](specs/adapters/topic_judgment.md), [tables/topic_rules.yaml](tables/topic_rules.yaml) |
+| when it happens | [specs/adapters/event_timing.md](specs/adapters/event_timing.md) |
+| which printed charts settled a rule and which only tested it | [tests/holdout_split.yaml](tests/holdout_split.yaml) |
 | small tables | [tables/kernel_tables.yaml](tables/kernel_tables.yaml) |
 | input and output formats | [specs/schemas/](specs/schemas/) |
 | test cases | [tests/golden_vectors.json](tests/golden_vectors.json), [tests/sample_trace.json](tests/sample_trace.json) |
@@ -38,7 +42,11 @@ port: eight grahas ───────────────► B3 positions
              ┌──────────────────────────┼─────────────────────────┐
              ▼                          ▼                         ▼
    D1-D2 balance and periods   R1-R5 ruling planets      S1-S4 significators
-                                        └────────► S5 common to both ◄┘
+             │                          └────────► S5 common to both ◄┘
+             │                          │                         │
+             │                          │     question ─► L1 badhaka, maraka ─► Q1-Q3 yes or no
+             ▼                          ▼                         ▼
+             └────────────────► E1-E3 planets, joint periods, transit rows ─► port: transits ─► windows
 ```
 
 ## Base and lineage
