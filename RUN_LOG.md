@@ -7,6 +7,9 @@ Append-only.
 | RUN-0001 | 2027-01-01 | new → ACTIVE | Bootstrap: witnesses read, four ADRs, manifest, registry, inventory, tables, floors proposed |
 | RUN-0002 | 2027-01-01 | ACTIVE → ACTIVE | Rules for all five modules, four ADRs, schemas, 481 vectors, 20 invariants |
 | RUN-0003 | 2027-01-01 | ACTIVE → COMPLETE | Mutation audit, oracle comparison, list of engine differences, exit gate |
+| RUN-0004 | 2027-01-01 | COMPLETE → ACTIVE | The user asked for the missing rules: questions, yes or no, dates, badhaka and maraka. Topic table, and the split of charts before scoring |
+| RUN-0005 | 2027-01-01 | ACTIVE → ACTIVE | Rules for three new modules, two ADRs, schemas, 1,139 vectors, 26 invariants |
+| RUN-0006 | 2027-01-01 | ACTIVE → COMPLETE | Mutation audit of the new rules and rows, engine differences E-14 to E-20, exit gate |
 
 ## RUN-0001
 
@@ -42,3 +45,42 @@ Append-only.
 - **Engine:** 13 differences in `ENGINE_DIVERGENCES.md`; engine code unchanged.
 - **Retry counts:** none used.
 - **Next:** nothing is open in the playbook. GAP-012 waits for work on the engine itself.
+
+## RUN-0004
+
+- **Transition:** COMPLETE → ACTIVE. The user widened the scope ("Add the missing rules"); ADR-0009.
+- **Gap clusters:** houses and deciding cusp of each question (GAP-013); what the sub lord speaks for (GAP-014).
+- **Sources:** Reader VI pp.107-323 read again on page images, every topic chapter. Suicide and murder (p.258) were read and left out on purpose.
+- **Split:** each printed chart was marked as settling a rule or only testing it, and committed, before any was scored. Whoever marked them had read all the pages.
+  So the test charts were not unseen; the promise is that no rule was bent to fit them.
+- **First scoring, test charts only, once:** 30 of 35 answers (25 of 28 yes, 5 of 7 no); 18 of 24 periods on the list, 12 in its first five. Always saying yes would have
+  scored 28 of 35.
+- **After it:** one row had been miscopied from p.263 and was corrected; its chart moved to the settling group. Labels were tightened in some rows, and two rows completed from
+  their pages. No test answer changed. Listed in `tests/holdout_split.yaml`.
+- **Retry counts:** none used.
+
+## RUN-0005
+
+- **Transition:** ACTIVE → ACTIVE.
+- **Gap clusters:** outcome, motion and conditions (GAP-014, GAP-015, GAP-019); choice of the date (GAP-017, GAP-018).
+- **Evidence:** 56 questions on his worked charts give 140 printed results for the new modules (answers, labels, lists, periods, arcs); 124 follow the rules, 16 do not and are
+  APP-017 to APP-024.
+- **Counting note:** the 570 printed results and 22 misses of RUN-0002 do not include the balances listed under `not_vectors` in `sources/primary_examples_inventory.yaml`. Seven stood
+  there from RUN-0002 and one was added now (No. 156 of 19-2-1969, APP-029), eight in all. Every one differs from the rule. The 140 above are a separate count.
+- **Provenance:** 2,990 expected values printed in a source, 1,457 worked out by hand with the facts and the clause noted, 0 from an oracle, 0 from code. 412 yes-or-no cases were judged by hand from
+  sheets that showed the facts of the chart and not the program's answer, and then compared. All but one agreed. That one showed a row at fault: a scholarship refused was still marked as
+  one to be repaid. The row was corrected.
+- **Retry counts:** none used.
+
+## RUN-0006
+
+- **Transition:** ACTIVE → COMPLETE.
+- **Coverage:** 113 single changes to the rules and 109 to the small tables, one at a time; a vector fails for every one. In TBL-TOPICS 993 single changes were tried, and 956 are caught.
+  The other 37 are in 16 rows. Some cannot change any answer (for example a second side that one house can never meet); for the rest none of the charts used tells the two readings apart. All 98 rows have
+  a vector for the answer and for the date, and every rung and branch is reached.
+- **chart_id:** 1,139 of 1,139 match.
+- **Glossary:** 515 terms, 0 unresolved identifiers, NFC.
+- **Boundary amplification:** no waiver is used.
+- **Engine:** seven more differences, E-14 to E-20. Engine code unchanged.
+- **Retry counts:** none used.
+- **Next:** nothing that blocks. GAP-016 (few printed denials) would gain from worked charts in his other books. GAP-012 waits for work on the engine.

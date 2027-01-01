@@ -23,6 +23,15 @@ Swiss Ephemeris is not installed in the environment used, so the engine's whole-
 | E-11 | K0.5, B1.3 | years before 1840 are refused | any year from 1 to 9999 is accepted | `01_calculation/request.py:28` | a chart without a founder's ayanamsa is returned as if it had one |
 | E-12 | K0.8, K0.1 | whole arcseconds, exact arithmetic | floating-point degrees | throughout | two engines cannot agree byte for byte |
 | E-13 | K0.6, K0.7 | `ChartState` and `DerivationTrace` apart, `chart_id`, fixed order of grahas | one JSON with settings, file hashes and results together | `01_calculation/engine.py:42` | output shape |
+| E-14 | Q1.1, Q1.2, TBL-TOPICS, TBL-RELATIONS | a question is an input: 98 kinds, each with its houses, and the person it is about | no question is accepted | `01_calculation/request.py` | input missing |
+| E-15 | Q2.1-Q2.8, Q3.1, Q3.2 | `topic_judgment`: yes, no, conflict or undecided, with the sub lord and houses that decided it, delay and labels | none | | output missing. The sub lord E-08 asks for is its starting point |
+| E-16 | L1.1-L1.3 | `badhaka_maraka`: the two houses from the class of the sign, for any base house, and who signifies them | none | | output missing |
+| E-17 | E1.1-E1.4, E2.1, E2.2 | the planets for the date: common to significators and ruling planets, rejected and dropped ones apart, who must turn direct, early or late | none | | output missing. Needs E-01, E-03, E-04 and E-09 first |
+| E-18 | E3.1 | `joint_periods`: antaras whose three lords are all selected | all periods, unmarked | `01_calculation/vimshottari.py:40` | output missing. Needs E-02, or its days are off |
+| E-19 | E3.2, E3.3 | the rows a transit must cross, and the days from the port inside those periods | no transits | | output and port call missing. The ephemeris the engine already uses can supply the days |
+| E-20 | K0.5 | `TOPIC_UNKNOWN`, `PERSON_UNKNOWN`, `BASE_HOUSE_INVALID` | none | `01_calculation/request.py` | errors missing |
+
+E-14 to E-20 are new since RUN-0006. They add to the engine and change nothing it already prints. They rest on E-01 to E-04, so those come first.
 
 `_shared/rules.md` and `GLOSSARY.md` describe the engine as it is. Where they differ from `PLAYBOOK.md`, the playbook holds. In particular, `_shared/rules.md`
 says the rejection rule belongs to birth-time work only; Reader VI applies it to horary charts on pp.176, 185, 187, 202, 203, 212, 274, 276 and 289.
